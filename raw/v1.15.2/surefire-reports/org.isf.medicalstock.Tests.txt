@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.isf.medicalstock.Tests
+-------------------------------------------------------------------------------
+Tests run: 649, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.65 s -- in org.isf.medicalstock.Tests

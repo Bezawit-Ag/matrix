@@ -1,0 +1,14 @@
+[18/Dec/2026 14:21:31] [:] INFO - Could not detect default configuration classes for test class [org.isf.medicalstockward.Tests]: Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:21:31] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.medicalstockward.Tests
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.medicalstockwardedit.pleaseinsertadescriptionfortheinternaluse.msg
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.medicalstock.onlythelastmovementcanbedeleted.msg
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.medicalstock.notpossibletodeletethismovementthemedicalhasbeenusedafterbeenreceivedinward.fmt.msg
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.common.pleaseselectapatient.msg
+[18/Dec/2026 14:21:32] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:33] [:] ERROR - >> key not found: angal.medicalstockwardedit.pleaseselectadrug.msg
+[18/Dec/2026 14:21:33] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:33] [:] ERROR - >> key not found: angal.medicalstockwardedit.pleaseselectadrug.msg
+[18/Dec/2026 14:21:33] [:] ERROR - >> key not found: angal.common.error.title

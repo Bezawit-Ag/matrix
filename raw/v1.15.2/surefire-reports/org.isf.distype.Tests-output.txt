@@ -1,0 +1,2 @@
+[18/Dec/2026 14:19:56] [:] INFO - Could not detect default configuration classes for test class [org.isf.distype.Tests]: Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:19:56] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.distype.Tests

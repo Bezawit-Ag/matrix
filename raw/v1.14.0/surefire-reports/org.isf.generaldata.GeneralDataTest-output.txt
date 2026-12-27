@@ -1,0 +1,26 @@
+[18/Dec/2026 14:03:46] [:] INFO - File settings.properties loaded.
+[18/Dec/2026 14:03:46] [:] WARN - >> MODE property not found: default is 
+[18/Dec/2026 14:03:46] [:] WARN - >> PATIENTSHEET property not found: default is patient_clinical_sheet
+[18/Dec/2026 14:03:46] [:] WARN - >> VISITSHEET property not found: default is WardVisits
+[18/Dec/2026 14:03:46] [:] WARN - >> EXAMINATIONCHART property not found: default is patient_examination
+[18/Dec/2026 14:03:46] [:] WARN - >> OPDCHART property not found: default is patient_opd_chart
+[18/Dec/2026 14:03:46] [:] WARN - >> ADMCHART property not found: default is patient_adm_chart
+[18/Dec/2026 14:03:46] [:] WARN - >> DISCHART property not found: default is patient_dis_chart
+[18/Dec/2026 14:03:46] [:] WARN - >> PATIENTBILL property not found: default is PatientBill
+[18/Dec/2026 14:03:46] [:] WARN - >> BILLSREPORT property not found: default is BillsReport
+[18/Dec/2026 14:03:46] [:] WARN - >> BILLSREPORTPENDING property not found: default is BillsReportPending
+[18/Dec/2026 14:03:46] [:] WARN - >> BILLSREPORTMONTHLY property not found: default is BillsReportMonthly
+[18/Dec/2026 14:03:46] [:] WARN - >> PHARMACEUTICALORDER property not found: default is PharmaceuticalOrder
+[18/Dec/2026 14:03:46] [:] WARN - >> PHARMACEUTICALSTOCK property not found: default is PharmaceuticalStock_ver4
+[18/Dec/2026 14:03:46] [:] WARN - >> PHARMACEUTICALSTOCKLOT property not found: default is PharmaceuticalStock_ver5
+[18/Dec/2026 14:03:46] [:] WARN - >> PHARMACEUTICALAMC property not found: default is PharmaceuticalAMC
+[18/Dec/2026 14:03:46] [:] WARN - >> DOC_DIR property not found: default is ../doc
+[18/Dec/2026 14:03:46] [:] WARN - >> PATIENTBILLGROUPED property not found: default is PatientBillGrouped
+[18/Dec/2026 14:03:46] [:] WARN - >> PATIENTBILLSTATEMENT property not found: default is PatientBillStatement
+[18/Dec/2026 14:03:46] [:] WARN - STRONGLENGTH property not found: default is 6
+[18/Dec/2026 14:03:46] [:] WARN - PASSWORDTRIES property not found: default is 5
+[18/Dec/2026 14:03:46] [:] WARN - PASSWORDLOCKTIME property not found: default is 60
+[18/Dec/2026 14:03:46] [:] WARN - PASSWORDIDLE property not found: default is 365
+[18/Dec/2026 14:03:46] [:] WARN - >> PATIENTPHOTOSTORAGE property not found: default is DB
+[18/Dec/2026 14:03:46] [:] WARN - SESSIONTIMEOUT property not found: default is 5
+[18/Dec/2026 14:03:46] [:] WARN - >> PARAMSURL property not found: default is 

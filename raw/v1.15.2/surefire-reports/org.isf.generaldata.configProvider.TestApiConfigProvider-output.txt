@@ -1,0 +1,360 @@
+[18/Dec/2026 14:20:05] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:05] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:05] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:05] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:06] [:] INFO - 1080 started on port: 1080
+[18/Dec/2026 14:20:06] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:06] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:10] [:] INFO - 1080 creating expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/test"
+    },
+    "httpResponse" : {
+      "statusCode" : 200,
+      "headers" : {
+        "content-type" : [ "application/json" ]
+      },
+      "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+      "delay" : {
+        "timeUnit" : "MILLISECONDS",
+        "value" : 200
+      }
+    },
+    "id" : "8bdf24b6-b8f6-4f04-9f24-b6b8f6cf0437",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+ with id:
+
+  8bdf24b6-b8f6-4f04-9f24-b6b8f6cf0437
+
+[18/Dec/2026 14:20:14] [:] INFO - 1080 received request:
+
+  {
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/anyCurrentVersion" ],
+      "Host" : [ "localhost:1080" ],
+      "Content-Type" : [ "application/json" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "*/*" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:1080",
+    "remoteAddress" : "127.0.0.1:63464"
+  }
+
+[18/Dec/2026 14:20:14] [:] INFO - 1080 request:
+
+  {
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/anyCurrentVersion" ],
+      "Host" : [ "localhost:1080" ],
+      "Content-Type" : [ "application/json" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "*/*" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:1080",
+    "remoteAddress" : "127.0.0.1:63464"
+  }
+
+ matched expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/test"
+    },
+    "httpResponse" : {
+      "statusCode" : 200,
+      "headers" : {
+        "content-type" : [ "application/json" ]
+      },
+      "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+      "delay" : {
+        "timeUnit" : "MILLISECONDS",
+        "value" : 200
+      }
+    },
+    "id" : "8bdf24b6-b8f6-4f04-9f24-b6b8f6cf0437",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+[18/Dec/2026 14:20:14] [:] INFO - 1080 returning response:
+
+  {
+    "statusCode" : 200,
+    "headers" : {
+      "content-type" : [ "application/json" ]
+    },
+    "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+    "delay" : {
+      "timeUnit" : "MILLISECONDS",
+      "value" : 200
+    },
+    "timing" : {
+      "injectedDelayMillis" : 200,
+      "totalTimeInMillis" : 215
+    }
+  }
+
+ for request:
+
+  {
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/anyCurrentVersion" ],
+      "Host" : [ "localhost:1080" ],
+      "Content-Type" : [ "application/json" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "*/*" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:1080",
+    "remoteAddress" : "127.0.0.1:63464"
+  }
+
+ for action:
+
+  {
+    "statusCode" : 200,
+    "headers" : {
+      "content-type" : [ "application/json" ]
+    },
+    "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+    "delay" : {
+      "timeUnit" : "MILLISECONDS",
+      "value" : 200
+    }
+  }
+
+ from expectation:
+
+  8bdf24b6-b8f6-4f04-9f24-b6b8f6cf0437
+
+[18/Dec/2026 14:20:14] [:] INFO - 1080 verifying sequence that match:
+
+  {
+    "httpRequests" : [ {
+      "method" : "GET",
+      "path" : "/test",
+      "headers" : {
+        "User-Agent" : [ "OpenHospital/anyCurrentVersion" ]
+      }
+    } ]
+  }
+
+[18/Dec/2026 14:20:15] [:] INFO - request sequence found:
+
+  [{
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "User-Agent" : [ "OpenHospital/anyCurrentVersion" ]
+    }
+  }]
+
+[18/Dec/2026 14:20:15] [:] INFO - 1080 stopped for port: 1080
+[18/Dec/2026 14:20:15] [:] WARN - 1080 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:15] [:] WARN - 1080 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:15] [:] WARN - 1080 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:15] [:] WARN - 1080 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:15] [:] INFO - 1080 started on port: 1080
+[18/Dec/2026 14:20:15] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:15] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:15] [:] INFO - 1080 creating expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/test"
+    },
+    "httpResponse" : {
+      "statusCode" : 200,
+      "headers" : {
+        "content-type" : [ "application/json" ]
+      },
+      "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+      "delay" : {
+        "timeUnit" : "MILLISECONDS",
+        "value" : 200
+      }
+    },
+    "id" : "61d59b11-8de3-4be9-959b-118de35be90f",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+ with id:
+
+  61d59b11-8de3-4be9-959b-118de35be90f
+
+[18/Dec/2026 14:20:15] [:] INFO - 1080 received request:
+
+  {
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/" ],
+      "Host" : [ "localhost:1080" ],
+      "Content-Type" : [ "application/json" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "*/*" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:1080",
+    "remoteAddress" : "127.0.0.1:63468"
+  }
+
+[18/Dec/2026 14:20:15] [:] INFO - 1080 request:
+
+  {
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/" ],
+      "Host" : [ "localhost:1080" ],
+      "Content-Type" : [ "application/json" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "*/*" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:1080",
+    "remoteAddress" : "127.0.0.1:63468"
+  }
+
+ matched expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/test"
+    },
+    "httpResponse" : {
+      "statusCode" : 200,
+      "headers" : {
+        "content-type" : [ "application/json" ]
+      },
+      "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+      "delay" : {
+        "timeUnit" : "MILLISECONDS",
+        "value" : 200
+      }
+    },
+    "id" : "61d59b11-8de3-4be9-959b-118de35be90f",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+[18/Dec/2026 14:20:16] [:] INFO - 1080 returning response:
+
+  {
+    "statusCode" : 200,
+    "headers" : {
+      "content-type" : [ "application/json" ]
+    },
+    "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+    "delay" : {
+      "timeUnit" : "MILLISECONDS",
+      "value" : 200
+    },
+    "timing" : {
+      "injectedDelayMillis" : 200,
+      "totalTimeInMillis" : 204
+    }
+  }
+
+ for request:
+
+  {
+    "method" : "GET",
+    "path" : "/test",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/" ],
+      "Host" : [ "localhost:1080" ],
+      "Content-Type" : [ "application/json" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "*/*" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:1080",
+    "remoteAddress" : "127.0.0.1:63468"
+  }
+
+ for action:
+
+  {
+    "statusCode" : 200,
+    "headers" : {
+      "content-type" : [ "application/json" ]
+    },
+    "body" : "{\n  \"anyCurrentVersion\": {\n    \"parameter\": \"https://version-url.com\"\n  },\n  \"default\": {\n    \"parameter\": \"https://default-url.com\"\n  }\n}",
+    "delay" : {
+      "timeUnit" : "MILLISECONDS",
+      "value" : 200
+    }
+  }
+
+ from expectation:
+
+  61d59b11-8de3-4be9-959b-118de35be90f
+
+[18/Dec/2026 14:20:16] [:] INFO - 1080 stopped for port: 1080
+[18/Dec/2026 14:20:16] [:] WARN - 1080 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:16] [:] WARN - 1080 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:16] [:] WARN - 1080 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:16] [:] WARN - 1080 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:16] [:] INFO - 1080 started on port: 1080
+[18/Dec/2026 14:20:16] [:] INFO - File version.properties loaded.
+[18/Dec/2026 14:20:16] [:] WARN - Missing or malformed configuration URL (must start with 'http:// or https://'): 
+[18/Dec/2026 14:20:16] [:] INFO - 1080 stopped for port: 1080
+[18/Dec/2026 14:20:16] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:16] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.

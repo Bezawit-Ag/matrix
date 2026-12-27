@@ -1,0 +1,67 @@
+{
+  "goal_id": "G5",
+  "goal": "Cost and effort",
+  "version": "v1.14.0",
+  "cocomo_organic": {
+    "kloc": 26.331,
+    "a": 2.4,
+    "b": 1.05,
+    "c": 2.5,
+    "d": 0.38,
+    "effort_person_months": 74.42,
+    "effort_hours_at_152_per_pm": 11311.84,
+    "schedule_months": 12.86,
+    "average_staff": 5.79
+  },
+  "metrics": [
+    {
+      "metric": "Review efficiency (proxy: PR inline review participation)",
+      "goal_id": "G5",
+      "question_id": "Q5.1",
+      "version": "v1.14.0",
+      "value": 16.12,
+      "unit": "% of PRs with review comments",
+      "tool": "GitHub Pull Requests & Review Comments API [proxy]",
+      "method": "Proxy: percentage of PRs in release interval receiving >= 1 inline PR review comment.",
+      "notes": "prs_in_window=242, merged=206, prs_with_review_comments=39, total_review_comments=397, avg_comments_per_pr=1.64",
+      "assumption": "Proxy: Fagan inspection defect-detection rate (defects/review-hour) is unavailable; inline GitHub PR review comment coverage approximates peer-review engagement."
+    },
+    {
+      "metric": "Effort estimate (Basic COCOMO Organic)",
+      "goal_id": "G5",
+      "question_id": "Q5.2",
+      "version": "v1.14.0",
+      "value": 74.42,
+      "unit": "person-months",
+      "tool": "Basic COCOMO Organic formula",
+      "method": "Effort = 2.4 * (KLOC ** 1.05), Schedule = 2.5 * (Effort ** 0.38) using src/main/java KLOC.",
+      "notes": "KLOC=26.331, schedule_months=12.86, avg_staff=5.79, hours=11311.84"
+    },
+    {
+      "metric": "Schedule variance",
+      "goal_id": "G5",
+      "question_id": "Q5.3",
+      "version": "v1.14.0",
+      "value": null,
+      "unit": "%",
+      "tool": "Jira Versions API",
+      "method": "(actual_duration - planned_duration) / planned_duration * 100",
+      "notes": "Jira version 1.14.0 has startDate=2023-06-22, releaseDate=2024-02-18, Git tag date=2024-02-18.",
+      "reason": "Jira records only actual startDate/releaseDate (and 0 sampled issues had a planned duedate); no planned schedule baseline exists.",
+      "assumption": "Without an external planned release schedule baseline, schedule variance cannot be measured and is reported as null rather than invented."
+    },
+    {
+      "metric": "Cost variance",
+      "goal_id": "G5",
+      "question_id": "Q5.4",
+      "version": "v1.14.0",
+      "value": null,
+      "unit": "%",
+      "tool": "Project budget records",
+      "method": "(actual_cost - planned_cost) / planned_cost * 100",
+      "notes": "Open-source project has no public payroll, timesheet, or budget baseline.",
+      "reason": "No planned budget or actual cost/hours data is published in the open-source repository.",
+      "assumption": "Cost variance is reported as null instead of fabricating synthetic cost figures."
+    }
+  ]
+}

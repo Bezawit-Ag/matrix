@@ -1,0 +1,15 @@
+# Checked-out source repositories (large, reproducible via scripts/checkout.py)
+workdir/
+
+# Secrets & local environment
+.env
+.env.*
+
+# Python / Node build and virtual environment artifacts
+__pycache__/
+*.pyc
+*.pyo
+backend/venv/
+backend/data/
+frontend/node_modules/
+frontend/dist/

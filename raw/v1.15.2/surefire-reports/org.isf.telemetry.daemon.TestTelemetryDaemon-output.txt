@@ -1,0 +1,26 @@
+[18/Dec/2026 14:22:18] [:] INFO - File telemetry.properties loaded.
+Exception in thread "Thread-12" java.lang.NullPointerException: Cannot invoke "org.isf.telemetry.manager.TelemetryManager.retrieveSettings()" because "this.telemetryManager" is null
+	at org.isf.telemetry.daemon.TelemetryDaemon.run(TelemetryDaemon.java:113)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[18/Dec/2026 14:22:19] [:] INFO - Stopping Telemetry Daemon...
+[18/Dec/2026 14:22:19] [:] INFO - Stopping Telemetry Daemon...
+Exception in thread "Thread-14" java.lang.NullPointerException: Cannot invoke "org.isf.telemetry.manager.TelemetryManager.retrieveSettings()" because "this.telemetryManager" is null
+	at org.isf.telemetry.daemon.TelemetryDaemon.run(TelemetryDaemon.java:113)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Exception in thread "Thread-15" java.lang.NullPointerException: Cannot invoke "org.isf.telemetry.manager.TelemetryManager.retrieveSettings()" because "this.telemetryManager" is null
+	at org.isf.telemetry.daemon.TelemetryDaemon.run(TelemetryDaemon.java:113)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[18/Dec/2026 14:22:21] [:] INFO - Stopping Telemetry Daemon...
+Exception in thread "Thread-16" java.lang.NullPointerException: Cannot invoke "org.isf.telemetry.manager.TelemetryManager.retrieveSettings()" because "this.telemetryManager" is null
+	at org.isf.telemetry.daemon.TelemetryDaemon.run(TelemetryDaemon.java:113)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Exception in thread "Thread-17" java.lang.NullPointerException: Cannot invoke "org.isf.telemetry.manager.TelemetryManager.retrieveSettings()" because "this.telemetryManager" is null
+	at org.isf.telemetry.daemon.TelemetryDaemon.run(TelemetryDaemon.java:113)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+[18/Dec/2026 14:22:22] [:] INFO - Stopping Telemetry Daemon...
+[18/Dec/2026 14:22:22] [:] INFO - Stopping Telemetry Daemon...
+[18/Dec/2026 14:22:22] [:] INFO - Restarting Telemetry Daemon...
+[18/Dec/2026 14:22:22] [:] INFO - Stopping Telemetry Daemon...
+Exception in thread "Thread-19" java.lang.NullPointerException: Cannot invoke "org.isf.telemetry.manager.TelemetryManager.retrieveSettings()" because "this.telemetryManager" is null
+	at org.isf.telemetry.daemon.TelemetryDaemon.run(TelemetryDaemon.java:113)
+	at java.base/java.lang.Thread.run(Thread.java:840)

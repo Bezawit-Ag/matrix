@@ -1,0 +1,365 @@
+{
+  "goal_id": "G2",
+  "goal": "Object-oriented design",
+  "version": "v1.15.2",
+  "scope": "Compiled project classes in target/classes/ only (dependencies and Java SDK classes excluded)",
+  "classes_analyzed": 381,
+  "statistics": {
+    "WMC": {
+      "mean": 10.02,
+      "median": 7.0,
+      "max": 129,
+      "p90": 23.0,
+      "worst_10": [
+        {
+          "class_name": "org.isf.anamnesis.model.PatientHistory",
+          "value": 129
+        },
+        {
+          "class_name": "org.isf.patient.model.Patient",
+          "value": 67
+        },
+        {
+          "class_name": "org.isf.admission.model.Admission",
+          "value": 64
+        },
+        {
+          "class_name": "org.isf.dicom.model.FileDicom",
+          "value": 61
+        },
+        {
+          "class_name": "org.isf.stat.manager.JasperReportsManager",
+          "value": 53
+        },
+        {
+          "class_name": "org.isf.opd.model.Opd",
+          "value": 47
+        },
+        {
+          "class_name": "org.isf.examination.model.PatientExamination",
+          "value": 43
+        },
+        {
+          "class_name": "org.isf.ward.model.Ward",
+          "value": 37
+        },
+        {
+          "class_name": "org.isf.medicalstock.service.MedicalStockIoOperations",
+          "value": 37
+        },
+        {
+          "class_name": "org.isf.medicalinventory.manager.MedicalInventoryManager",
+          "value": 37
+        }
+      ]
+    },
+    "DIT": {
+      "mean": 1.34,
+      "median": 1.0,
+      "max": 6,
+      "p90": 2.0,
+      "worst_10": [
+        {
+          "class_name": "org.isf.utils.sms.SetupGSM",
+          "value": 6
+        },
+        {
+          "class_name": "org.isf.dicom.manager.AbstractThumbnailViewGui",
+          "value": 5
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHReportException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHOperationNotAllowedException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHInvalidSQLException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHDicomException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHDataValidationException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHDataLockFailureException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHDataIntegrityViolationException",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHDBConnectionException",
+          "value": 4
+        }
+      ]
+    },
+    "NOC": {
+      "mean": 0.21,
+      "median": 0.0,
+      "max": 57,
+      "p90": 0.0,
+      "worst_10": [
+        {
+          "class_name": "org.isf.utils.db.Auditable",
+          "value": 57
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHServiceException",
+          "value": 8
+        },
+        {
+          "class_name": "org.isf.generaldata.ConfigurationProperties",
+          "value": 8
+        },
+        {
+          "class_name": "org.isf.telemetry.envdatacollector.AbstractDataCollector",
+          "value": 4
+        },
+        {
+          "class_name": "org.isf.telemetry.envdatacollector.collectors.remote.common.GeoIpInfoCommonService",
+          "value": 2
+        },
+        {
+          "class_name": "org.isf.telemetry.envdatacollector.collectors.remote.common.GeoIpInfoBean",
+          "value": 2
+        },
+        {
+          "class_name": "org.isf.xmpp.service.Server",
+          "value": 0
+        },
+        {
+          "class_name": "org.isf.xmpp.manager.Interaction",
+          "value": 0
+        },
+        {
+          "class_name": "org.isf.ward.service.WardIoOperations",
+          "value": 0
+        },
+        {
+          "class_name": "org.isf.ward.service.WardIoOperationRepository",
+          "value": 0
+        }
+      ]
+    },
+    "CBO": {
+      "mean": 7.79,
+      "median": 5.0,
+      "max": 121,
+      "p90": 15.0,
+      "worst_10": [
+        {
+          "class_name": "org.isf.utils.exception.OHServiceException",
+          "value": 121
+        },
+        {
+          "class_name": "org.isf.generaldata.MessageBundle",
+          "value": 71
+        },
+        {
+          "class_name": "org.isf.utils.exception.model.OHExceptionMessage",
+          "value": 65
+        },
+        {
+          "class_name": "org.isf.utils.db.Auditable",
+          "value": 58
+        },
+        {
+          "class_name": "org.isf.patient.model.Patient",
+          "value": 54
+        },
+        {
+          "class_name": "org.isf.utils.time.TimeTools",
+          "value": 49
+        },
+        {
+          "class_name": "org.isf.utils.exception.OHDataValidationException",
+          "value": 43
+        },
+        {
+          "class_name": "org.isf.stat.manager.JasperReportsManager",
+          "value": 34
+        },
+        {
+          "class_name": "org.isf.ward.model.Ward",
+          "value": 32
+        },
+        {
+          "class_name": "org.isf.medicalinventory.manager.MedicalInventoryManager",
+          "value": 32
+        }
+      ]
+    },
+    "RFC": {
+      "mean": 22.95,
+      "median": 14.0,
+      "max": 175,
+      "p90": 52.0,
+      "worst_10": [
+        {
+          "class_name": "org.isf.stat.manager.JasperReportsManager",
+          "value": 175
+        },
+        {
+          "class_name": "org.isf.medicalinventory.manager.MedicalInventoryManager",
+          "value": 167
+        },
+        {
+          "class_name": "org.isf.dicom.manager.FileSystemDicomManager",
+          "value": 160
+        },
+        {
+          "class_name": "org.isf.medicalstock.service.MedicalStockIoOperations",
+          "value": 154
+        },
+        {
+          "class_name": "org.isf.dicom.manager.SourceFiles",
+          "value": 136
+        },
+        {
+          "class_name": "org.isf.anamnesis.model.PatientHistory",
+          "value": 130
+        },
+        {
+          "class_name": "org.isf.menu.service.MenuIoOperations",
+          "value": 110
+        },
+        {
+          "class_name": "org.isf.utils.excel.ExcelExporter",
+          "value": 105
+        },
+        {
+          "class_name": "org.isf.patient.manager.PatientBrowserManager",
+          "value": 105
+        },
+        {
+          "class_name": "org.isf.visits.manager.VisitManager",
+          "value": 101
+        }
+      ]
+    },
+    "LCOM": {
+      "mean": 71.89,
+      "median": 3.0,
+      "max": 8106,
+      "p90": 139.0,
+      "worst_10": [
+        {
+          "class_name": "org.isf.anamnesis.model.PatientHistory",
+          "value": 8106
+        },
+        {
+          "class_name": "org.isf.admission.model.Admission",
+          "value": 1826
+        },
+        {
+          "class_name": "org.isf.patient.model.Patient",
+          "value": 1729
+        },
+        {
+          "class_name": "org.isf.dicom.model.FileDicom",
+          "value": 1408
+        },
+        {
+          "class_name": "org.isf.opd.model.Opd",
+          "value": 957
+        },
+        {
+          "class_name": "org.isf.examination.model.PatientExamination",
+          "value": 777
+        },
+        {
+          "class_name": "org.isf.accounting.model.Bill",
+          "value": 504
+        },
+        {
+          "class_name": "org.isf.ward.model.Ward",
+          "value": 470
+        },
+        {
+          "class_name": "org.isf.medicalinventory.manager.MedicalInventoryManager",
+          "value": 442
+        },
+        {
+          "class_name": "org.isf.therapy.model.TherapyRow",
+          "value": 441
+        }
+      ]
+    }
+  },
+  "metrics": [
+    {
+      "metric": "WMC",
+      "goal_id": "G2",
+      "question_id": "Q2.1",
+      "version": "v1.15.2",
+      "value": 10.02,
+      "unit": "methods",
+      "tool": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+      "method": "Mean WMC across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+      "notes": "median=7.0, p90=23.0, max=129"
+    },
+    {
+      "metric": "DIT",
+      "goal_id": "G2",
+      "question_id": "Q2.2",
+      "version": "v1.15.2",
+      "value": 1.34,
+      "unit": "levels",
+      "tool": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+      "method": "Mean DIT across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+      "notes": "median=1.0, p90=2.0, max=6"
+    },
+    {
+      "metric": "NOC",
+      "goal_id": "G2",
+      "question_id": "Q2.3",
+      "version": "v1.15.2",
+      "value": 0.21,
+      "unit": "subclasses",
+      "tool": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+      "method": "Mean NOC across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+      "notes": "median=0.0, p90=0.0, max=57"
+    },
+    {
+      "metric": "CBO",
+      "goal_id": "G2",
+      "question_id": "Q2.4",
+      "version": "v1.15.2",
+      "value": 7.79,
+      "unit": "classes",
+      "tool": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+      "method": "Mean CBO across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+      "notes": "median=5.0, p90=15.0, max=121"
+    },
+    {
+      "metric": "RFC",
+      "goal_id": "G2",
+      "question_id": "Q2.5",
+      "version": "v1.15.2",
+      "value": 22.95,
+      "unit": "methods",
+      "tool": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+      "method": "Mean RFC across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+      "notes": "median=14.0, p90=52.0, max=175"
+    },
+    {
+      "metric": "LCOM",
+      "goal_id": "G2",
+      "question_id": "Q2.6",
+      "version": "v1.15.2",
+      "value": 71.89,
+      "unit": "pairs",
+      "tool": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+      "method": "Mean LCOM across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+      "notes": "median=3.0, p90=139.0, max=8106"
+    }
+  ]
+}

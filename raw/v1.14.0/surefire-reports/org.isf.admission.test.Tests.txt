@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.isf.admission.test.Tests
+-------------------------------------------------------------------------------
+Tests run: 124, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 13.29 s -- in org.isf.admission.test.Tests

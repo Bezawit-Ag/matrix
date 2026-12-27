@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+workdir/
+tools/
+docs/
+ckjm_results/
+backend/venv/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+**/__pycache__/
+*.pyc
+*.pyo

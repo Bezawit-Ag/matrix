@@ -1,0 +1,5 @@
+[18/Dec/2026 14:20:17] [:] INFO - File settings.properties loaded.
+[18/Dec/2026 14:20:17] [:] WARN - >> MODE property not found: default is 
+[18/Dec/2026 14:20:19] [:] ERROR - Error during API call: somebadaddress.xxx executing GET https://somebadaddress.xxx
+[18/Dec/2026 14:20:20] [:] ERROR - Error during API call: somebadaddress.xxx executing GET https://somebadaddress.xxx
+[18/Dec/2026 14:20:20] [:] WARN - Missing or malformed configuration URL (must start with 'http:// or https://'): some.properties

@@ -1,0 +1,196 @@
+[
+  {
+    "sha": "362d657fd6",
+    "subject": "Merge pull request #1236 from informatici/dependabot/maven/org.slf4j-slf4j-api-2.0.11",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "f014c3461d",
+    "subject": "OP-1168 Fix demo data",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1168"
+    ]
+  },
+  {
+    "sha": "e56ce20d34",
+    "subject": "Merge pull request #1181 from informatici/dependabot/maven/com.drewnoakes-metadata-extractor-2.19.0",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "57559dd76e",
+    "subject": "OP-1130 improve JPA methods - medicalstockward package (#1187)",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1130"
+    ]
+  },
+  {
+    "sha": "b956496fde",
+    "subject": "OH2-258 | Change the value of enum LaboratoryStatus in lowercase (#1192)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "c60ba5292e",
+    "subject": "Merge pull request #1217 from informatici/dependabot/maven/com.github.librepdf-openpdf-1.3.35",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "fec828b353",
+    "subject": "OP-1167 Add error for unexpected condition on lot management (#1235)",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1167"
+    ]
+  },
+  {
+    "sha": "5880db1623",
+    "subject": "Chore: combine recent dependabot upgrades (#1069)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "5c6f5e81c9",
+    "subject": "Chore(deps): Bump org.dcm4che:dcm4che-image from 5.31.0 to 5.31.2 (#1226)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "e1253c723f",
+    "subject": "OH2-205: Add code generation on swagger (#1035)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "99e02ba1f5",
+    "subject": "Merge pull request #1112 from informatici/dependabot/maven/jasperreports.version-6.20.6",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "9a8deb3e62",
+    "subject": "Merge pull request #1264 from informatici/dependabot/maven/org.junit.jupiter-junit-jupiter-engine-5.10.2",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "7cbb0b422b",
+    "subject": "Merge pull request #1263 from informatici/dependabot/maven/org.assertj-assertj-core-3.25.3",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "09a9ecd093",
+    "subject": "OP-1016 upgrade to Java 17 (#1167)",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1016"
+    ]
+  },
+  {
+    "sha": "96362334a3",
+    "subject": "Merge pull request #1196 from informatici/dependabot/maven/org.apache.maven.plugins-maven-surefire-plugin-3.2.3",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "1c2977f6d3",
+    "subject": "Merge pull request #1184 from informatici/dependabot/maven/com.github.librepdf-openpdf-1.3.33",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "826e5c747c",
+    "subject": "OP-1125: More org.isf.utils.table package to GUI (#1094)",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1125"
+    ]
+  },
+  {
+    "sha": "c627d8e82f",
+    "subject": "Merge pull request #1015 from informatici/dependabot/maven/com.sun.xml.bind-jaxb-core-4.0.3",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "4b4ff504e3",
+    "subject": "OP-1179 Change DailyRollingFileAppender to RollingFileAppender (#1267)",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1179"
+    ]
+  },
+  {
+    "sha": "699f505e6f",
+    "subject": "Chore: use single character in String.indexOf() method (#1056)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "9246dea020",
+    "subject": "Merge pull request #1169 from informatici/dependabot/maven/org.dcm4che-dcm4che-core-5.31.2",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "17a69e6a78",
+    "subject": "Merge pull request #1109 from informatici/dependabot/maven/org.apache.poi-poi-ooxml-5.2.4",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "654499a358",
+    "subject": "Chore(deps): Bump org.apache.maven.plugins:maven-surefire-plugin",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "870a14052d",
+    "subject": "Merge branch 'develop' into dependabot/maven/jasperreports.version-6.20.6",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "7e66293697",
+    "subject": "Chore: remove unused import (#1040)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "7c207d7c15",
+    "subject": "Merge pull request #1183 from informatici/dependabot/maven/io.github.openfeign-feign-gson-13.1",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "3416e5ec1c",
+    "subject": "Chore: update to SpringFramework 5.3.32 (#1272)",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "a6d2b8c3db",
+    "subject": "Merge pull request #1206 from informatici/dependabot/maven/org.springframework.cloud-spring-cloud-starter-openfeign-3.1.9",
+    "references_issue_key": false,
+    "jira_keys": []
+  },
+  {
+    "sha": "12bed96871",
+    "subject": "OP-1130 improve JPA methods - supplier package (#1154)",
+    "references_issue_key": true,
+    "jira_keys": [
+      "OP-1130"
+    ]
+  },
+  {
+    "sha": "63920ea31b",
+    "subject": "Merge pull request #1214 from informatici/dependabot/maven/com.fasterxml.jackson.core-jackson-annotations-2.16.1",
+    "references_issue_key": false,
+    "jira_keys": []
+  }
+]

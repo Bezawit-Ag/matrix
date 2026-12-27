@@ -1,0 +1,102 @@
+{
+  "goal_id": "G3",
+  "goal": "Testing and quality",
+  "version": "v1.14.0",
+  "test_run_summary": {
+    "tests_run": 2015,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 7,
+    "passed": 2008,
+    "duration_seconds": 125.99,
+    "pass_rate_pct": 100.0
+  },
+  "jacoco_summary": {
+    "covered": 7155,
+    "missed": 3935,
+    "total": 11090,
+    "pct": 64.52,
+    "branch_covered": 2208,
+    "branch_missed": 1314,
+    "branch_total": 3522,
+    "branch_pct": 62.69
+  },
+  "metrics": [
+    {
+      "metric": "Defect density",
+      "goal_id": "G3",
+      "question_id": "Q3.1",
+      "version": "v1.14.0",
+      "value": 0.342,
+      "unit": "defects/KLOC",
+      "tool": "Jira REST API v3 (OP, component=oh-core) + Step 4 SLOC",
+      "method": "Bug Fixes issues in release interval (fixVersion or created in window) divided by src/main/java KLOC.",
+      "notes": "bugs=9, KLOC=26.331",
+      "assumption": "Uses Jira `Bug Fixes` under component=oh-core because GitHub Issues are disabled on openhospital-core."
+    },
+    {
+      "metric": "Mean Time to Repair (MTTR)",
+      "goal_id": "G3",
+      "question_id": "Q3.2",
+      "version": "v1.14.0",
+      "value": 662.13,
+      "unit": "hours",
+      "tool": "Jira REST API v3 (OP, component=oh-core)",
+      "method": "Mean (resolutiondate - created) in hours across resolved Bug Fixes issues in release interval.",
+      "notes": "resolved_bugs=8/9, median_hours=78.2",
+      "assumption": "Measured from Jira issue creation to resolutiondate across resolved Bug Fixes issues."
+    },
+    {
+      "metric": "Defect removal efficiency (DRE)",
+      "goal_id": "G3",
+      "question_id": "Q3.3",
+      "version": "v1.14.0",
+      "value": 80.0,
+      "unit": "%",
+      "tool": "Jira REST API v3 (OP, component=oh-core)",
+      "method": "DRE = bugs_closed_before_release / (bugs_closed_before_release + bugs_reported_within_90d_after_release) * 100.",
+      "notes": "pre_release_closed=8, post_release_90d_reported=2",
+      "assumption": "Post-release window defined as 90 days immediately following tag date (2024-02-18 to 2024-05-18)."
+    },
+    {
+      "metric": "Test coverage",
+      "goal_id": "G3",
+      "question_id": "Q3.4",
+      "version": "v1.14.0",
+      "value": 64.52,
+      "unit": "%",
+      "tool": "JaCoCo (jacoco-maven-plugin 0.8.12)",
+      "method": "Line coverage = covered_lines / (covered_lines + missed_lines) * 100 from jacoco.xml (via temporary pom_jacoco.xml copy)",
+      "notes": "Line coverage 64.52% (7155/11090 lines); Branch coverage 62.69% (2208/3522)."
+    },
+    {
+      "metric": "Test pass rate",
+      "goal_id": "G3",
+      "question_id": "Q3.5",
+      "version": "v1.14.0",
+      "value": 100.0,
+      "unit": "%",
+      "tool": "Maven Surefire",
+      "method": "Pass rate = (tests_run - skipped - failures - errors) / (tests_run - skipped) * 100",
+      "notes": "Run=2015, Failures=0, Errors=0, Skipped=7, Duration=125.99s"
+    },
+    {
+      "metric": "Code duplication",
+      "goal_id": "G3",
+      "question_id": "Q3.6",
+      "version": "v1.14.0",
+      "value": 1.82,
+      "unit": "%",
+      "tool": "Pygments JavaLexer 100-token clone detector (PMD CPD equivalent)",
+      "method": "Minimum 100 normalized Java tokens (excluding whitespace & comments); duplicated_lines / code_lines * 100.",
+      "notes": "duplicated_lines=478 of 26331 code lines across 31 clone regions."
+    }
+  ],
+  "duplication_summary": {
+    "min_tokens": 100,
+    "duplicated_lines": 478,
+    "total_code_lines": 26331,
+    "duplication_percentage": 1.82,
+    "clone_regions_count": 31
+  }
+}

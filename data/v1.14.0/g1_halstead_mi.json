@@ -1,0 +1,135 @@
+{
+  "goal_id": "G1",
+  "goal": "Size and complexity",
+  "version": "v1.14.0",
+  "parser_status": {
+    "total_files": 360,
+    "parsed_successfully": 360,
+    "syntax_error_files": []
+  },
+  "project_halstead": {
+    "n1": 79,
+    "n2": 8432,
+    "N1": 93062,
+    "N2": 73195,
+    "vocabulary": 8511,
+    "length": 166257,
+    "volume": 2170503.91,
+    "difficulty": 342.88,
+    "effort": 744222380.66,
+    "estimated_bugs": 723.5013,
+    "sum_of_file_volumes": 1183924.54,
+    "sum_of_file_estimated_bugs": 394.64
+  },
+  "maintainability_index": {
+    "reported_scale": "normalized_0_to_100",
+    "mean_mi_normalized": 42.01,
+    "mean_mi_raw": 71.84,
+    "lowest_10_files": [
+      {
+        "file": "src/main/java/org/isf/stat/manager/JasperReportsManager.java",
+        "mi_normalized": 3.23,
+        "mi_raw": 5.52,
+        "loc": 784,
+        "avg_cc": 2.41,
+        "volume": 57189.93
+      },
+      {
+        "file": "src/main/java/org/isf/utils/db/BCrypt.java",
+        "mi_normalized": 7.13,
+        "mi_raw": 12.2,
+        "loc": 542,
+        "avg_cc": 4.14,
+        "volume": 46354.52
+      },
+      {
+        "file": "src/main/java/org/isf/utils/excel/ExcelExporter.java",
+        "mi_normalized": 9.12,
+        "mi_raw": 15.59,
+        "loc": 521,
+        "avg_cc": 4.25,
+        "volume": 27167.02
+      },
+      {
+        "file": "src/main/java/org/isf/anamnesis/model/PatientHistory.java",
+        "mi_normalized": 9.76,
+        "mi_raw": 16.68,
+        "loc": 567,
+        "avg_cc": 1.0,
+        "volume": 19527.67
+      },
+      {
+        "file": "src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java",
+        "mi_normalized": 10.43,
+        "mi_raw": 17.83,
+        "loc": 460,
+        "avg_cc": 3.28,
+        "volume": 27177.13
+      },
+      {
+        "file": "src/main/java/org/isf/dicom/manager/SourceFiles.java",
+        "mi_normalized": 10.49,
+        "mi_raw": 17.94,
+        "loc": 438,
+        "avg_cc": 8.07,
+        "volume": 25050.09
+      },
+      {
+        "file": "src/main/java/org/isf/patient/model/Patient.java",
+        "mi_normalized": 11.21,
+        "mi_raw": 19.16,
+        "loc": 478,
+        "avg_cc": 1.3,
+        "volume": 20353.26
+      },
+      {
+        "file": "src/main/java/org/isf/dicom/model/FileDicom.java",
+        "mi_normalized": 13.32,
+        "mi_raw": 22.78,
+        "loc": 407,
+        "avg_cc": 1.1,
+        "volume": 16895.11
+      },
+      {
+        "file": "src/main/java/org/isf/admission/model/Admission.java",
+        "mi_normalized": 14.96,
+        "mi_raw": 25.58,
+        "loc": 363,
+        "avg_cc": 1.05,
+        "volume": 14124.64
+      },
+      {
+        "file": "src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java",
+        "mi_normalized": 15.56,
+        "mi_raw": 26.61,
+        "loc": 308,
+        "avg_cc": 4.61,
+        "volume": 16522.93
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "metric": "Halstead volume (project)",
+      "goal_id": "G1",
+      "question_id": "Q1.3",
+      "version": "v1.14.0",
+      "value": 2170503.91,
+      "unit": "bits",
+      "tool": "tree-sitter-java 0.23.5 CST parser",
+      "method": "Project-wide Halstead V = (N1+N2)*log2(n1+n2) over all Java tokens in src/main/java (comments excluded).",
+      "notes": "n1=79, n2=8432, N1=93062, N2=73195, difficulty=342.88, effort=744222380.66, est_bugs=723.5013; parsed_clean=360/360"
+    },
+    {
+      "metric": "Maintainability Index (normalized 0-100)",
+      "goal_id": "G1",
+      "question_id": "Q1.4",
+      "version": "v1.14.0",
+      "value": 42.01,
+      "unit": "0-100 scale",
+      "tool": "tree-sitter-java + Lizard CC + Step 4 SLOC",
+      "method": "Mean per-file MI_norm = clamp(0, 100, (171 - 5.2*ln(V) - 0.23*CC_avg - 16.2*ln(LOC)) * 100 / 171).",
+      "notes": "Reported normalized 0-100 MI=42.01 (raw SEI mean MI=71.84)."
+    }
+  ]
+}

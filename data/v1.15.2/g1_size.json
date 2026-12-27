@@ -1,0 +1,103 @@
+{
+  "goal_id": "G1",
+  "goal": "Size and complexity",
+  "version": "v1.15.2",
+  "scope": "src/main/java only (tests, generated code, target/, resources, and third-party dirs excluded)",
+  "summary": {
+    "total_loc": 50923,
+    "code_lines": 28082,
+    "comment_lines": 16115,
+    "blank_lines": 6726,
+    "file_count": 370,
+    "class_count": 380,
+    "method_count": 3241,
+    "average_cyclomatic_complexity": 1.62,
+    "max_cyclomatic_complexity": 80,
+    "top_10_most_complex_methods": [
+      {
+        "name": "AdmissionBrowserManager::validateAdmission",
+        "file": "src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java",
+        "ccn": 80,
+        "line": 277
+      },
+      {
+        "name": "SourceFiles::loadDicom",
+        "file": "src/main/java/org/isf/dicom/manager/SourceFiles.java",
+        "ccn": 64,
+        "line": 253
+      },
+      {
+        "name": "MovStockInsertingManager::validateMovement",
+        "file": "src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java",
+        "ccn": 32,
+        "line": 70
+      },
+      {
+        "name": "PatientVaccine::equals",
+        "file": "src/main/java/org/isf/patvac/model/PatientVaccine.java",
+        "ccn": 26,
+        "line": 171
+      },
+      {
+        "name": "OpdBrowserManager::validateOpd",
+        "file": "src/main/java/org/isf/opd/manager/OpdBrowserManager.java",
+        "ccn": 25,
+        "line": 79
+      },
+      {
+        "name": "MedicalInventoryManager::validateMedicalInventoryRow",
+        "file": "src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java",
+        "ccn": 18,
+        "line": 288
+      },
+      {
+        "name": "PatientBrowserManager::mergePatient",
+        "file": "src/main/java/org/isf/patient/manager/PatientBrowserManager.java",
+        "ccn": 18,
+        "line": 308
+      },
+      {
+        "name": "MedicalInventoryManager::validateMedicalWardInventoryRow",
+        "file": "src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java",
+        "ccn": 17,
+        "line": 415
+      },
+      {
+        "name": "DiseaseIoOperations::getDiseases",
+        "file": "src/main/java/org/isf/disease/service/DiseaseIoOperations.java",
+        "ccn": 16,
+        "line": 97
+      },
+      {
+        "name": "Lot::equals",
+        "file": "src/main/java/org/isf/medicalstock/model/Lot.java",
+        "ccn": 16,
+        "line": 228
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "metric": "Lines of code (SLOC)",
+      "goal_id": "G1",
+      "question_id": "Q1.1",
+      "version": "v1.15.2",
+      "value": 28082,
+      "unit": "lines",
+      "tool": "Python Java LOC classifier (cloc equivalent)",
+      "method": "Counts physical, code (SLOC), comment, and blank lines in src/main/java only (excludes tests, config, generated, target/).",
+      "notes": "total_loc=50923, comment_lines=16115, blank_lines=6726, files=370, classes=380"
+    },
+    {
+      "metric": "Cyclomatic complexity",
+      "goal_id": "G1",
+      "question_id": "Q1.2",
+      "version": "v1.15.2",
+      "value": 1.62,
+      "unit": "avg CCN/method",
+      "tool": "Lizard 1.26.1 (python -m lizard -l java --csv)",
+      "method": "McCabe cyclomatic complexity averaged across all Java methods in src/main/java.",
+      "notes": "method_count=3241, max_ccn=80"
+    }
+  ]
+}

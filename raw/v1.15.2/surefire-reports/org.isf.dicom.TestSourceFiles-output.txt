@@ -1,0 +1,11 @@
+[18/Dec/2026 14:19:51] [:] INFO - Could not detect default configuration classes for test class [org.isf.dicom.TestSourceFiles]: TestSourceFiles does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:19:51] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.dicom.TestSourceFiles
+[18/Dec/2026 14:19:53] [:] ERROR - loadDicomDir: angal.dicom.thefileisnotindicomformat.fmt.msg
+[18/Dec/2026 14:19:53] [:] ERROR - loadDicomDir
+java.lang.NullPointerException: Cannot invoke "org.isf.dicom.manager.AbstractDicomLoader.setLoaded(int)" because "this.dicomLoader" is null
+	at org.isf.dicom.manager.SourceFiles.loadDicomDir(SourceFiles.java:136)
+	at org.isf.dicom.manager.SourceFiles.run(SourceFiles.java:97)
+Exception in thread "Thread-5" java.lang.NullPointerException: Cannot invoke "org.isf.dicom.manager.AbstractDicomLoader.setVisible(boolean)" because "this.dicomLoader" is null
+	at org.isf.dicom.manager.SourceFiles.run(SourceFiles.java:101)
+[18/Dec/2026 14:19:53] [:] ERROR - DICOM: Unparsable SeriesDate: date=null  time=null
+[18/Dec/2026 14:19:53] [:] ERROR - DICOM: Unparsable SeriesDate: date=null  time=null

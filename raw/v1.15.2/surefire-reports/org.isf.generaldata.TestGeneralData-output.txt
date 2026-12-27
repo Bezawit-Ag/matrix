@@ -1,0 +1,2 @@
+[18/Dec/2026 14:20:22] [:] INFO - File settings.properties loaded.
+[18/Dec/2026 14:20:22] [:] WARN - >> MODE property not found: default is 

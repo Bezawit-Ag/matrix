@@ -1,0 +1,318 @@
+{
+  "goal_id": "G4",
+  "goal": "Requirements change",
+  "version": "v1.15.2",
+  "interval": {
+    "git_range": "v1.14.0..v1.15.2",
+    "start_date_utc": "2024-02-18T19:11:38+00:00",
+    "end_date_utc": "2026-10-07T08:34:42+00:00",
+    "fix_versions": [
+      "1.14.1",
+      "1.14.2",
+      "1.15.0",
+      "1.15.1",
+      "1.15.2"
+    ]
+  },
+  "commit_sample_30": {
+    "sample_size": 30,
+    "with_issue_key": 19,
+    "pct_with_issue_key": 63.33,
+    "items": [
+      {
+        "sha": "7ed00557e2",
+        "subject": "OP-1239 found another instance that needed to be changed (#1349)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1239"
+        ]
+      },
+      {
+        "sha": "4a3bfb5ab7",
+        "subject": "OP-1354 Make SMS sender failure test deterministic (#1582)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1354"
+        ]
+      },
+      {
+        "sha": "21ac49d7ec",
+        "subject": "OP-1461 Report an unknown log folder instead of throwing a NullPointerException (#1677)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1461"
+        ]
+      },
+      {
+        "sha": "c1d4507a6d",
+        "subject": "Merge pull request #1300 from intesys/OP-1185",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1185"
+        ]
+      },
+      {
+        "sha": "936f9bb576",
+        "subject": "OP-1332 OP-1199 OP-1200 Pharmacy Inventory feature (#1480)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1332",
+          "OP-1199",
+          "OP-1200"
+        ]
+      },
+      {
+        "sha": "48b4e96d3f",
+        "subject": "Merge pull request #1519 from dbmalkovsky/dbmSpringBootParent",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "3d92ccc0b7",
+        "subject": "Merge pull request #1531 from informatici/dependabot/maven/org.dcm4che-dcm4che-imageio-opencv-5.34.1",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "34814cc147",
+        "subject": "Merge pull request #1566 from informatici/dependabot/maven/jasperreports.version-7.0.6",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "fdde05a073",
+        "subject": "OP-1148: upgrade to Spring Boot 3.2.4 (#1303)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1148"
+        ]
+      },
+      {
+        "sha": "bcba6446a0",
+        "subject": "Merge pull request #1586 from informatici/OP-1409-remove-global-bean-definition-overriding-workaround",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1409"
+        ]
+      },
+      {
+        "sha": "f91943271e",
+        "subject": "Merge pull request #1332 from informatici/release_1_14_2",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "450bbd2e22",
+        "subject": "Merge branch 'develop' of https://github.com/intesys/openhospital-core into develop",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "708e133625",
+        "subject": "OP-1148 Fix upgrade to spring boot 3 2 (#1404)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1148"
+        ]
+      },
+      {
+        "sha": "238ddc73ac",
+        "subject": "Merge pull request #1589 from informatici/dependabot/maven/org.apache.logging.log4j-log4j-api-2.26.0",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "d21a82f607",
+        "subject": "OP-1293: handle both Linux and Windows paths (#1374)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1293"
+        ]
+      },
+      {
+        "sha": "5c891a4707",
+        "subject": "OP-1043 | Implement soft delete on user and usergroup (#1439)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1043"
+        ]
+      },
+      {
+        "sha": "0293f4a4ff",
+        "subject": "OP-1454 Fix Mov Stock Browser dates filter",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1454"
+        ]
+      },
+      {
+        "sha": "0ea13f728a",
+        "subject": "OP-214 Fix default fallback for report bundles",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-214"
+        ]
+      },
+      {
+        "sha": "4960379311",
+        "subject": "Ignore tag pushes in CI",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "3a087a2268",
+        "subject": "Chore(deps): Bump org.apache.logging.log4j:log4j-core",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "097e845ae9",
+        "subject": "Bump org.dcm4che:dcm4che-imageio-opencv from 5.33.1 to 5.34.0",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "9626216721",
+        "subject": "Chore: previous test proves it is empty so remove next test (#1420)",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "5e34411be3",
+        "subject": "OP-1291: Testing Coverage Improvements for SessionAudit module (#1367)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1291"
+        ]
+      },
+      {
+        "sha": "5e47a400ab",
+        "subject": "OP-1457 Fix the two statements that make the demo data fail to load (#1674)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1457"
+        ]
+      },
+      {
+        "sha": "79e00e4c87",
+        "subject": "OP-1322: validate user name (#1388)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1322"
+        ]
+      },
+      {
+        "sha": "1b53f3e793",
+        "subject": "Merge pull request #1537 from informatici/develop",
+        "references_issue_key": false,
+        "jira_keys": []
+      },
+      {
+        "sha": "396c0d59ec",
+        "subject": "OP-1213 Use Constructor injection for Core packages starting with O and P (#1318)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1213"
+        ]
+      },
+      {
+        "sha": "ebec0f286f",
+        "subject": "OP-1217 Add Medical Stock Feature (#1338)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1217"
+        ]
+      },
+      {
+        "sha": "77b048275d",
+        "subject": "OP-1235 Use Constructor injection for Core packages starting with T -> W (#1326)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1235"
+        ]
+      },
+      {
+        "sha": "df0d8e855c",
+        "subject": "OP-1305 | Confirm Inventory (#1436)",
+        "references_issue_key": true,
+        "jira_keys": [
+          "OP-1305"
+        ]
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "metric": "Requirements volatility",
+      "goal_id": "G4",
+      "question_id": "Q4.1",
+      "version": "v1.15.2",
+      "value": 14.94,
+      "unit": "%",
+      "tool": "Jira REST API v3 (OP, component=oh-core) [proxy]",
+      "method": "Proxy: (New Features + Improvements issues) / total oh-core issues in release interval * 100.",
+      "notes": "req_change_issues=23, total_issues=154",
+      "assumption": "Proxy: without an external SRS baseline, Jira `New Features` + `Improvements` represent requirement changes out of total release issues."
+    },
+    {
+      "metric": "Requirement stability",
+      "goal_id": "G4",
+      "question_id": "Q4.2",
+      "version": "v1.15.2",
+      "value": 85.06,
+      "unit": "%",
+      "tool": "Jira REST API v3 (OP, component=oh-core) [proxy]",
+      "method": "Complement of requirements volatility: 100 - requirements_volatility_pct.",
+      "notes": "non_feature_issues=131/154",
+      "assumption": "Derived as 100% minus the requirements volatility proxy."
+    },
+    {
+      "metric": "Change request closure rate",
+      "goal_id": "G4",
+      "question_id": "Q4.3",
+      "version": "v1.15.2",
+      "value": 85.33,
+      "unit": "%",
+      "tool": "Jira REST API v3 (OP, component=oh-core)",
+      "method": "Resolved/Done change issues divided by total change issues in release interval * 100.",
+      "notes": "closed=128/150",
+      "assumption": "Counts Jira issues in status Done/Closed/Resolved (or with resolutiondate) over all interval change issues."
+    },
+    {
+      "metric": "Change implementation time",
+      "goal_id": "G4",
+      "question_id": "Q4.4",
+      "version": "v1.15.2",
+      "value": 3284.07,
+      "unit": "hours",
+      "tool": "Jira REST API v3 (OP, component=oh-core)",
+      "method": "Mean (resolutiondate - created) in hours across all resolved change issues in release interval.",
+      "notes": "resolved_changes=128, median_hours=771.86",
+      "assumption": "Uses Jira issue created-to-resolutiondate duration as change implementation time."
+    },
+    {
+      "metric": "Change impact",
+      "goal_id": "G4",
+      "question_id": "Q4.5",
+      "version": "v1.15.2",
+      "value": 5.15,
+      "unit": "files/commit",
+      "tool": "git log --numstat",
+      "method": "Average files modified per non-empty commit across v1.14.0..v1.15.2 (344 change commits).",
+      "notes": "total_commits=476",
+      "assumption": "Includes only commits in the git range that modified >= 1 file (empty merge commits excluded)."
+    },
+    {
+      "metric": "Traceability coverage",
+      "goal_id": "G4",
+      "question_id": "Q4.6",
+      "version": "v1.15.2",
+      "value": 84.42,
+      "unit": "%",
+      "tool": "git log + GitHub PRs + Jira OP",
+      "method": "Percentage of release oh-core Jira issues referenced by at least one commit message or PR title/body (`OP-\\d+`).",
+      "notes": "referenced_issues=130/154; 30_commit_random_sample=19/30 (63.33%)",
+      "assumption": "Requires developers to cite `OP-<number>` in commit messages or PR titles/bodies."
+    }
+  ]
+}

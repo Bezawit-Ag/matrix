@@ -1,0 +1,11 @@
+version: v1.15.2
+tag_exists: Yes
+tag_date: 2026-10-07
+src_main_java_files: 370
+src_main_classes: 380
+build_system: Maven (pom.xml)
+required_java: Java 17
+test_classes: 180 (in 171 files)
+commits_between_tags: 476 (v1.14.0..v1.15.2)
+whole_repo_commits: 2608
+repo_age: 11.3 yrs (2015-06-23 to 2026-10-07)

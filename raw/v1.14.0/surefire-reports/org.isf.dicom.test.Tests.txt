@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.isf.dicom.test.Tests
+-------------------------------------------------------------------------------
+Tests run: 26, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 2.112 s -- in org.isf.dicom.test.Tests

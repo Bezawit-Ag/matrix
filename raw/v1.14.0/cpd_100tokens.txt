@@ -1,0 +1,34 @@
+PMD-CPD Equivalent Java Token Clone Report (min_tokens=100)
+files_scanned: 360
+total_code_lines: 26331
+duplicated_lines: 478
+duplication_percentage: 1.82%
+matched_100token_windows: 406
+clone_regions_count: 31
+
+Top 25 duplicated token regions:
+  219 tokens | lines 501-528 | src/main/java/org/isf/utils/excel/ExcelExporter.java
+  219 tokens | lines 687-714 | src/main/java/org/isf/utils/excel/ExcelExporter.java
+  210 tokens | lines 225-244 | src/main/java/org/isf/utils/db/DbJpaUtil.java
+  209 tokens | lines 266-285 | src/main/java/org/isf/utils/db/DbJpaUtil.java
+  147 tokens | lines 209-232 | src/main/java/org/isf/dicom/model/FileDicom.java
+  147 tokens | lines 245-268 | src/main/java/org/isf/dicom/model/FileDicom.java
+  142 tokens | lines 297-310 | src/main/java/org/isf/utils/db/DbJpaUtil.java
+  138 tokens | lines 377-381 | src/main/java/org/isf/utils/db/BCrypt.java
+  129 tokens | lines 216-226 | src/main/java/org/isf/menu/service/MenuIoOperations.java
+  129 tokens | lines 244-254 | src/main/java/org/isf/menu/service/MenuIoOperations.java
+  129 tokens | lines 687-706 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  129 tokens | lines 706-725 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  115 tokens | lines 65-97 | src/main/java/org/isf/admtype/model/AdmissionType.java
+  115 tokens | lines 66-98 | src/main/java/org/isf/disctype/model/DischargeType.java
+  112 tokens | lines 501-515 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  112 tokens | lines 810-824 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  111 tokens | lines 55-66 | src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java
+  111 tokens | lines 55-66 | src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java
+  111 tokens | lines 52-63 | src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java
+  107 tokens | lines 189-202 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  107 tokens | lines 207-221 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  107 tokens | lines 737-754 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  107 tokens | lines 767-784 | src/main/java/org/isf/stat/manager/JasperReportsManager.java
+  103 tokens | lines 75-95 | src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java
+  103 tokens | lines 50-70 | src/main/java/org/isf/examination/service/ExaminationOperations.java

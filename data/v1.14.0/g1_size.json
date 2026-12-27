@@ -1,0 +1,103 @@
+{
+  "goal_id": "G1",
+  "goal": "Size and complexity",
+  "version": "v1.14.0",
+  "scope": "src/main/java only (tests, generated code, target/, resources, and third-party dirs excluded)",
+  "summary": {
+    "total_loc": 47879,
+    "code_lines": 26331,
+    "comment_lines": 15310,
+    "blank_lines": 6238,
+    "file_count": 360,
+    "class_count": 368,
+    "method_count": 2967,
+    "average_cyclomatic_complexity": 1.63,
+    "max_cyclomatic_complexity": 78,
+    "top_10_most_complex_methods": [
+      {
+        "name": "AdmissionBrowserManager::validateAdmission",
+        "file": "src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java",
+        "ccn": 78,
+        "line": 306
+      },
+      {
+        "name": "SourceFiles::loadDicom",
+        "file": "src/main/java/org/isf/dicom/manager/SourceFiles.java",
+        "ccn": 63,
+        "line": 253
+      },
+      {
+        "name": "MovStockInsertingManager::validateMovement",
+        "file": "src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java",
+        "ccn": 31,
+        "line": 65
+      },
+      {
+        "name": "PatientVaccine::equals",
+        "file": "src/main/java/org/isf/patvac/model/PatientVaccine.java",
+        "ccn": 26,
+        "line": 171
+      },
+      {
+        "name": "OpdBrowserManager::validateOpd",
+        "file": "src/main/java/org/isf/opd/manager/OpdBrowserManager.java",
+        "ccn": 25,
+        "line": 76
+      },
+      {
+        "name": "PatientBrowserManager::mergePatient",
+        "file": "src/main/java/org/isf/patient/manager/PatientBrowserManager.java",
+        "ccn": 18,
+        "line": 306
+      },
+      {
+        "name": "DiseaseIoOperations::getDiseases",
+        "file": "src/main/java/org/isf/disease/service/DiseaseIoOperations.java",
+        "ccn": 16,
+        "line": 95
+      },
+      {
+        "name": "Lot::equals",
+        "file": "src/main/java/org/isf/medicalstock/model/Lot.java",
+        "ccn": 16,
+        "line": 214
+      },
+      {
+        "name": "Malnutrition::equals",
+        "file": "src/main/java/org/isf/malnutrition/model/Malnutrition.java",
+        "ccn": 16,
+        "line": 171
+      },
+      {
+        "name": "AdmissionIoOperationRepositoryImpl::findPatientAdmissionsBySearchAndDateRanges",
+        "file": "src/main/java/org/isf/admission/service/AdmissionIoOperationRepositoryImpl.java",
+        "ccn": 15,
+        "line": 65
+      }
+    ]
+  },
+  "metrics": [
+    {
+      "metric": "Lines of code (SLOC)",
+      "goal_id": "G1",
+      "question_id": "Q1.1",
+      "version": "v1.14.0",
+      "value": 26331,
+      "unit": "lines",
+      "tool": "Python Java LOC classifier (cloc equivalent)",
+      "method": "Counts physical, code (SLOC), comment, and blank lines in src/main/java only (excludes tests, config, generated, target/).",
+      "notes": "total_loc=47879, comment_lines=15310, blank_lines=6238, files=360, classes=368"
+    },
+    {
+      "metric": "Cyclomatic complexity",
+      "goal_id": "G1",
+      "question_id": "Q1.2",
+      "version": "v1.14.0",
+      "value": 1.63,
+      "unit": "avg CCN/method",
+      "tool": "Lizard 1.26.1 (python -m lizard -l java --csv)",
+      "method": "McCabe cyclomatic complexity averaged across all Java methods in src/main/java.",
+      "notes": "method_count=2967, max_ccn=78"
+    }
+  ]
+}

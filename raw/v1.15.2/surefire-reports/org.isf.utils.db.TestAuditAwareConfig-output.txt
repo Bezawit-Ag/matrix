@@ -1,0 +1,2 @@
+[18/Dec/2026 14:22:39] [:] INFO - Could not detect default configuration classes for test class [org.isf.utils.db.TestAuditAwareConfig]: TestAuditAwareConfig does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:22:39] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.utils.db.TestAuditAwareConfig

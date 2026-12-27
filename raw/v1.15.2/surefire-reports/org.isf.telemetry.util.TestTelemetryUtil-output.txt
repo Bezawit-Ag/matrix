@@ -1,0 +1,3 @@
+[18/Dec/2026 14:22:36] [:] INFO - Could not detect default configuration classes for test class [org.isf.telemetry.util.TestTelemetryUtil]: TestTelemetryUtil does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:22:37] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.telemetry.util.TestTelemetryUtil
+[18/Dec/2026 14:22:37] [:] ERROR - Something strange happened while trying to send data.

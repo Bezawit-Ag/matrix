@@ -1,0 +1,303 @@
+[18/Dec/2026 14:20:20] [:] WARN - 1080 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:20] [:] WARN - 1080 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:20] [:] WARN - 1080 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:20] [:] WARN - 1080 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:20] [:] INFO - 63472 started on port: 63472
+[18/Dec/2026 14:20:20] [:] INFO - File settings.properties loaded.
+[18/Dec/2026 14:20:20] [:] WARN - >> MODE property not found: default is 
+[18/Dec/2026 14:20:21] [:] ERROR - Error during configuration HTTP request: somebadaddress.xxx
+[18/Dec/2026 14:20:21] [:] INFO - 63472 stopped for port: 63472
+[18/Dec/2026 14:20:21] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] WARN - 63472 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - 63472 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] WARN - 63472 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - 63472 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] INFO - 63475 started on port: 63475
+[18/Dec/2026 14:20:21] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] INFO - 63475 creating expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/oh-conf.json"
+    },
+    "httpResponse" : {
+      "statusCode" : 403
+    },
+    "id" : "8497670c-d0bc-4d6d-9767-0cd0bccd6dce",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+ with id:
+
+  8497670c-d0bc-4d6d-9767-0cd0bccd6dce
+
+[18/Dec/2026 14:20:21] [:] INFO - File settings.properties loaded.
+[18/Dec/2026 14:20:21] [:] WARN - >> MODE property not found: default is 
+[18/Dec/2026 14:20:21] [:] INFO - 63475 received request:
+
+  {
+    "method" : "GET",
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/major_version.minor_version.release_version" ],
+      "Host" : [ "localhost:63475" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "text/html, image/gif, image/jpeg, */*; q=0.2" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:63475",
+    "remoteAddress" : "127.0.0.1:63478"
+  }
+
+[18/Dec/2026 14:20:21] [:] ERROR - Failed to fetch configuration URL. HTTP response code: 403
+[18/Dec/2026 14:20:21] [:] INFO - 63475 request:
+
+  {
+    "method" : "GET",
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/major_version.minor_version.release_version" ],
+      "Host" : [ "localhost:63475" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "text/html, image/gif, image/jpeg, */*; q=0.2" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:63475",
+    "remoteAddress" : "127.0.0.1:63478"
+  }
+
+ matched expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/oh-conf.json"
+    },
+    "httpResponse" : {
+      "statusCode" : 403
+    },
+    "id" : "8497670c-d0bc-4d6d-9767-0cd0bccd6dce",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+[18/Dec/2026 14:20:21] [:] INFO - 63475 returning response:
+
+  {
+    "statusCode" : 403
+  }
+
+ for request:
+
+  {
+    "method" : "GET",
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/major_version.minor_version.release_version" ],
+      "Host" : [ "localhost:63475" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "text/html, image/gif, image/jpeg, */*; q=0.2" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:63475",
+    "remoteAddress" : "127.0.0.1:63478"
+  }
+
+ for action:
+
+  {
+    "statusCode" : 403
+  }
+
+ from expectation:
+
+  8497670c-d0bc-4d6d-9767-0cd0bccd6dce
+
+[18/Dec/2026 14:20:21] [:] INFO - 63475 stopped for port: 63475
+[18/Dec/2026 14:20:21] [:] WARN - 63475 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - 63475 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] WARN - 63475 TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - 63475 Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] INFO - 63480 started on port: 63480
+[18/Dec/2026 14:20:21] [:] WARN - TLS protocol list includes deprecated TLSv1 / TLSv1.1 (RFC 8996; vulnerable to BEAST and POODLE). Set mockserver.tlsAllowInsecureProtocols=false to drop them, or remove the entries from mockserver.tlsProtocols.
+[18/Dec/2026 14:20:21] [:] WARN - Forward proxy is configured to trust ALL X.509 certificates (mockserver.forwardProxyTLSX509CertificatesTrustManagerType=ANY). Certificate validation is disabled — this should be used only in development; prefer JVM or CUSTOM in production.
+[18/Dec/2026 14:20:21] [:] INFO - 63480 creating expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/oh-conf.json"
+    },
+    "httpResponse" : {
+      "statusCode" : 200,
+      "headers" : {
+        "content-type" : [ "application/json" ]
+      },
+      "body" : "{\n  \"default\": {\n    \"oh_telemetry_url\": \"https://default-url.com\"\n  }\n}"
+    },
+    "id" : "e056ed72-ab17-46ef-96ed-72ab1766ef68",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+ with id:
+
+  e056ed72-ab17-46ef-96ed-72ab1766ef68
+
+[18/Dec/2026 14:20:21] [:] INFO - File settings.properties loaded.
+[18/Dec/2026 14:20:21] [:] WARN - >> MODE property not found: default is 
+[18/Dec/2026 14:20:21] [:] INFO - 63480 received request:
+
+  {
+    "method" : "GET",
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/major_version.minor_version.release_version" ],
+      "Host" : [ "localhost:63480" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "text/html, image/gif, image/jpeg, */*; q=0.2" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:63480",
+    "remoteAddress" : "127.0.0.1:63483"
+  }
+
+[18/Dec/2026 14:20:21] [:] INFO - Configuration fetched.
+[18/Dec/2026 14:20:21] [:] INFO - 63480 request:
+
+  {
+    "method" : "GET",
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/major_version.minor_version.release_version" ],
+      "Host" : [ "localhost:63480" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "text/html, image/gif, image/jpeg, */*; q=0.2" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:63480",
+    "remoteAddress" : "127.0.0.1:63483"
+  }
+
+ matched expectation:
+
+  {
+    "httpRequest" : {
+      "method" : "GET",
+      "path" : "/oh-conf.json"
+    },
+    "httpResponse" : {
+      "statusCode" : 200,
+      "headers" : {
+        "content-type" : [ "application/json" ]
+      },
+      "body" : "{\n  \"default\": {\n    \"oh_telemetry_url\": \"https://default-url.com\"\n  }\n}"
+    },
+    "id" : "e056ed72-ab17-46ef-96ed-72ab1766ef68",
+    "priority" : 0,
+    "timeToLive" : {
+      "unlimited" : true
+    },
+    "times" : {
+      "unlimited" : true
+    }
+  }
+
+[18/Dec/2026 14:20:21] [:] INFO - 63480 returning response:
+
+  {
+    "statusCode" : 200,
+    "headers" : {
+      "content-type" : [ "application/json" ]
+    },
+    "body" : "{\n  \"default\": {\n    \"oh_telemetry_url\": \"https://default-url.com\"\n  }\n}"
+  }
+
+ for request:
+
+  {
+    "method" : "GET",
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "content-length" : [ "0" ],
+      "User-Agent" : [ "OpenHospital/major_version.minor_version.release_version" ],
+      "Host" : [ "localhost:63480" ],
+      "Connection" : [ "keep-alive" ],
+      "Accept" : [ "text/html, image/gif, image/jpeg, */*; q=0.2" ]
+    },
+    "keepAlive" : true,
+    "secure" : false,
+    "protocol" : "HTTP_1_1",
+    "localAddress" : "127.0.0.1:63480",
+    "remoteAddress" : "127.0.0.1:63483"
+  }
+
+ for action:
+
+  {
+    "statusCode" : 200,
+    "headers" : {
+      "content-type" : [ "application/json" ]
+    },
+    "body" : "{\n  \"default\": {\n    \"oh_telemetry_url\": \"https://default-url.com\"\n  }\n}"
+  }
+
+ from expectation:
+
+  e056ed72-ab17-46ef-96ed-72ab1766ef68
+
+[18/Dec/2026 14:20:21] [:] INFO - 63480 verifying sequence that match:
+
+  {
+    "httpRequests" : [ {
+      "path" : "/oh-conf.json",
+      "headers" : {
+        "User-Agent" : [ "OpenHospital/.+" ]
+      }
+    } ]
+  }
+
+[18/Dec/2026 14:20:22] [:] INFO - request sequence found:
+
+  [{
+    "path" : "/oh-conf.json",
+    "headers" : {
+      "User-Agent" : [ "OpenHospital/.+" ]
+    }
+  }]
+
+[18/Dec/2026 14:20:22] [:] INFO - 63480 stopped for port: 63480

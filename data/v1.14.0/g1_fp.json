@@ -1,0 +1,51 @@
+{
+  "goal_id": "G1",
+  "goal": "Size and complexity",
+  "version": "v1.14.0",
+  "is_estimate": true,
+  "manually_reviewed": false,
+  "note": "estimated by static scan, manually reviewed: false",
+  "total_ufp": 2493,
+  "weights_used": {
+    "ILF": 10,
+    "EO": 5,
+    "EI": 4,
+    "EQ": 4
+  },
+  "component_counts": {
+    "ILF": 59,
+    "EI": 154,
+    "EO": 31,
+    "EQ": 283,
+    "EXCLUDED": 42
+  },
+  "ufp_by_type": {
+    "ILF": 590,
+    "EI": 616,
+    "EO": 155,
+    "EQ": 1132
+  },
+  "candidate_summary": {
+    "jpa_entities_count": 59,
+    "rest_controllers_count": 0,
+    "manager_classes_total": 62,
+    "concrete_manager_classes": 59,
+    "manager_public_methods_total": 486,
+    "service_classes_total": 141,
+    "service_public_methods_total": 472
+  },
+  "review_csv": "raw/v1.14.0/fp_items.csv",
+  "metrics": [
+    {
+      "metric": "Function Points (estimated UFP)",
+      "goal_id": "G1",
+      "question_id": "Q1.5",
+      "version": "v1.14.0",
+      "value": 2493,
+      "unit": "UFP (estimated)",
+      "tool": "tree-sitter-java static FP candidate estimator",
+      "method": "IFPUG average weights: ILF(10)*entities + EI(4)*mutators + EO(5)*reports/aggs + EQ(4)*queries on concrete managers.",
+      "notes": "estimated by static scan, manually reviewed: false"
+    }
+  ]
+}

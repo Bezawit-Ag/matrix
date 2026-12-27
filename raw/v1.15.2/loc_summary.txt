@@ -1,0 +1,6 @@
+file_count: 370
+class_count: 380
+total_loc: 50923
+code_lines: 28082
+comment_lines: 16115
+blank_lines: 6726

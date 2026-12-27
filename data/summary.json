@@ -1,0 +1,1191 @@
+{
+  "generated_at": "2026-12-26T12:49:25.243004+00:00",
+  "project": {
+    "repo_url": "https://github.com/informatici/openhospital-core.git",
+    "github_owner": "informatici",
+    "github_repo": "openhospital-core",
+    "versions": [
+      "v1.14.0",
+      "v1.15.2"
+    ],
+    "base_version": "v1.14.0",
+    "target_version": "v1.15.2"
+  },
+  "status_counts": {
+    "measured": 22,
+    "proxy": 3,
+    "not_available": 2,
+    "total": 27
+  },
+  "goals": [
+    {
+      "goal_id": "G1",
+      "goal": "Size and complexity",
+      "status_counts": {
+        "measured": 5,
+        "proxy": 0,
+        "not_available": 0,
+        "total": 5
+      },
+      "questions": [
+        {
+          "question_id": "Q1.1",
+          "question": "What is the source code size (LOC) of the main codebase?",
+          "metrics": [
+            {
+              "metric": "Lines of code (SLOC)",
+              "goal_id": "G1",
+              "question_id": "Q1.1",
+              "unit": "lines",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 26331,
+                "v1.15.2": 28082
+              },
+              "absolute_change": 1751,
+              "percent_change": 6.65,
+              "tools": {
+                "v1.14.0": "Python Java LOC classifier (cloc equivalent)",
+                "v1.15.2": "Python Java LOC classifier (cloc equivalent)"
+              },
+              "methods": {
+                "v1.14.0": "Counts physical, code (SLOC), comment, and blank lines in src/main/java only (excludes tests, config, generated, target/).",
+                "v1.15.2": "Counts physical, code (SLOC), comment, and blank lines in src/main/java only (excludes tests, config, generated, target/)."
+              },
+              "notes": {
+                "v1.14.0": "total_loc=47879, comment_lines=15310, blank_lines=6238, files=360, classes=368",
+                "v1.15.2": "total_loc=50923, comment_lines=16115, blank_lines=6726, files=370, classes=380"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g1_size.json",
+                "v1.15.2": "data/v1.15.2/g1_size.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q1.2",
+          "question": "How complex is the control flow (Cyclomatic Complexity)?",
+          "metrics": [
+            {
+              "metric": "Cyclomatic complexity",
+              "goal_id": "G1",
+              "question_id": "Q1.2",
+              "unit": "avg CCN/method",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 1.63,
+                "v1.15.2": 1.62
+              },
+              "absolute_change": -0.01,
+              "percent_change": -0.61,
+              "tools": {
+                "v1.14.0": "Lizard 1.26.1 (python -m lizard -l java --csv)",
+                "v1.15.2": "Lizard 1.26.1 (python -m lizard -l java --csv)"
+              },
+              "methods": {
+                "v1.14.0": "McCabe cyclomatic complexity averaged across all Java methods in src/main/java.",
+                "v1.15.2": "McCabe cyclomatic complexity averaged across all Java methods in src/main/java."
+              },
+              "notes": {
+                "v1.14.0": "method_count=2967, max_ccn=78",
+                "v1.15.2": "method_count=3241, max_ccn=80"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g1_size.json",
+                "v1.15.2": "data/v1.15.2/g1_size.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q1.3",
+          "question": "What are the Halstead complexity measures of the source code?",
+          "metrics": [
+            {
+              "metric": "Halstead volume (project)",
+              "goal_id": "G1",
+              "question_id": "Q1.3",
+              "unit": "bits",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 2170503.91,
+                "v1.15.2": 2345127.54
+              },
+              "absolute_change": 174623.63,
+              "percent_change": 8.05,
+              "tools": {
+                "v1.14.0": "tree-sitter-java 0.23.5 CST parser",
+                "v1.15.2": "tree-sitter-java 0.23.5 CST parser"
+              },
+              "methods": {
+                "v1.14.0": "Project-wide Halstead V = (N1+N2)*log2(n1+n2) over all Java tokens in src/main/java (comments excluded).",
+                "v1.15.2": "Project-wide Halstead V = (N1+N2)*log2(n1+n2) over all Java tokens in src/main/java (comments excluded)."
+              },
+              "notes": {
+                "v1.14.0": "n1=79, n2=8432, N1=93062, N2=73195, difficulty=342.88, effort=744222380.66, est_bugs=723.5013; parsed_clean=360/360",
+                "v1.15.2": "n1=82, n2=8922, N1=99729, N2=78793, difficulty=362.08, effort=849123779.68, est_bugs=781.7092; parsed_clean=370/370"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g1_halstead_mi.json",
+                "v1.15.2": "data/v1.15.2/g1_halstead_mi.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q1.4",
+          "question": "How maintainable is the codebase (Maintainability Index)?",
+          "metrics": [
+            {
+              "metric": "Maintainability Index (normalized 0-100)",
+              "goal_id": "G1",
+              "question_id": "Q1.4",
+              "unit": "0-100 scale",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 42.01,
+                "v1.15.2": 41.98
+              },
+              "absolute_change": -0.03,
+              "percent_change": -0.07,
+              "tools": {
+                "v1.14.0": "tree-sitter-java + Lizard CC + Step 4 SLOC",
+                "v1.15.2": "tree-sitter-java + Lizard CC + Step 4 SLOC"
+              },
+              "methods": {
+                "v1.14.0": "Mean per-file MI_norm = clamp(0, 100, (171 - 5.2*ln(V) - 0.23*CC_avg - 16.2*ln(LOC)) * 100 / 171).",
+                "v1.15.2": "Mean per-file MI_norm = clamp(0, 100, (171 - 5.2*ln(V) - 0.23*CC_avg - 16.2*ln(LOC)) * 100 / 171)."
+              },
+              "notes": {
+                "v1.14.0": "Reported normalized 0-100 MI=42.01 (raw SEI mean MI=71.84).",
+                "v1.15.2": "Reported normalized 0-100 MI=41.98 (raw SEI mean MI=71.79)."
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g1_halstead_mi.json",
+                "v1.15.2": "data/v1.15.2/g1_halstead_mi.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q1.5",
+          "question": "What is the estimated functional size in Unadjusted Function Points?",
+          "metrics": [
+            {
+              "metric": "Function Points (estimated UFP)",
+              "goal_id": "G1",
+              "question_id": "Q1.5",
+              "unit": "UFP (estimated)",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 2493,
+                "v1.15.2": 2739
+              },
+              "absolute_change": 246,
+              "percent_change": 9.87,
+              "tools": {
+                "v1.14.0": "tree-sitter-java static FP candidate estimator",
+                "v1.15.2": "tree-sitter-java static FP candidate estimator"
+              },
+              "methods": {
+                "v1.14.0": "IFPUG average weights: ILF(10)*entities + EI(4)*mutators + EO(5)*reports/aggs + EQ(4)*queries on concrete managers.",
+                "v1.15.2": "IFPUG average weights: ILF(10)*entities + EI(4)*mutators + EO(5)*reports/aggs + EQ(4)*queries on concrete managers."
+              },
+              "notes": {
+                "v1.14.0": "estimated by static scan, manually reviewed: false",
+                "v1.15.2": "estimated by static scan, manually reviewed: false"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g1_fp.json",
+                "v1.15.2": "data/v1.15.2/g1_fp.json"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal_id": "G2",
+      "goal": "Object-oriented design",
+      "status_counts": {
+        "measured": 6,
+        "proxy": 0,
+        "not_available": 0,
+        "total": 6
+      },
+      "questions": [
+        {
+          "question_id": "Q2.1",
+          "question": "What is the Weighted Methods per Class (WMC) distribution?",
+          "metrics": [
+            {
+              "metric": "WMC",
+              "goal_id": "G2",
+              "question_id": "Q2.1",
+              "unit": "methods",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 9.67,
+                "v1.15.2": 10.02
+              },
+              "absolute_change": 0.35,
+              "percent_change": 3.62,
+              "tools": {
+                "v1.14.0": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+                "v1.15.2": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)"
+              },
+              "methods": {
+                "v1.14.0": "Mean WMC across all 369 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+                "v1.15.2": "Mean WMC across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default)."
+              },
+              "notes": {
+                "v1.14.0": "median=7.0, p90=22.0, max=127",
+                "v1.15.2": "median=7.0, p90=23.0, max=129"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g2_oo.json",
+                "v1.15.2": "data/v1.15.2/g2_oo.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q2.2",
+          "question": "What is the Depth of Inheritance Tree (DIT) distribution?",
+          "metrics": [
+            {
+              "metric": "DIT",
+              "goal_id": "G2",
+              "question_id": "Q2.2",
+              "unit": "levels",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 1.32,
+                "v1.15.2": 1.34
+              },
+              "absolute_change": 0.02,
+              "percent_change": 1.52,
+              "tools": {
+                "v1.14.0": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+                "v1.15.2": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)"
+              },
+              "methods": {
+                "v1.14.0": "Mean DIT across all 369 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+                "v1.15.2": "Mean DIT across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default)."
+              },
+              "notes": {
+                "v1.14.0": "median=1.0, p90=2.0, max=6",
+                "v1.15.2": "median=1.0, p90=2.0, max=6"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g2_oo.json",
+                "v1.15.2": "data/v1.15.2/g2_oo.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q2.3",
+          "question": "What is the Number of Children (NOC) distribution?",
+          "metrics": [
+            {
+              "metric": "NOC",
+              "goal_id": "G2",
+              "question_id": "Q2.3",
+              "unit": "subclasses",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 0.2,
+                "v1.15.2": 0.21
+              },
+              "absolute_change": 0.01,
+              "percent_change": 5.0,
+              "tools": {
+                "v1.14.0": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+                "v1.15.2": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)"
+              },
+              "methods": {
+                "v1.14.0": "Mean NOC across all 369 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+                "v1.15.2": "Mean NOC across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default)."
+              },
+              "notes": {
+                "v1.14.0": "median=0.0, p90=0.0, max=51",
+                "v1.15.2": "median=0.0, p90=0.0, max=57"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g2_oo.json",
+                "v1.15.2": "data/v1.15.2/g2_oo.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q2.4",
+          "question": "What is the Coupling Between Objects (CBO) distribution?",
+          "metrics": [
+            {
+              "metric": "CBO",
+              "goal_id": "G2",
+              "question_id": "Q2.4",
+              "unit": "classes",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 7.37,
+                "v1.15.2": 7.79
+              },
+              "absolute_change": 0.42,
+              "percent_change": 5.7,
+              "tools": {
+                "v1.14.0": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+                "v1.15.2": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)"
+              },
+              "methods": {
+                "v1.14.0": "Mean CBO across all 369 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+                "v1.15.2": "Mean CBO across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default)."
+              },
+              "notes": {
+                "v1.14.0": "median=5.0, p90=15.0, max=119",
+                "v1.15.2": "median=5.0, p90=15.0, max=121"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g2_oo.json",
+                "v1.15.2": "data/v1.15.2/g2_oo.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q2.5",
+          "question": "What is the Response for a Class (RFC) distribution?",
+          "metrics": [
+            {
+              "metric": "RFC",
+              "goal_id": "G2",
+              "question_id": "Q2.5",
+              "unit": "methods",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 22.01,
+                "v1.15.2": 22.95
+              },
+              "absolute_change": 0.94,
+              "percent_change": 4.27,
+              "tools": {
+                "v1.14.0": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+                "v1.15.2": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)"
+              },
+              "methods": {
+                "v1.14.0": "Mean RFC across all 369 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+                "v1.15.2": "Mean RFC across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default)."
+              },
+              "notes": {
+                "v1.14.0": "median=13.0, p90=50.2, max=160",
+                "v1.15.2": "median=14.0, p90=52.0, max=175"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g2_oo.json",
+                "v1.15.2": "data/v1.15.2/g2_oo.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q2.6",
+          "question": "What is the Lack of Cohesion in Methods (LCOM) distribution?",
+          "metrics": [
+            {
+              "metric": "LCOM",
+              "goal_id": "G2",
+              "question_id": "Q2.6",
+              "unit": "pairs",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 69.51,
+                "v1.15.2": 71.89
+              },
+              "absolute_change": 2.38,
+              "percent_change": 3.42,
+              "tools": {
+                "v1.14.0": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)",
+                "v1.15.2": "CKJM-extended 2.12 (`gr.spinellis.ckjm.MetricsFilter -x`)"
+              },
+              "methods": {
+                "v1.14.0": "Mean LCOM across all 369 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default).",
+                "v1.15.2": "Mean LCOM across all 381 compiled project classes in target/classes/ (dependencies and Java SDK classes excluded by default)."
+              },
+              "notes": {
+                "v1.14.0": "median=3.0, p90=115.8, max=7853",
+                "v1.15.2": "median=3.0, p90=139.0, max=8106"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g2_oo.json",
+                "v1.15.2": "data/v1.15.2/g2_oo.json"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal_id": "G3",
+      "goal": "Testing and quality",
+      "status_counts": {
+        "measured": 6,
+        "proxy": 0,
+        "not_available": 0,
+        "total": 6
+      },
+      "questions": [
+        {
+          "question_id": "Q3.1",
+          "question": "What is the post/release defect density (bugs per KLOC)?",
+          "metrics": [
+            {
+              "metric": "Defect density",
+              "goal_id": "G3",
+              "question_id": "Q3.1",
+              "unit": "defects/KLOC",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 0.342,
+                "v1.15.2": 1.389
+              },
+              "absolute_change": 1.047,
+              "percent_change": 306.14,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core) + Step 4 SLOC",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core) + Step 4 SLOC"
+              },
+              "methods": {
+                "v1.14.0": "Bug Fixes issues in release interval (fixVersion or created in window) divided by src/main/java KLOC.",
+                "v1.15.2": "Bug Fixes issues in release interval (fixVersion or created in window) divided by src/main/java KLOC."
+              },
+              "notes": {
+                "v1.14.0": "bugs=9, KLOC=26.331",
+                "v1.15.2": "bugs=39, KLOC=28.082"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/goal_3.json",
+                "v1.15.2": "data/v1.15.2/goal_3.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Uses Jira `Bug Fixes` under component=oh-core because GitHub Issues are disabled on openhospital-core.",
+                "v1.15.2": "Uses Jira `Bug Fixes` under component=oh-core because GitHub Issues are disabled on openhospital-core."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q3.2",
+          "question": "What is the Mean Time to Repair (MTTR) for reported bugs?",
+          "metrics": [
+            {
+              "metric": "Mean Time to Repair (MTTR)",
+              "goal_id": "G3",
+              "question_id": "Q3.2",
+              "unit": "hours",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 662.13,
+                "v1.15.2": 659.26
+              },
+              "absolute_change": -2.87,
+              "percent_change": -0.43,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core)",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core)"
+              },
+              "methods": {
+                "v1.14.0": "Mean (resolutiondate - created) in hours across resolved Bug Fixes issues in release interval.",
+                "v1.15.2": "Mean (resolutiondate - created) in hours across resolved Bug Fixes issues in release interval."
+              },
+              "notes": {
+                "v1.14.0": "resolved_bugs=8/9, median_hours=78.2",
+                "v1.15.2": "resolved_bugs=35/39, median_hours=53.23"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/goal_3.json",
+                "v1.15.2": "data/v1.15.2/goal_3.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Measured from Jira issue creation to resolutiondate across resolved Bug Fixes issues.",
+                "v1.15.2": "Measured from Jira issue creation to resolutiondate across resolved Bug Fixes issues."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q3.3",
+          "question": "What is the Defect Removal Efficiency (DRE) before release?",
+          "metrics": [
+            {
+              "metric": "Defect removal efficiency (DRE)",
+              "goal_id": "G3",
+              "question_id": "Q3.3",
+              "unit": "%",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 80.0,
+                "v1.15.2": 97.22
+              },
+              "absolute_change": 17.22,
+              "percent_change": 21.52,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core)",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core)"
+              },
+              "methods": {
+                "v1.14.0": "DRE = bugs_closed_before_release / (bugs_closed_before_release + bugs_reported_within_90d_after_release) * 100.",
+                "v1.15.2": "DRE = bugs_closed_before_release / (bugs_closed_before_release + bugs_reported_within_90d_after_release) * 100."
+              },
+              "notes": {
+                "v1.14.0": "pre_release_closed=8, post_release_90d_reported=2",
+                "v1.15.2": "pre_release_closed=35, post_release_90d_reported=1"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/goal_3.json",
+                "v1.15.2": "data/v1.15.2/goal_3.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Post-release window defined as 90 days immediately following tag date (2024-02-18 to 2024-05-18).",
+                "v1.15.2": "Post-release window defined as 90 days immediately following tag date (2026-10-07 to 2027-01-05)."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q3.4",
+          "question": "What is the automated test coverage?",
+          "metrics": [
+            {
+              "metric": "Test coverage",
+              "goal_id": "G3",
+              "question_id": "Q3.4",
+              "unit": "%",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 64.52,
+                "v1.15.2": 84.01
+              },
+              "absolute_change": 19.49,
+              "percent_change": 30.21,
+              "tools": {
+                "v1.14.0": "JaCoCo (jacoco-maven-plugin 0.8.12)",
+                "v1.15.2": "JaCoCo (jacoco-maven-plugin 0.8.12)"
+              },
+              "methods": {
+                "v1.14.0": "Line coverage = covered_lines / (covered_lines + missed_lines) * 100 from jacoco.xml (via temporary pom_jacoco.xml copy)",
+                "v1.15.2": "Line coverage = covered_lines / (covered_lines + missed_lines) * 100 from jacoco.xml (via temporary pom_jacoco.xml copy)"
+              },
+              "notes": {
+                "v1.14.0": "Line coverage 64.52% (7155/11090 lines); Branch coverage 62.69% (2208/3522).",
+                "v1.15.2": "Line coverage 84.01% (10198/12139 lines); Branch coverage 72.53% (2839/3914)."
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/goal_3.json",
+                "v1.15.2": "data/v1.15.2/goal_3.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q3.5",
+          "question": "What is the automated test pass rate?",
+          "metrics": [
+            {
+              "metric": "Test pass rate",
+              "goal_id": "G3",
+              "question_id": "Q3.5",
+              "unit": "%",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 100.0,
+                "v1.15.2": 100.0
+              },
+              "absolute_change": 0.0,
+              "percent_change": 0.0,
+              "tools": {
+                "v1.14.0": "Maven Surefire",
+                "v1.15.2": "Maven Surefire"
+              },
+              "methods": {
+                "v1.14.0": "Pass rate = (tests_run - skipped - failures - errors) / (tests_run - skipped) * 100",
+                "v1.15.2": "Pass rate = (tests_run - skipped - failures - errors) / (tests_run - skipped) * 100"
+              },
+              "notes": {
+                "v1.14.0": "Run=2015, Failures=0, Errors=0, Skipped=7, Duration=125.99s",
+                "v1.15.2": "Run=2451, Failures=0, Errors=0, Skipped=4, Duration=284.54s"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/goal_3.json",
+                "v1.15.2": "data/v1.15.2/goal_3.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q3.6",
+          "question": "What percentage of production code is duplicated (>= 100 tokens)?",
+          "metrics": [
+            {
+              "metric": "Code duplication",
+              "goal_id": "G3",
+              "question_id": "Q3.6",
+              "unit": "%",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 1.82,
+                "v1.15.2": 1.77
+              },
+              "absolute_change": -0.05,
+              "percent_change": -2.75,
+              "tools": {
+                "v1.14.0": "Pygments JavaLexer 100-token clone detector (PMD CPD equivalent)",
+                "v1.15.2": "Pygments JavaLexer 100-token clone detector (PMD CPD equivalent)"
+              },
+              "methods": {
+                "v1.14.0": "Minimum 100 normalized Java tokens (excluding whitespace & comments); duplicated_lines / code_lines * 100.",
+                "v1.15.2": "Minimum 100 normalized Java tokens (excluding whitespace & comments); duplicated_lines / code_lines * 100."
+              },
+              "notes": {
+                "v1.14.0": "duplicated_lines=478 of 26331 code lines across 31 clone regions.",
+                "v1.15.2": "duplicated_lines=498 of 28082 code lines across 33 clone regions."
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/goal_3.json",
+                "v1.15.2": "data/v1.15.2/goal_3.json"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal_id": "G4",
+      "goal": "Requirements change",
+      "status_counts": {
+        "measured": 4,
+        "proxy": 2,
+        "not_available": 0,
+        "total": 6
+      },
+      "questions": [
+        {
+          "question_id": "Q4.1",
+          "question": "What is the requirements volatility across the release interval?",
+          "metrics": [
+            {
+              "metric": "Requirements volatility",
+              "goal_id": "G4",
+              "question_id": "Q4.1",
+              "unit": "%",
+              "status": "proxy",
+              "status_by_version": {
+                "v1.14.0": "proxy",
+                "v1.15.2": "proxy"
+              },
+              "values": {
+                "v1.14.0": 35.0,
+                "v1.15.2": 14.94
+              },
+              "absolute_change": -20.06,
+              "percent_change": -57.31,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core) [proxy]",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core) [proxy]"
+              },
+              "methods": {
+                "v1.14.0": "Proxy: (New Features + Improvements issues) / total oh-core issues in release interval * 100.",
+                "v1.15.2": "Proxy: (New Features + Improvements issues) / total oh-core issues in release interval * 100."
+              },
+              "notes": {
+                "v1.14.0": "req_change_issues=14, total_issues=40",
+                "v1.15.2": "req_change_issues=23, total_issues=154"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g4_requirements.json",
+                "v1.15.2": "data/v1.15.2/g4_requirements.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Proxy: without an external SRS baseline, Jira `New Features` + `Improvements` represent requirement changes out of total release issues.",
+                "v1.15.2": "Proxy: without an external SRS baseline, Jira `New Features` + `Improvements` represent requirement changes out of total release issues."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q4.2",
+          "question": "What is the requirement stability across the release interval?",
+          "metrics": [
+            {
+              "metric": "Requirement stability",
+              "goal_id": "G4",
+              "question_id": "Q4.2",
+              "unit": "%",
+              "status": "proxy",
+              "status_by_version": {
+                "v1.14.0": "proxy",
+                "v1.15.2": "proxy"
+              },
+              "values": {
+                "v1.14.0": 65.0,
+                "v1.15.2": 85.06
+              },
+              "absolute_change": 20.06,
+              "percent_change": 30.86,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core) [proxy]",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core) [proxy]"
+              },
+              "methods": {
+                "v1.14.0": "Complement of requirements volatility: 100 - requirements_volatility_pct.",
+                "v1.15.2": "Complement of requirements volatility: 100 - requirements_volatility_pct."
+              },
+              "notes": {
+                "v1.14.0": "non_feature_issues=26/40",
+                "v1.15.2": "non_feature_issues=131/154"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g4_requirements.json",
+                "v1.15.2": "data/v1.15.2/g4_requirements.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Derived as 100% minus the requirements volatility proxy.",
+                "v1.15.2": "Derived as 100% minus the requirements volatility proxy."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q4.3",
+          "question": "What is the change request closure rate?",
+          "metrics": [
+            {
+              "metric": "Change request closure rate",
+              "goal_id": "G4",
+              "question_id": "Q4.3",
+              "unit": "%",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 86.11,
+                "v1.15.2": 85.33
+              },
+              "absolute_change": -0.78,
+              "percent_change": -0.91,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core)",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core)"
+              },
+              "methods": {
+                "v1.14.0": "Resolved/Done change issues divided by total change issues in release interval * 100.",
+                "v1.15.2": "Resolved/Done change issues divided by total change issues in release interval * 100."
+              },
+              "notes": {
+                "v1.14.0": "closed=31/36",
+                "v1.15.2": "closed=128/150"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g4_requirements.json",
+                "v1.15.2": "data/v1.15.2/g4_requirements.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Counts Jira issues in status Done/Closed/Resolved (or with resolutiondate) over all interval change issues.",
+                "v1.15.2": "Counts Jira issues in status Done/Closed/Resolved (or with resolutiondate) over all interval change issues."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q4.4",
+          "question": "What is the mean change implementation time?",
+          "metrics": [
+            {
+              "metric": "Change implementation time",
+              "goal_id": "G4",
+              "question_id": "Q4.4",
+              "unit": "hours",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 3585.95,
+                "v1.15.2": 3284.07
+              },
+              "absolute_change": -301.88,
+              "percent_change": -8.42,
+              "tools": {
+                "v1.14.0": "Jira REST API v3 (OP, component=oh-core)",
+                "v1.15.2": "Jira REST API v3 (OP, component=oh-core)"
+              },
+              "methods": {
+                "v1.14.0": "Mean (resolutiondate - created) in hours across all resolved change issues in release interval.",
+                "v1.15.2": "Mean (resolutiondate - created) in hours across all resolved change issues in release interval."
+              },
+              "notes": {
+                "v1.14.0": "resolved_changes=31, median_hours=1201.55",
+                "v1.15.2": "resolved_changes=128, median_hours=771.86"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g4_requirements.json",
+                "v1.15.2": "data/v1.15.2/g4_requirements.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Uses Jira issue created-to-resolutiondate duration as change implementation time.",
+                "v1.15.2": "Uses Jira issue created-to-resolutiondate duration as change implementation time."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q4.5",
+          "question": "What is the average change impact (files touched per change commit)?",
+          "metrics": [
+            {
+              "metric": "Change impact",
+              "goal_id": "G4",
+              "question_id": "Q4.5",
+              "unit": "files/commit",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 4.23,
+                "v1.15.2": 5.15
+              },
+              "absolute_change": 0.92,
+              "percent_change": 21.75,
+              "tools": {
+                "v1.14.0": "git log --numstat",
+                "v1.15.2": "git log --numstat"
+              },
+              "methods": {
+                "v1.14.0": "Average files modified per non-empty commit across v1.13.0..v1.14.0 (226 change commits).",
+                "v1.15.2": "Average files modified per non-empty commit across v1.14.0..v1.15.2 (344 change commits)."
+              },
+              "notes": {
+                "v1.14.0": "total_commits=325",
+                "v1.15.2": "total_commits=476"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g4_requirements.json",
+                "v1.15.2": "data/v1.15.2/g4_requirements.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Includes only commits in the git range that modified >= 1 file (empty merge commits excluded).",
+                "v1.15.2": "Includes only commits in the git range that modified >= 1 file (empty merge commits excluded)."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q4.6",
+          "question": "What is the traceability coverage between Jira issues and commits/PRs?",
+          "metrics": [
+            {
+              "metric": "Traceability coverage",
+              "goal_id": "G4",
+              "question_id": "Q4.6",
+              "unit": "%",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 67.5,
+                "v1.15.2": 84.42
+              },
+              "absolute_change": 16.92,
+              "percent_change": 25.07,
+              "tools": {
+                "v1.14.0": "git log + GitHub PRs + Jira OP",
+                "v1.15.2": "git log + GitHub PRs + Jira OP"
+              },
+              "methods": {
+                "v1.14.0": "Percentage of release oh-core Jira issues referenced by at least one commit message or PR title/body (`OP-\\d+`).",
+                "v1.15.2": "Percentage of release oh-core Jira issues referenced by at least one commit message or PR title/body (`OP-\\d+`)."
+              },
+              "notes": {
+                "v1.14.0": "referenced_issues=27/40; 30_commit_random_sample=7/30 (23.33%)",
+                "v1.15.2": "referenced_issues=130/154; 30_commit_random_sample=19/30 (63.33%)"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g4_requirements.json",
+                "v1.15.2": "data/v1.15.2/g4_requirements.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Requires developers to cite `OP-<number>` in commit messages or PR titles/bodies.",
+                "v1.15.2": "Requires developers to cite `OP-<number>` in commit messages or PR titles/bodies."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "goal_id": "G5",
+      "goal": "Cost and effort",
+      "status_counts": {
+        "measured": 1,
+        "proxy": 1,
+        "not_available": 2,
+        "total": 4
+      },
+      "questions": [
+        {
+          "question_id": "Q5.1",
+          "question": "What is the peer-review efficiency / participation rate?",
+          "metrics": [
+            {
+              "metric": "Review efficiency (proxy: PR inline review participation)",
+              "goal_id": "G5",
+              "question_id": "Q5.1",
+              "unit": "% of PRs with review comments",
+              "status": "proxy",
+              "status_by_version": {
+                "v1.14.0": "proxy",
+                "v1.15.2": "proxy"
+              },
+              "values": {
+                "v1.14.0": 16.12,
+                "v1.15.2": 23.19
+              },
+              "absolute_change": 7.07,
+              "percent_change": 43.86,
+              "tools": {
+                "v1.14.0": "GitHub Pull Requests & Review Comments API [proxy]",
+                "v1.15.2": "GitHub Pull Requests & Review Comments API [proxy]"
+              },
+              "methods": {
+                "v1.14.0": "Proxy: percentage of PRs in release interval receiving >= 1 inline PR review comment.",
+                "v1.15.2": "Proxy: percentage of PRs in release interval receiving >= 1 inline PR review comment."
+              },
+              "notes": {
+                "v1.14.0": "prs_in_window=242, merged=206, prs_with_review_comments=39, total_review_comments=397, avg_comments_per_pr=1.64",
+                "v1.15.2": "prs_in_window=414, merged=275, prs_with_review_comments=96, total_review_comments=865, avg_comments_per_pr=2.09"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g5_cost.json",
+                "v1.15.2": "data/v1.15.2/g5_cost.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Proxy: Fagan inspection defect-detection rate (defects/review-hour) is unavailable; inline GitHub PR review comment coverage approximates peer-review engagement.",
+                "v1.15.2": "Proxy: Fagan inspection defect-detection rate (defects/review-hour) is unavailable; inline GitHub PR review comment coverage approximates peer-review engagement."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q5.2",
+          "question": "What is the estimated development effort (Basic COCOMO Organic)?",
+          "metrics": [
+            {
+              "metric": "Effort estimate (Basic COCOMO Organic)",
+              "goal_id": "G5",
+              "question_id": "Q5.2",
+              "unit": "person-months",
+              "status": "measured",
+              "status_by_version": {
+                "v1.14.0": "measured",
+                "v1.15.2": "measured"
+              },
+              "values": {
+                "v1.14.0": 74.42,
+                "v1.15.2": 79.63
+              },
+              "absolute_change": 5.21,
+              "percent_change": 7.0,
+              "tools": {
+                "v1.14.0": "Basic COCOMO Organic formula",
+                "v1.15.2": "Basic COCOMO Organic formula"
+              },
+              "methods": {
+                "v1.14.0": "Effort = 2.4 * (KLOC ** 1.05), Schedule = 2.5 * (Effort ** 0.38) using src/main/java KLOC.",
+                "v1.15.2": "Effort = 2.4 * (KLOC ** 1.05), Schedule = 2.5 * (Effort ** 0.38) using src/main/java KLOC."
+              },
+              "notes": {
+                "v1.14.0": "KLOC=26.331, schedule_months=12.86, avg_staff=5.79, hours=11311.84",
+                "v1.15.2": "KLOC=28.082, schedule_months=13.19, avg_staff=6.04, hours=12103.76"
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g5_cost.json",
+                "v1.15.2": "data/v1.15.2/g5_cost.json"
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q5.3",
+          "question": "What is the release schedule variance?",
+          "metrics": [
+            {
+              "metric": "Schedule variance",
+              "goal_id": "G5",
+              "question_id": "Q5.3",
+              "unit": "%",
+              "status": "not_available",
+              "status_by_version": {
+                "v1.14.0": "not_available",
+                "v1.15.2": "not_available"
+              },
+              "values": {
+                "v1.14.0": null,
+                "v1.15.2": null
+              },
+              "absolute_change": null,
+              "percent_change": null,
+              "tools": {
+                "v1.14.0": "Jira Versions API",
+                "v1.15.2": "Jira Versions API"
+              },
+              "methods": {
+                "v1.14.0": "(actual_duration - planned_duration) / planned_duration * 100",
+                "v1.15.2": "(actual_duration - planned_duration) / planned_duration * 100"
+              },
+              "notes": {
+                "v1.14.0": "Jira version 1.14.0 has startDate=2023-06-22, releaseDate=2024-02-18, Git tag date=2024-02-18.",
+                "v1.15.2": "Jira version 1.15.2 has startDate=2026-09-23, releaseDate=2026-10-12, Git tag date=2026-10-07."
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g5_cost.json",
+                "v1.15.2": "data/v1.15.2/g5_cost.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Without an external planned release schedule baseline, schedule variance cannot be measured and is reported as null rather than invented.",
+                "v1.15.2": "Without an external planned release schedule baseline, schedule variance cannot be measured and is reported as null rather than invented."
+              },
+              "reasons": {
+                "v1.14.0": "Jira records only actual startDate/releaseDate (and 0 sampled issues had a planned duedate); no planned schedule baseline exists.",
+                "v1.15.2": "Jira records only actual startDate/releaseDate (and 0 sampled issues had a planned duedate); no planned schedule baseline exists."
+              }
+            }
+          ]
+        },
+        {
+          "question_id": "Q5.4",
+          "question": "What is the release cost variance?",
+          "metrics": [
+            {
+              "metric": "Cost variance",
+              "goal_id": "G5",
+              "question_id": "Q5.4",
+              "unit": "%",
+              "status": "not_available",
+              "status_by_version": {
+                "v1.14.0": "not_available",
+                "v1.15.2": "not_available"
+              },
+              "values": {
+                "v1.14.0": null,
+                "v1.15.2": null
+              },
+              "absolute_change": null,
+              "percent_change": null,
+              "tools": {
+                "v1.14.0": "Project budget records",
+                "v1.15.2": "Project budget records"
+              },
+              "methods": {
+                "v1.14.0": "(actual_cost - planned_cost) / planned_cost * 100",
+                "v1.15.2": "(actual_cost - planned_cost) / planned_cost * 100"
+              },
+              "notes": {
+                "v1.14.0": "Open-source project has no public payroll, timesheet, or budget baseline.",
+                "v1.15.2": "Open-source project has no public payroll, timesheet, or budget baseline."
+              },
+              "source_files": {
+                "v1.14.0": "data/v1.14.0/g5_cost.json",
+                "v1.15.2": "data/v1.15.2/g5_cost.json"
+              },
+              "assumptions": {
+                "v1.14.0": "Cost variance is reported as null instead of fabricating synthetic cost figures.",
+                "v1.15.2": "Cost variance is reported as null instead of fabricating synthetic cost figures."
+              },
+              "reasons": {
+                "v1.14.0": "No planned budget or actual cost/hours data is published in the open-source repository.",
+                "v1.15.2": "No planned budget or actual cost/hours data is published in the open-source repository."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

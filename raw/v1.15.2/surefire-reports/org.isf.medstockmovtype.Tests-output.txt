@@ -1,0 +1,36 @@
+[18/Dec/2026 14:21:33] [:] INFO - Could not detect default configuration classes for test class [org.isf.medstockmovtype.Tests]: Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:21:33] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.medstockmovtype.Tests
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.thetypeistoolongmax2chars.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.pleaseinsertavalidcategory.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.allowedcategoriesare.fmt.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.thecodeisalreadyinuse.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.pleaseinsertacode.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.allowedcategoriesare.fmt.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.pleaseinsertavaliddescription.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.thecodeistoolongmaxchars.fmt.msg
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.operational.txt
+[18/Dec/2026 14:21:34] [:] ERROR - >> key not found: angal.medstockmovtype.category.nonoperational.txt

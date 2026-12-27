@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.isf.patient.test.Tests
+-------------------------------------------------------------------------------
+Tests run: 64, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 1.076 s -- in org.isf.patient.test.Tests

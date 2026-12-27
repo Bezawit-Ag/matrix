@@ -1,0 +1,59 @@
+repo_url: https://github.com/informatici/openhospital-core.git
+github_owner: informatici
+github_repo: openhospital-core
+tags:
+  - v1.14.0
+  - v1.15.2
+
+paths:
+  scripts: scripts
+  workdir: workdir
+  raw: raw
+  data: data
+  docs: docs
+
+exclusions:
+  # Generated code, third-party libraries, and non-source config/data folders
+  directories:
+    - .git
+    - .github
+    - .ide-settings
+    - .mvn
+    - target
+    - build
+    - dist
+    - out
+    - generated
+    - generated-sources
+    - lib
+    - libs
+    - vendor
+    - node_modules
+    - doc
+    - docs
+    - dotenv
+    - sql
+    - rpt_base
+    - rsc-test
+    - src/main/resources
+    - src/test/resources
+  extensions:
+    - .xml
+    - .properties
+    - .yml
+    - .yaml
+    - .json
+    - .md
+    - .txt
+    - .sql
+    - .sh
+    - .bat
+    - .cmd
+    - .jrxml
+    - .jasper
+    - .png
+    - .jpg
+    - .gif
+    - .ico
+    - .jar
+    - .class

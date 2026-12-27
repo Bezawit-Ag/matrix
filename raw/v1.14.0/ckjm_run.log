@@ -1,0 +1,10 @@
+$ C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot\bin\java.exe -cp C:\Users\Beza\Desktop\ass\tools\ckjm\*;C:\Users\Beza\Desktop\ass\workdir\v1.14.0\target\classes gr.spinellis.ckjm.MetricsFilter -x
+
+cwd: C:\Users\Beza\Desktop\ass\workdir\v1.14.0
+
+input_class_files: 369
+
+exit_code: 0
+
+stderr:
+(empty)

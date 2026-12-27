@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.isf.medicalstockward.Tests
+-------------------------------------------------------------------------------
+Tests run: 55, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.491 s -- in org.isf.medicalstockward.Tests

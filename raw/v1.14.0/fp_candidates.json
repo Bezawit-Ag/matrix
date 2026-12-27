@@ -1,0 +1,1594 @@
+{
+  "version": "v1.14.0",
+  "candidate_summary": {
+    "jpa_entities_count": 59,
+    "rest_controllers_count": 0,
+    "manager_classes_total": 62,
+    "concrete_manager_classes": 59,
+    "manager_public_methods_total": 486,
+    "service_classes_total": 141,
+    "service_public_methods_total": 472
+  },
+  "entities": [
+    {
+      "class_name": "Bill",
+      "file": "src/main/java/org/isf/accounting/model/Bill.java",
+      "line": 46
+    },
+    {
+      "class_name": "BillItems",
+      "file": "src/main/java/org/isf/accounting/model/BillItems.java",
+      "line": 40
+    },
+    {
+      "class_name": "BillPayments",
+      "file": "src/main/java/org/isf/accounting/model/BillPayments.java",
+      "line": 43
+    },
+    {
+      "class_name": "Admission",
+      "file": "src/main/java/org/isf/admission/model/Admission.java",
+      "line": 54
+    },
+    {
+      "class_name": "AdmissionType",
+      "file": "src/main/java/org/isf/admtype/model/AdmissionType.java",
+      "line": 36
+    },
+    {
+      "class_name": "AgeType",
+      "file": "src/main/java/org/isf/agetype/model/AgeType.java",
+      "line": 36
+    },
+    {
+      "class_name": "PatientHistory",
+      "file": "src/main/java/org/isf/anamnesis/model/PatientHistory.java",
+      "line": 40
+    },
+    {
+      "class_name": "DicomData",
+      "file": "src/main/java/org/isf/dicom/model/DicomData.java",
+      "line": 46
+    },
+    {
+      "class_name": "FileDicom",
+      "file": "src/main/java/org/isf/dicom/model/FileDicom.java",
+      "line": 56
+    },
+    {
+      "class_name": "DicomType",
+      "file": "src/main/java/org/isf/dicomtype/model/DicomType.java",
+      "line": 33
+    },
+    {
+      "class_name": "DischargeType",
+      "file": "src/main/java/org/isf/disctype/model/DischargeType.java",
+      "line": 36
+    },
+    {
+      "class_name": "Disease",
+      "file": "src/main/java/org/isf/disease/model/Disease.java",
+      "line": 42
+    },
+    {
+      "class_name": "DiseaseType",
+      "file": "src/main/java/org/isf/distype/model/DiseaseType.java",
+      "line": 36
+    },
+    {
+      "class_name": "DeliveryResultType",
+      "file": "src/main/java/org/isf/dlvrrestype/model/DeliveryResultType.java",
+      "line": 31
+    },
+    {
+      "class_name": "DeliveryType",
+      "file": "src/main/java/org/isf/dlvrtype/model/DeliveryType.java",
+      "line": 36
+    },
+    {
+      "class_name": "Exam",
+      "file": "src/main/java/org/isf/exa/model/Exam.java",
+      "line": 40
+    },
+    {
+      "class_name": "ExamRow",
+      "file": "src/main/java/org/isf/exa/model/ExamRow.java",
+      "line": 40
+    },
+    {
+      "class_name": "PatientExamination",
+      "file": "src/main/java/org/isf/examination/model/PatientExamination.java",
+      "line": 49
+    },
+    {
+      "class_name": "ExamType",
+      "file": "src/main/java/org/isf/exatype/model/ExamType.java",
+      "line": 36
+    },
+    {
+      "class_name": "Hospital",
+      "file": "src/main/java/org/isf/hospital/model/Hospital.java",
+      "line": 39
+    },
+    {
+      "class_name": "Laboratory",
+      "file": "src/main/java/org/isf/lab/model/Laboratory.java",
+      "line": 46
+    },
+    {
+      "class_name": "LaboratoryRow",
+      "file": "src/main/java/org/isf/lab/model/LaboratoryRow.java",
+      "line": 40
+    },
+    {
+      "class_name": "Malnutrition",
+      "file": "src/main/java/org/isf/malnutrition/model/Malnutrition.java",
+      "line": 46
+    },
+    {
+      "class_name": "Medical",
+      "file": "src/main/java/org/isf/medicals/model/Medical.java",
+      "line": 42
+    },
+    {
+      "class_name": "Lot",
+      "file": "src/main/java/org/isf/medicalstock/model/Lot.java",
+      "line": 46
+    },
+    {
+      "class_name": "Movement",
+      "file": "src/main/java/org/isf/medicalstock/model/Movement.java",
+      "line": 48
+    },
+    {
+      "class_name": "MedicalWard",
+      "file": "src/main/java/org/isf/medicalstockward/model/MedicalWard.java",
+      "line": 38
+    },
+    {
+      "class_name": "MovementWard",
+      "file": "src/main/java/org/isf/medicalstockward/model/MovementWard.java",
+      "line": 47
+    },
+    {
+      "class_name": "MovementType",
+      "file": "src/main/java/org/isf/medstockmovtype/model/MovementType.java",
+      "line": 36
+    },
+    {
+      "class_name": "MedicalType",
+      "file": "src/main/java/org/isf/medtype/model/MedicalType.java",
+      "line": 35
+    },
+    {
+      "class_name": "GroupMenu",
+      "file": "src/main/java/org/isf/menu/model/GroupMenu.java",
+      "line": 37
+    },
+    {
+      "class_name": "User",
+      "file": "src/main/java/org/isf/menu/model/User.java",
+      "line": 38
+    },
+    {
+      "class_name": "UserGroup",
+      "file": "src/main/java/org/isf/menu/model/UserGroup.java",
+      "line": 33
+    },
+    {
+      "class_name": "UserMenuItem",
+      "file": "src/main/java/org/isf/menu/model/UserMenuItem.java",
+      "line": 37
+    },
+    {
+      "class_name": "UserSetting",
+      "file": "src/main/java/org/isf/menu/model/UserSetting.java",
+      "line": 37
+    },
+    {
+      "class_name": "Opd",
+      "file": "src/main/java/org/isf/opd/model/Opd.java",
+      "line": 50
+    },
+    {
+      "class_name": "Operation",
+      "file": "src/main/java/org/isf/operation/model/Operation.java",
+      "line": 40
+    },
+    {
+      "class_name": "OperationRow",
+      "file": "src/main/java/org/isf/operation/model/OperationRow.java",
+      "line": 49
+    },
+    {
+      "class_name": "OperationType",
+      "file": "src/main/java/org/isf/opetype/model/OperationType.java",
+      "line": 36
+    },
+    {
+      "class_name": "PatientConsensus",
+      "file": "src/main/java/org/isf/patconsensus/model/PatientConsensus.java",
+      "line": 40
+    },
+    {
+      "class_name": "Patient",
+      "file": "src/main/java/org/isf/patient/model/Patient.java",
+      "line": 50
+    },
+    {
+      "class_name": "PatientProfilePhoto",
+      "file": "src/main/java/org/isf/patient/model/PatientProfilePhoto.java",
+      "line": 42
+    },
+    {
+      "class_name": "PatientVaccine",
+      "file": "src/main/java/org/isf/patvac/model/PatientVaccine.java",
+      "line": 45
+    },
+    {
+      "class_name": "GroupPermission",
+      "file": "src/main/java/org/isf/permissions/model/GroupPermission.java",
+      "line": 38
+    },
+    {
+      "class_name": "Permission",
+      "file": "src/main/java/org/isf/permissions/model/Permission.java",
+      "line": 38
+    },
+    {
+      "class_name": "PregnantTreatmentType",
+      "file": "src/main/java/org/isf/pregtreattype/model/PregnantTreatmentType.java",
+      "line": 36
+    },
+    {
+      "class_name": "Price",
+      "file": "src/main/java/org/isf/priceslist/model/Price.java",
+      "line": 40
+    },
+    {
+      "class_name": "PriceList",
+      "file": "src/main/java/org/isf/priceslist/model/PriceList.java",
+      "line": 38
+    },
+    {
+      "class_name": "PricesOthers",
+      "file": "src/main/java/org/isf/pricesothers/model/PricesOthers.java",
+      "line": 38
+    },
+    {
+      "class_name": "SessionAudit",
+      "file": "src/main/java/org/isf/sessionaudit/model/SessionAudit.java",
+      "line": 41
+    },
+    {
+      "class_name": "Sms",
+      "file": "src/main/java/org/isf/sms/model/Sms.java",
+      "line": 40
+    },
+    {
+      "class_name": "Supplier",
+      "file": "src/main/java/org/isf/supplier/model/Supplier.java",
+      "line": 43
+    },
+    {
+      "class_name": "Telemetry",
+      "file": "src/main/java/org/isf/telemetry/model/Telemetry.java",
+      "line": 41
+    },
+    {
+      "class_name": "TherapyRow",
+      "file": "src/main/java/org/isf/therapy/model/TherapyRow.java",
+      "line": 45
+    },
+    {
+      "class_name": "Auditable",
+      "file": "src/main/java/org/isf/utils/db/Auditable.java",
+      "line": 40
+    },
+    {
+      "class_name": "Vaccine",
+      "file": "src/main/java/org/isf/vaccine/model/Vaccine.java",
+      "line": 39
+    },
+    {
+      "class_name": "VaccineType",
+      "file": "src/main/java/org/isf/vactype/model/VaccineType.java",
+      "line": 36
+    },
+    {
+      "class_name": "Visit",
+      "file": "src/main/java/org/isf/visits/model/Visit.java",
+      "line": 47
+    },
+    {
+      "class_name": "Ward",
+      "file": "src/main/java/org/isf/ward/model/Ward.java",
+      "line": 37
+    }
+  ],
+  "controllers": [],
+  "managers": [
+    {
+      "class_name": "BillBrowserManager",
+      "file": "src/main/java/org/isf/accounting/manager/BillBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 17
+    },
+    {
+      "class_name": "AdmissionBrowserManager",
+      "file": "src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 21
+    },
+    {
+      "class_name": "AdmissionTypeBrowserManager",
+      "file": "src/main/java/org/isf/admtype/manager/AdmissionTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "AgeTypeBrowserManager",
+      "file": "src/main/java/org/isf/agetype/manager/AgeTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "PatientHistoryManager",
+      "file": "src/main/java/org/isf/anamnesis/manager/PatientHistoryManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "AbstractDicomLoader",
+      "file": "src/main/java/org/isf/dicom/manager/AbstractDicomLoader.java",
+      "is_interface": false,
+      "is_abstract": true,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "AbstractThumbnailViewGui",
+      "file": "src/main/java/org/isf/dicom/manager/AbstractThumbnailViewGui.java",
+      "is_interface": false,
+      "is_abstract": true,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "DicomManagerFactory",
+      "file": "src/main/java/org/isf/dicom/manager/DicomManagerFactory.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "DicomManagerInterface",
+      "file": "src/main/java/org/isf/dicom/manager/DicomManagerInterface.java",
+      "is_interface": true,
+      "is_abstract": false,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "FileSystemDicomManager",
+      "file": "src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 9
+    },
+    {
+      "class_name": "SourceFiles",
+      "file": "src/main/java/org/isf/dicom/manager/SourceFiles.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 10
+    },
+    {
+      "class_name": "SqlDicomManager",
+      "file": "src/main/java/org/isf/dicom/manager/SqlDicomManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 8
+    },
+    {
+      "class_name": "DicomTypeBrowserManager",
+      "file": "src/main/java/org/isf/dicomtype/manager/DicomTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DischargeTypeBrowserManager",
+      "file": "src/main/java/org/isf/disctype/manager/DischargeTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DiseaseBrowserManager",
+      "file": "src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 18
+    },
+    {
+      "class_name": "DiseaseTypeBrowserManager",
+      "file": "src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "DeliveryResultTypeBrowserManager",
+      "file": "src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DeliveryTypeBrowserManager",
+      "file": "src/main/java/org/isf/dlvrtype/manager/DeliveryTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "ExamBrowsingManager",
+      "file": "src/main/java/org/isf/exa/manager/ExamBrowsingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 8
+    },
+    {
+      "class_name": "ExamRowBrowsingManager",
+      "file": "src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "ExaminationBrowserManager",
+      "file": "src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 19
+    },
+    {
+      "class_name": "ExamTypeBrowserManager",
+      "file": "src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "HospitalBrowsingManager",
+      "file": "src/main/java/org/isf/hospital/manager/HospitalBrowsingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "LabManager",
+      "file": "src/main/java/org/isf/lab/manager/LabManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 22
+    },
+    {
+      "class_name": "LabRowManager",
+      "file": "src/main/java/org/isf/lab/manager/LabRowManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "MalnutritionManager",
+      "file": "src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "MedicalBrowsingManager",
+      "file": "src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 14
+    },
+    {
+      "class_name": "MovBrowserManager",
+      "file": "src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "MovStockInsertingManager",
+      "file": "src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "MovWardBrowserManager",
+      "file": "src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 19
+    },
+    {
+      "class_name": "MedicalDsrStockMovementTypeBrowserManager",
+      "file": "src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "MedicalTypeBrowserManager",
+      "file": "src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "Context",
+      "file": "src/main/java/org/isf/menu/manager/Context.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "UserBrowsingManager",
+      "file": "src/main/java/org/isf/menu/manager/UserBrowsingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 23
+    },
+    {
+      "class_name": "UserGroupManager",
+      "file": "src/main/java/org/isf/menu/manager/UserGroupManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "UserSettingManager",
+      "file": "src/main/java/org/isf/menu/manager/UserSettingManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "OpdBrowserManager",
+      "file": "src/main/java/org/isf/opd/manager/OpdBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 13
+    },
+    {
+      "class_name": "OperationBrowserManager",
+      "file": "src/main/java/org/isf/operation/manager/OperationBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 15
+    },
+    {
+      "class_name": "OperationRowBrowserManager",
+      "file": "src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "OperationTypeBrowserManager",
+      "file": "src/main/java/org/isf/opetype/manager/OperationTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "PatientConsensusBrowserManager",
+      "file": "src/main/java/org/isf/patconsensus/manager/PatientConsensusBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "PatientBrowserManager",
+      "file": "src/main/java/org/isf/patient/manager/PatientBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 20
+    },
+    {
+      "class_name": "PatVacManager",
+      "file": "src/main/java/org/isf/patvac/manager/PatVacManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "GroupPermissionManager",
+      "file": "src/main/java/org/isf/permissions/manager/GroupPermissionManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "PermissionManager",
+      "file": "src/main/java/org/isf/permissions/manager/PermissionManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 9
+    },
+    {
+      "class_name": "PregnantTreatmentTypeBrowserManager",
+      "file": "src/main/java/org/isf/pregtreattype/manager/PregnantTreatmentTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "PriceListManager",
+      "file": "src/main/java/org/isf/priceslist/manager/PriceListManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 9
+    },
+    {
+      "class_name": "PricesOthersManager",
+      "file": "src/main/java/org/isf/pricesothers/manager/PricesOthersManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 4
+    },
+    {
+      "class_name": "PrintLabels",
+      "file": "src/main/java/org/isf/serviceprinting/manager/PrintLabels.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PrintManager",
+      "file": "src/main/java/org/isf/serviceprinting/manager/PrintManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "PrintReceipt",
+      "file": "src/main/java/org/isf/serviceprinting/manager/PrintReceipt.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "SessionAuditManager",
+      "file": "src/main/java/org/isf/sessionaudit/manager/SessionAuditManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "SmsManager",
+      "file": "src/main/java/org/isf/sms/manager/SmsManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "JasperReportsManager",
+      "file": "src/main/java/org/isf/stat/manager/JasperReportsManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 30
+    },
+    {
+      "class_name": "SupplierBrowserManager",
+      "file": "src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "TelemetryManager",
+      "file": "src/main/java/org/isf/telemetry/manager/TelemetryManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "TherapyManager",
+      "file": "src/main/java/org/isf/therapy/manager/TherapyManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 9
+    },
+    {
+      "class_name": "VaccineBrowserManager",
+      "file": "src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "VaccineTypeBrowserManager",
+      "file": "src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "VisitManager",
+      "file": "src/main/java/org/isf/visits/manager/VisitManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 12
+    },
+    {
+      "class_name": "WardBrowserManager",
+      "file": "src/main/java/org/isf/ward/manager/WardBrowserManager.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 13
+    },
+    {
+      "class_name": "Interaction",
+      "file": "src/main/java/org/isf/xmpp/manager/Interaction.java",
+      "is_interface": false,
+      "is_abstract": false,
+      "public_method_count": 8
+    }
+  ],
+  "services": [
+    {
+      "class_name": "AccountingBillIoOperationRepository",
+      "file": "src/main/java/org/isf/accounting/service/AccountingBillIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AccountingBillItemsIoOperationRepository",
+      "file": "src/main/java/org/isf/accounting/service/AccountingBillItemsIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AccountingBillPaymentIoOperationRepository",
+      "file": "src/main/java/org/isf/accounting/service/AccountingBillPaymentIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AccountingIoOperations",
+      "file": "src/main/java/org/isf/accounting/service/AccountingIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 22
+    },
+    {
+      "class_name": "AccountingPatientMergedEventListener",
+      "file": "src/main/java/org/isf/accounting/service/AccountingPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "AdmissionIoOperationRepository",
+      "file": "src/main/java/org/isf/admission/service/AdmissionIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AdmissionIoOperationRepositoryCustom",
+      "file": "src/main/java/org/isf/admission/service/AdmissionIoOperationRepositoryCustom.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AdmissionIoOperationRepositoryImpl",
+      "file": "src/main/java/org/isf/admission/service/AdmissionIoOperationRepositoryImpl.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "AdmissionIoOperations",
+      "file": "src/main/java/org/isf/admission/service/AdmissionIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 23
+    },
+    {
+      "class_name": "AdmissionPatientMergedEventListener",
+      "file": "src/main/java/org/isf/admission/service/AdmissionPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "AdmissionTypeIoOperation",
+      "file": "src/main/java/org/isf/admtype/service/AdmissionTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "AdmissionTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/admtype/service/AdmissionTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AgeTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/agetype/service/AgeTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "AgeTypeIoOperations",
+      "file": "src/main/java/org/isf/agetype/service/AgeTypeIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 4
+    },
+    {
+      "class_name": "PatientHistoryIoOperationRepository",
+      "file": "src/main/java/org/isf/anamnesis/service/PatientHistoryIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatientHistoryIoOperations",
+      "file": "src/main/java/org/isf/anamnesis/service/PatientHistoryIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "DicomIoOperationRepository",
+      "file": "src/main/java/org/isf/dicom/service/DicomIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "DicomIoOperations",
+      "file": "src/main/java/org/isf/dicom/service/DicomIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 8
+    },
+    {
+      "class_name": "DicomTypeIoOperation",
+      "file": "src/main/java/org/isf/dicomtype/service/DicomTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DicomTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/dicomtype/service/DicomTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "DischargeTypeIoOperation",
+      "file": "src/main/java/org/isf/disctype/service/DischargeTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DischargeTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/disctype/service/DischargeTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "DiseaseIoOperationRepository",
+      "file": "src/main/java/org/isf/disease/service/DiseaseIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "DiseaseIoOperations",
+      "file": "src/main/java/org/isf/disease/service/DiseaseIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 10
+    },
+    {
+      "class_name": "DiseaseTypeIoOperation",
+      "file": "src/main/java/org/isf/distype/service/DiseaseTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "DiseaseTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/distype/service/DiseaseTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "DeliveryResultIoOperationRepository",
+      "file": "src/main/java/org/isf/dlvrrestype/service/DeliveryResultIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "DeliveryResultTypeIoOperation",
+      "file": "src/main/java/org/isf/dlvrrestype/service/DeliveryResultTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DeliveryTypeIoOperation",
+      "file": "src/main/java/org/isf/dlvrtype/service/DeliveryTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "DeliveryTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/dlvrtype/service/DeliveryTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "ExamIoOperationRepository",
+      "file": "src/main/java/org/isf/exa/service/ExamIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "ExamIoOperations",
+      "file": "src/main/java/org/isf/exa/service/ExamIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 12
+    },
+    {
+      "class_name": "ExamRowIoOperationRepository",
+      "file": "src/main/java/org/isf/exa/service/ExamRowIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "ExamRowIoOperations",
+      "file": "src/main/java/org/isf/exa/service/ExamRowIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 11
+    },
+    {
+      "class_name": "ExaminationIoOperationRepository",
+      "file": "src/main/java/org/isf/examination/service/ExaminationIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "ExaminationOperations",
+      "file": "src/main/java/org/isf/examination/service/ExaminationOperations.java",
+      "is_interface": false,
+      "public_method_count": 8
+    },
+    {
+      "class_name": "ExaminationPatientMergedEventListener",
+      "file": "src/main/java/org/isf/examination/service/ExaminationPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "ExamTypeIoOperation",
+      "file": "src/main/java/org/isf/exatype/service/ExamTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "ExamTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/exatype/service/ExamTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "HospitalIoOperationRepository",
+      "file": "src/main/java/org/isf/hospital/service/HospitalIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "HospitalIoOperations",
+      "file": "src/main/java/org/isf/hospital/service/HospitalIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "LabIoOperationRepository",
+      "file": "src/main/java/org/isf/lab/service/LabIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "LabIoOperations",
+      "file": "src/main/java/org/isf/lab/service/LabIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 20
+    },
+    {
+      "class_name": "LabPatientMergedEventListener",
+      "file": "src/main/java/org/isf/lab/service/LabPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "LabRowIoOperationRepository",
+      "file": "src/main/java/org/isf/lab/service/LabRowIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MalnutritionIoOperation",
+      "file": "src/main/java/org/isf/malnutrition/service/MalnutritionIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "MalnutritionIoOperationRepository",
+      "file": "src/main/java/org/isf/malnutrition/service/MalnutritionIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MedicalsIoOperationRepository",
+      "file": "src/main/java/org/isf/medicals/service/MedicalsIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MedicalsIoOperations",
+      "file": "src/main/java/org/isf/medicals/service/MedicalsIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 12
+    },
+    {
+      "class_name": "LotIoOperationRepository",
+      "file": "src/main/java/org/isf/medicalstock/service/LotIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MedicalStockIoOperations",
+      "file": "src/main/java/org/isf/medicalstock/service/MedicalStockIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 19
+    },
+    {
+      "class_name": "MovementIoOperationRepository",
+      "file": "src/main/java/org/isf/medicalstock/service/MovementIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MovementIoOperationRepositoryCustom",
+      "file": "src/main/java/org/isf/medicalstock/service/MovementIoOperationRepositoryCustom.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MovementIoOperationRepositoryImpl",
+      "file": "src/main/java/org/isf/medicalstock/service/MovementIoOperationRepositoryImpl.java",
+      "is_interface": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "MedicalStockWardIoOperationRepository",
+      "file": "src/main/java/org/isf/medicalstockward/service/MedicalStockWardIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MedicalStockWardIoOperationRepositoryCustom",
+      "file": "src/main/java/org/isf/medicalstockward/service/MedicalStockWardIoOperationRepositoryCustom.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MedicalStockWardIoOperationRepositoryImpl",
+      "file": "src/main/java/org/isf/medicalstockward/service/MedicalStockWardIoOperationRepositoryImpl.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "MedicalStockWardIoOperations",
+      "file": "src/main/java/org/isf/medicalstockward/service/MedicalStockWardIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 19
+    },
+    {
+      "class_name": "MovementWardIoOperationRepository",
+      "file": "src/main/java/org/isf/medicalstockward/service/MovementWardIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MovementWardPatientMergedEventListener",
+      "file": "src/main/java/org/isf/medicalstockward/service/MovementWardPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "MedicalDsrStockMovementTypeIoOperation",
+      "file": "src/main/java/org/isf/medstockmovtype/service/MedicalDsrStockMovementTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "MedicalDsrStockMovementTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/medstockmovtype/service/MedicalDsrStockMovementTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MedicalTypeIoOperation",
+      "file": "src/main/java/org/isf/medtype/service/MedicalTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "MedicalTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/medtype/service/MedicalTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "GroupMenuIoOperationRepository",
+      "file": "src/main/java/org/isf/menu/service/GroupMenuIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "MenuIoOperations",
+      "file": "src/main/java/org/isf/menu/service/MenuIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 22
+    },
+    {
+      "class_name": "UserGroupIoOperationRepository",
+      "file": "src/main/java/org/isf/menu/service/UserGroupIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "UserIoOperationRepository",
+      "file": "src/main/java/org/isf/menu/service/UserIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "UserMenuItemIoOperationRepository",
+      "file": "src/main/java/org/isf/menu/service/UserMenuItemIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "UserSettingOperationRepository",
+      "file": "src/main/java/org/isf/menu/service/UserSettingOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "OpdIoOperationRepository",
+      "file": "src/main/java/org/isf/opd/service/OpdIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "OpdIoOperationRepositoryCustom",
+      "file": "src/main/java/org/isf/opd/service/OpdIoOperationRepositoryCustom.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "OpdIoOperationRepositoryImpl",
+      "file": "src/main/java/org/isf/opd/service/OpdIoOperationRepositoryImpl.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "OpdIoOperations",
+      "file": "src/main/java/org/isf/opd/service/OpdIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 15
+    },
+    {
+      "class_name": "OpdPatientMergedEventListener",
+      "file": "src/main/java/org/isf/opd/service/OpdPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "OperationIoOperationRepository",
+      "file": "src/main/java/org/isf/operation/service/OperationIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "OperationIoOperations",
+      "file": "src/main/java/org/isf/operation/service/OperationIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 10
+    },
+    {
+      "class_name": "OperationRowIoOperationRepository",
+      "file": "src/main/java/org/isf/operation/service/OperationRowIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "OperationRowIoOperations",
+      "file": "src/main/java/org/isf/operation/service/OperationRowIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 8
+    },
+    {
+      "class_name": "OperationTypeIoOperation",
+      "file": "src/main/java/org/isf/opetype/service/OperationTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "OperationTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/opetype/service/OperationTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatientConmsensusIoOperationRepository",
+      "file": "src/main/java/org/isf/patconsensus/service/PatientConmsensusIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatientConsensusIoOperation",
+      "file": "src/main/java/org/isf/patconsensus/service/PatientConsensusIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "FileSystemPatientPhotoRepository",
+      "file": "src/main/java/org/isf/patient/service/FileSystemPatientPhotoRepository.java",
+      "is_interface": false,
+      "public_method_count": 4
+    },
+    {
+      "class_name": "PatientIoOperationRepository",
+      "file": "src/main/java/org/isf/patient/service/PatientIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatientIoOperationRepositoryCustom",
+      "file": "src/main/java/org/isf/patient/service/PatientIoOperationRepositoryCustom.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatientIoOperationRepositoryImpl",
+      "file": "src/main/java/org/isf/patient/service/PatientIoOperationRepositoryImpl.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "PatientIoOperations",
+      "file": "src/main/java/org/isf/patient/service/PatientIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 18
+    },
+    {
+      "class_name": "PatVacIoOperationRepository",
+      "file": "src/main/java/org/isf/patvac/service/PatVacIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatVacIoOperationRepositoryCustom",
+      "file": "src/main/java/org/isf/patvac/service/PatVacIoOperationRepositoryCustom.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PatVacIoOperationRepositoryImpl",
+      "file": "src/main/java/org/isf/patvac/service/PatVacIoOperationRepositoryImpl.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "PatVacIoOperations",
+      "file": "src/main/java/org/isf/patvac/service/PatVacIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 9
+    },
+    {
+      "class_name": "VaccinePatientMergedEventListener",
+      "file": "src/main/java/org/isf/patvac/service/VaccinePatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "GroupPermissionIoOperationRepository",
+      "file": "src/main/java/org/isf/permissions/service/GroupPermissionIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "GroupPermissionIoOperations",
+      "file": "src/main/java/org/isf/permissions/service/GroupPermissionIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "PermissionIoOperationRepository",
+      "file": "src/main/java/org/isf/permissions/service/PermissionIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PermissionIoOperations",
+      "file": "src/main/java/org/isf/permissions/service/PermissionIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 9
+    },
+    {
+      "class_name": "PregnantTreatmentTypeIoOperation",
+      "file": "src/main/java/org/isf/pregtreattype/service/PregnantTreatmentTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "PregnantTreatmentTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/pregtreattype/service/PregnantTreatmentTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PriceIoOperationRepository",
+      "file": "src/main/java/org/isf/priceslist/service/PriceIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PricesListIoOperationRepository",
+      "file": "src/main/java/org/isf/priceslist/service/PricesListIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PricesListIoOperations",
+      "file": "src/main/java/org/isf/priceslist/service/PricesListIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "PriceOthersIoOperationRepository",
+      "file": "src/main/java/org/isf/pricesothers/service/PriceOthersIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "PriceOthersIoOperations",
+      "file": "src/main/java/org/isf/pricesothers/service/PriceOthersIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "SessionAuditIoOperation",
+      "file": "src/main/java/org/isf/sessionaudit/service/SessionAuditIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 3
+    },
+    {
+      "class_name": "SessionAuditIoOperationRepository",
+      "file": "src/main/java/org/isf/sessionaudit/service/SessionAuditIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "GSMGatewayService",
+      "file": "src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java",
+      "is_interface": false,
+      "public_method_count": 8
+    },
+    {
+      "class_name": "SkebbyGatewayService",
+      "file": "src/main/java/org/isf/sms/providers/skebby/SkebbyGatewayService.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "SkebbyGatewayRemoteService",
+      "file": "src/main/java/org/isf/sms/providers/skebby/remote/SkebbyGatewayRemoteService.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "TextbeltGatewayService",
+      "file": "src/main/java/org/isf/sms/providers/textbelt/TextbeltGatewayService.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "TextbeltGatewayRemoteService",
+      "file": "src/main/java/org/isf/sms/providers/textbelt/remote/TextbeltGatewayRemoteService.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "SmsIoOperationRepository",
+      "file": "src/main/java/org/isf/sms/service/SmsIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "SmsOperations",
+      "file": "src/main/java/org/isf/sms/service/SmsOperations.java",
+      "is_interface": false,
+      "public_method_count": 10
+    },
+    {
+      "class_name": "SmsSender",
+      "file": "src/main/java/org/isf/sms/service/SmsSender.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "SmsSenderOperations",
+      "file": "src/main/java/org/isf/sms/service/SmsSenderOperations.java",
+      "is_interface": false,
+      "public_method_count": 4
+    },
+    {
+      "class_name": "SupplierIoOperationRepository",
+      "file": "src/main/java/org/isf/supplier/service/SupplierIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "SupplierOperations",
+      "file": "src/main/java/org/isf/supplier/service/SupplierOperations.java",
+      "is_interface": false,
+      "public_method_count": 4
+    },
+    {
+      "class_name": "DataCollectorProviderService",
+      "file": "src/main/java/org/isf/telemetry/envdatacollector/DataCollectorProviderService.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "GeoIpInfoCommonService",
+      "file": "src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/common/GeoIpInfoCommonService.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "GeoIpLookupRemoteService",
+      "file": "src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/geoiplookup/GeoIpLookupRemoteService.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "GeoIpLookupService",
+      "file": "src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/geoiplookup/GeoIpLookupService.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "IpApiService",
+      "file": "src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/ipapi/IpApiService.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "TelemetryOperations",
+      "file": "src/main/java/org/isf/telemetry/service/TelemetryOperations.java",
+      "is_interface": false,
+      "public_method_count": 2
+    },
+    {
+      "class_name": "TelemetryRepository",
+      "file": "src/main/java/org/isf/telemetry/service/TelemetryRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "CustomCommonDecoder",
+      "file": "src/main/java/org/isf/telemetry/service/remote/CustomCommonDecoder.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "CustomCommonEncoder",
+      "file": "src/main/java/org/isf/telemetry/service/remote/CustomCommonEncoder.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "TelemetryDataCollectorGatewayService",
+      "file": "src/main/java/org/isf/telemetry/service/remote/TelemetryDataCollectorGatewayService.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "TelemetryGatewayRemoteService",
+      "file": "src/main/java/org/isf/telemetry/service/remote/TelemetryGatewayRemoteService.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "TherapyIoOperationRepository",
+      "file": "src/main/java/org/isf/therapy/service/TherapyIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "TherapyIoOperations",
+      "file": "src/main/java/org/isf/therapy/service/TherapyIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 5
+    },
+    {
+      "class_name": "TherapyPatientMergedEventListener",
+      "file": "src/main/java/org/isf/therapy/service/TherapyPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "VaccineIoOperationRepository",
+      "file": "src/main/java/org/isf/vaccine/service/VaccineIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "VaccineIoOperations",
+      "file": "src/main/java/org/isf/vaccine/service/VaccineIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 7
+    },
+    {
+      "class_name": "VacTypeIoOperation",
+      "file": "src/main/java/org/isf/vactype/service/VacTypeIoOperation.java",
+      "is_interface": false,
+      "public_method_count": 6
+    },
+    {
+      "class_name": "VaccineTypeIoOperationRepository",
+      "file": "src/main/java/org/isf/vactype/service/VaccineTypeIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "VisitsIoOperationRepository",
+      "file": "src/main/java/org/isf/visits/service/VisitsIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "VisitsIoOperations",
+      "file": "src/main/java/org/isf/visits/service/VisitsIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 10
+    },
+    {
+      "class_name": "VisitsPatientMergedEventListener",
+      "file": "src/main/java/org/isf/visits/service/VisitsPatientMergedEventListener.java",
+      "is_interface": false,
+      "public_method_count": 1
+    },
+    {
+      "class_name": "WardIoOperationRepository",
+      "file": "src/main/java/org/isf/ward/service/WardIoOperationRepository.java",
+      "is_interface": true,
+      "public_method_count": 0
+    },
+    {
+      "class_name": "WardIoOperations",
+      "file": "src/main/java/org/isf/ward/service/WardIoOperations.java",
+      "is_interface": false,
+      "public_method_count": 14
+    },
+    {
+      "class_name": "Server",
+      "file": "src/main/java/org/isf/xmpp/service/Server.java",
+      "is_interface": false,
+      "public_method_count": 8
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[18/Dec/2026 14:22:03] [:] INFO - Could not detect default configuration classes for test class [org.isf.sms.Tests]: Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:22:03] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.sms.Tests
+[18/Dec/2026 14:22:04] [:] ERROR - No HTTP Gateway has been set. Please check sms.properties file (v.2 - send sms)
+[18/Dec/2026 14:22:04] [:] ERROR - >> key not found: angal.sms.pleaseinsertatextmessage.msg
+[18/Dec/2026 14:22:04] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:22:04] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:22:04] [:] INFO - SMS Sender started...
+[18/Dec/2026 14:22:04] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:04] [:] INFO - SMS Sender loop set to 15 seconds.
+[18/Dec/2026 14:22:04] [:] INFO - SMS Sender running...
+[18/Dec/2026 14:22:04] [:] ERROR - Error list loading
+[18/Dec/2026 14:22:06] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:06] [:] ERROR - No HTTP Gateway has been set. Please check sms.properties file (v.2 - init)
+[18/Dec/2026 14:22:06] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:06] [:] INFO - SMS Sender started...
+[18/Dec/2026 14:22:06] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:06] [:] INFO - SMS Sender loop set to 15 seconds.
+[18/Dec/2026 14:22:06] [:] INFO - SMS Sender running...
+[18/Dec/2026 14:22:08] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:08] [:] INFO - SMS Sender started...
+[18/Dec/2026 14:22:08] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:08] [:] INFO - SMS Sender loop set to 15 seconds.
+[18/Dec/2026 14:22:08] [:] INFO - SMS Sender running...
+[18/Dec/2026 14:22:08] [:] INFO - Found 1 SMS to send
+[18/Dec/2026 14:22:10] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:10] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:10] [:] INFO - SMS Sender started...
+[18/Dec/2026 14:22:10] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:10] [:] INFO - SMS Sender loop set to 15 seconds.
+[18/Dec/2026 14:22:10] [:] INFO - SMS Sender running...
+[18/Dec/2026 14:22:10] [:] INFO - Found 1 SMS to send
+[18/Dec/2026 14:22:10] [:] ERROR - Not sent
+[18/Dec/2026 14:22:13] [:] ERROR - >> key not found: angal.sms.themessageislongerthencharacters.fmt.msg
+[18/Dec/2026 14:22:13] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:22:13] [:] ERROR - >> key not found: angal.sms.pleaseinsertavalidtelephonenumber.msg
+[18/Dec/2026 14:22:13] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:22:13] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:22:13] [:] INFO - SMS Sender started...
+[18/Dec/2026 14:22:13] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:13] [:] INFO - SMS Sender loop set to 15 seconds.
+[18/Dec/2026 14:22:13] [:] INFO - SMS Sender running...
+[18/Dec/2026 14:22:13] [:] INFO - Found 1 SMS to send
+[18/Dec/2026 14:22:13] [:] ERROR - Failed saving: null
+[18/Dec/2026 14:22:15] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:15] [:] INFO - SMS Sender started...
+[18/Dec/2026 14:22:15] [:] INFO - File sms.properties loaded.
+[18/Dec/2026 14:22:15] [:] INFO - SMS Sender loop set to 15 seconds.
+[18/Dec/2026 14:22:15] [:] ERROR - No HTTP Gateway has been set. Please check sms.properties file (v.2 - init)

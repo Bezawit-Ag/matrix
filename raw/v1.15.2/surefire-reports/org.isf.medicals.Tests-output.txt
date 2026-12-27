@@ -1,0 +1,16 @@
+[18/Dec/2026 14:20:50] [:] INFO - Could not detect default configuration classes for test class [org.isf.medicals.Tests]: Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:20:50] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.medicals.Tests
+[18/Dec/2026 14:20:50] [:] ERROR - >> key not found: angal.common.pleaseinsertavaliddescription.msg
+[18/Dec/2026 14:20:50] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:50] [:] ERROR - >> key not found: angal.medicals.thepairtypemedicalalreadyexists.fmt.msg
+[18/Dec/2026 14:20:50] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:51] [:] ERROR - >> key not found: angal.medicals.thepairtypemedicalalreadyexists.fmt.msg
+[18/Dec/2026 14:20:51] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.medicals.minquantitycannotbelessthan0.msg
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.medicals.insertavalidpackaging.msg
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.common.thecodeisalreadyinuse.msg
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.medicals.therearestockmovementsreferredtothismedical.msg
+[18/Dec/2026 14:20:52] [:] ERROR - >> key not found: angal.common.error.title

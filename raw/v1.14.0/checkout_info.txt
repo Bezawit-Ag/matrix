@@ -1,0 +1,6 @@
+shared_clone: C:\Users\Beza\Desktop\ass\workdir\_repo
+worktree_path: C:\Users\Beza\Desktop\ass\workdir\v1.14.0
+version_tag: v1.14.0
+commit_sha: 5a5dd56822d902fd811a17ca924198eed4c597dc
+commit_date: 2024-02-18 20:11:38 +0100
+commit_subject: Merge pull request #1273 from informatici/release_1_14_0

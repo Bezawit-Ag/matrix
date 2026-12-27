@@ -1,0 +1,12 @@
+[18/Dec/2026 14:20:48] [:] INFO - Could not detect default configuration classes for test class [org.isf.malnutrition.Tests]: Tests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:20:48] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.malnutrition.Tests
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.malnutrition.pleaseinsertavalidcontroldate.msg
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.malnutrition.pleaseinsertavalidvisitdate.msg
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.malnutrition.controldatemustbeaftervisitdate.msg
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.malnutrition.insertcorrectvalueinheightfield.msg
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.malnutrition.insertcorrectvalueinweightfield.msg
+[18/Dec/2026 14:20:49] [:] ERROR - >> key not found: angal.common.error.title

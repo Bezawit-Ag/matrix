@@ -1,0 +1,6 @@
+[18/Dec/2026 14:21:50] [:] INFO - Could not detect default configuration classes for test class [org.isf.permissions.manager.GroupPermissionManagerTest]: GroupPermissionManagerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+[18/Dec/2026 14:21:50] [:] INFO - Found @SpringBootConfiguration org.isf.OpenHospitalCoreApplication for test class org.isf.permissions.manager.GroupPermissionManagerTest
+[18/Dec/2026 14:21:51] [:] ERROR - >> key not found: angal.usergroup.thegrouppermissionalreadyexists.msg
+[18/Dec/2026 14:21:51] [:] ERROR - >> key not found: angal.common.error.title
+[18/Dec/2026 14:21:51] [:] ERROR - >> key not found: angal.usergroup.cannotdeletegrouppermissionbecauseitdoesnotexist.msg
+[18/Dec/2026 14:21:51] [:] ERROR - >> key not found: angal.common.error.title

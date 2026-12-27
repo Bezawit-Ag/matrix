@@ -1,0 +1,631 @@
+fp_type,weight,layer,item_name,file,line,rule_reason
+ILF,10,Entity,Bill,src/main/java/org/isf/accounting/model/Bill.java,47,JPA @Entity / @Table internal logical file
+ILF,10,Entity,BillItems,src/main/java/org/isf/accounting/model/BillItems.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,BillPayments,src/main/java/org/isf/accounting/model/BillPayments.java,43,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Admission,src/main/java/org/isf/admission/model/Admission.java,54,JPA @Entity / @Table internal logical file
+ILF,10,Entity,AdmissionType,src/main/java/org/isf/admtype/model/AdmissionType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,AgeType,src/main/java/org/isf/agetype/model/AgeType.java,37,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PatientHistory,src/main/java/org/isf/anamnesis/model/PatientHistory.java,41,JPA @Entity / @Table internal logical file
+ILF,10,Entity,DicomData,src/main/java/org/isf/dicom/model/DicomData.java,52,JPA @Entity / @Table internal logical file
+ILF,10,Entity,FileDicom,src/main/java/org/isf/dicom/model/FileDicom.java,57,JPA @Entity / @Table internal logical file
+ILF,10,Entity,DicomType,src/main/java/org/isf/dicomtype/model/DicomType.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,DischargeType,src/main/java/org/isf/disctype/model/DischargeType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Disease,src/main/java/org/isf/disease/model/Disease.java,42,JPA @Entity / @Table internal logical file
+ILF,10,Entity,DiseaseType,src/main/java/org/isf/distype/model/DiseaseType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,DeliveryResultType,src/main/java/org/isf/dlvrrestype/model/DeliveryResultType.java,38,JPA @Entity / @Table internal logical file
+ILF,10,Entity,DeliveryType,src/main/java/org/isf/dlvrtype/model/DeliveryType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Exam,src/main/java/org/isf/exa/model/Exam.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,ExamRow,src/main/java/org/isf/exa/model/ExamRow.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PatientExamination,src/main/java/org/isf/examination/model/PatientExamination.java,50,JPA @Entity / @Table internal logical file
+ILF,10,Entity,ExamType,src/main/java/org/isf/exatype/model/ExamType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Hospital,src/main/java/org/isf/hospital/model/Hospital.java,39,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Laboratory,src/main/java/org/isf/lab/model/Laboratory.java,46,JPA @Entity / @Table internal logical file
+ILF,10,Entity,LaboratoryRow,src/main/java/org/isf/lab/model/LaboratoryRow.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Malnutrition,src/main/java/org/isf/malnutrition/model/Malnutrition.java,45,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MedicalInventory,src/main/java/org/isf/medicalinventory/model/MedicalInventory.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MedicalInventoryRow,src/main/java/org/isf/medicalinventory/model/MedicalInventoryRow.java,44,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Medical,src/main/java/org/isf/medicals/model/Medical.java,42,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Lot,src/main/java/org/isf/medicalstock/model/Lot.java,47,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MedicalStock,src/main/java/org/isf/medicalstock/model/MedicalStock.java,42,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Movement,src/main/java/org/isf/medicalstock/model/Movement.java,48,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MedicalWard,src/main/java/org/isf/medicalstockward/model/MedicalWard.java,39,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MovementWard,src/main/java/org/isf/medicalstockward/model/MovementWard.java,47,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MovementType,src/main/java/org/isf/medstockmovtype/model/MovementType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,MedicalType,src/main/java/org/isf/medtype/model/MedicalType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,GroupMenu,src/main/java/org/isf/menu/model/GroupMenu.java,37,JPA @Entity / @Table internal logical file
+ILF,10,Entity,User,src/main/java/org/isf/menu/model/User.java,38,JPA @Entity / @Table internal logical file
+ILF,10,Entity,UserGroup,src/main/java/org/isf/menu/model/UserGroup.java,33,JPA @Entity / @Table internal logical file
+ILF,10,Entity,UserMenuItem,src/main/java/org/isf/menu/model/UserMenuItem.java,39,JPA @Entity / @Table internal logical file
+ILF,10,Entity,UserSetting,src/main/java/org/isf/menu/model/UserSetting.java,38,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Opd,src/main/java/org/isf/opd/model/Opd.java,50,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Operation,src/main/java/org/isf/operation/model/Operation.java,43,JPA @Entity / @Table internal logical file
+ILF,10,Entity,OperationRow,src/main/java/org/isf/operation/model/OperationRow.java,49,JPA @Entity / @Table internal logical file
+ILF,10,Entity,OperationType,src/main/java/org/isf/opetype/model/OperationType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PatientConsensus,src/main/java/org/isf/patconsensus/model/PatientConsensus.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Patient,src/main/java/org/isf/patient/model/Patient.java,50,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PatientProfilePhoto,src/main/java/org/isf/patient/model/PatientProfilePhoto.java,43,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PatientVaccine,src/main/java/org/isf/patvac/model/PatientVaccine.java,45,JPA @Entity / @Table internal logical file
+ILF,10,Entity,GroupPermission,src/main/java/org/isf/permissions/model/GroupPermission.java,38,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Permission,src/main/java/org/isf/permissions/model/Permission.java,38,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PregnantTreatmentType,src/main/java/org/isf/pregtreattype/model/PregnantTreatmentType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Price,src/main/java/org/isf/priceslist/model/Price.java,41,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PriceList,src/main/java/org/isf/priceslist/model/PriceList.java,39,JPA @Entity / @Table internal logical file
+ILF,10,Entity,PricesOthers,src/main/java/org/isf/pricesothers/model/PricesOthers.java,39,JPA @Entity / @Table internal logical file
+ILF,10,Entity,SessionAudit,src/main/java/org/isf/sessionaudit/model/SessionAudit.java,41,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Sms,src/main/java/org/isf/sms/model/Sms.java,41,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Supplier,src/main/java/org/isf/supplier/model/Supplier.java,47,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Telemetry,src/main/java/org/isf/telemetry/model/Telemetry.java,41,JPA @Entity / @Table internal logical file
+ILF,10,Entity,TherapyRow,src/main/java/org/isf/therapy/model/TherapyRow.java,45,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Auditable,src/main/java/org/isf/utils/db/Auditable.java,40,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Vaccine,src/main/java/org/isf/vaccine/model/Vaccine.java,39,JPA @Entity / @Table internal logical file
+ILF,10,Entity,VaccineType,src/main/java/org/isf/vactype/model/VaccineType.java,36,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Visit,src/main/java/org/isf/visits/model/Visit.java,48,JPA @Entity / @Table internal logical file
+ILF,10,Entity,Ward,src/main/java/org/isf/ward/model/Ward.java,40,JPA @Entity / @Table internal logical file
+EQ,4,Manager,BillBrowserManager.getItems,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,127,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getBills,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,143,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getPayments,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,156,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getPayments,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,167,Read/search/lookup operation without side effects
+EI,4,Manager,BillBrowserManager.newBill,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,180,Create/update/delete/validate state-changing operation
+EI,4,Manager,BillBrowserManager.updateBill,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,243,Create/update/delete/validate state-changing operation
+EQ,4,Manager,BillBrowserManager.getPendingBills,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,284,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getBill,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,339,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getUsers,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,349,Read/search/lookup operation without side effects
+EI,4,Manager,BillBrowserManager.deleteBill,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,359,Create/update/delete/validate state-changing operation
+EQ,4,Manager,BillBrowserManager.getBills,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,371,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getBills,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,382,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getPayments,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,397,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getPayments,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,408,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getPendingBillsAffiliate,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,419,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getDistinctItems,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,429,Read/search/lookup operation without side effects
+EQ,4,Manager,BillBrowserManager.getBills,src/main/java/org/isf/accounting/manager/BillBrowserManager.java,442,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmittedPatients,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,65,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmittedPatients,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,76,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmittedPatients,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,89,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.loadAdmittedPatients,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,94,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmission,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,105,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getCurrentAdmission,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,115,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmissions,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,126,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmissionsPageable,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,140,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmissionsByAdmissionDate,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,152,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getDischargesPageable,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,166,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getNextYProg,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,177,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getAdmissionType,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,187,Read/search/lookup operation without side effects
+EQ,4,Manager,AdmissionBrowserManager.getDischargeType,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,197,Read/search/lookup operation without side effects
+EI,4,Manager,AdmissionBrowserManager.newAdmission,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,208,Create/update/delete/validate state-changing operation
+EI,4,Manager,AdmissionBrowserManager.newAdmissionReturnKey,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,220,Create/update/delete/validate state-changing operation
+EI,4,Manager,AdmissionBrowserManager.updateAdmission,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,232,Create/update/delete/validate state-changing operation
+EI,4,Manager,AdmissionBrowserManager.setDeleted,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,244,Create/update/delete/validate state-changing operation
+EQ,4,Manager,AdmissionBrowserManager.getUsedWardBed,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,255,Read/search/lookup operation without side effects
+EI,4,Manager,AdmissionBrowserManager.deletePatientPhoto,src/main/java/org/isf/admission/manager/AdmissionBrowserManager.java,266,Create/update/delete/validate state-changing operation
+EQ,4,Manager,AdmissionTypeBrowserManager.getAdmissionType,src/main/java/org/isf/admtype/manager/AdmissionTypeBrowserManager.java,50,Read/search/lookup operation without side effects
+EI,4,Manager,AdmissionTypeBrowserManager.newAdmissionType,src/main/java/org/isf/admtype/manager/AdmissionTypeBrowserManager.java,61,Create/update/delete/validate state-changing operation
+EI,4,Manager,AdmissionTypeBrowserManager.updateAdmissionType,src/main/java/org/isf/admtype/manager/AdmissionTypeBrowserManager.java,73,Create/update/delete/validate state-changing operation
+EQ,4,Manager,AdmissionTypeBrowserManager.isCodePresent,src/main/java/org/isf/admtype/manager/AdmissionTypeBrowserManager.java,85,Read/search/lookup operation without side effects
+EI,4,Manager,AdmissionTypeBrowserManager.deleteAdmissionType,src/main/java/org/isf/admtype/manager/AdmissionTypeBrowserManager.java,95,Create/update/delete/validate state-changing operation
+EQ,4,Manager,AgeTypeBrowserManager.getAgeType,src/main/java/org/isf/agetype/manager/AgeTypeBrowserManager.java,50,Read/search/lookup operation without side effects
+EI,4,Manager,AgeTypeBrowserManager.updateAgeType,src/main/java/org/isf/agetype/manager/AgeTypeBrowserManager.java,61,Create/update/delete/validate state-changing operation
+EQ,4,Manager,AgeTypeBrowserManager.getTypeByAge,src/main/java/org/isf/agetype/manager/AgeTypeBrowserManager.java,73,Read/search/lookup operation without side effects
+EQ,4,Manager,AgeTypeBrowserManager.getTypeByCode,src/main/java/org/isf/agetype/manager/AgeTypeBrowserManager.java,92,Read/search/lookup operation without side effects
+EQ,4,Manager,AgeTypeBrowserManager.getTypeByCode,src/main/java/org/isf/agetype/manager/AgeTypeBrowserManager.java,103,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientHistoryManager.getByPatientId,src/main/java/org/isf/anamnesis/manager/PatientHistoryManager.java,37,Read/search/lookup operation without side effects
+EI,4,Manager,PatientHistoryManager.saveOrUpdate,src/main/java/org/isf/anamnesis/manager/PatientHistoryManager.java,41,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DicomManagerFactory.getMaxDicomSize,src/main/java/org/isf/dicom/manager/DicomManagerFactory.java,51,Read/search/lookup operation without side effects
+EQ,4,Manager,DicomManagerFactory.getMaxDicomSizeLong,src/main/java/org/isf/dicom/manager/DicomManagerFactory.java,55,Read/search/lookup operation without side effects
+EQ,4,Manager,DicomManagerFactory.getManager,src/main/java/org/isf/dicom/manager/DicomManagerFactory.java,72,Read/search/lookup operation without side effects
+EI,4,Manager,FileSystemDicomManager.setDir,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,101,Create/update/delete/validate state-changing operation
+EQ,4,Manager,FileSystemDicomManager.getSeriesDetail,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,113,Read/search/lookup operation without side effects
+EI,4,Manager,FileSystemDicomManager.deleteSeries,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,156,Create/update/delete/validate state-changing operation
+EQ,4,Manager,FileSystemDicomManager.loadDetails,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,188,Read/search/lookup operation without side effects
+EQ,4,Manager,FileSystemDicomManager.loadDetails,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,207,Read/search/lookup operation without side effects
+EQ,4,Manager,FileSystemDicomManager.loadPatientFiles,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,224,Read/search/lookup operation without side effects
+EI,4,Manager,FileSystemDicomManager.saveFile,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,250,Create/update/delete/validate state-changing operation
+EQ,4,Manager,FileSystemDicomManager.exist,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,430,Read/search/lookup operation without side effects
+EQ,4,Manager,FileSystemDicomManager.exist,src/main/java/org/isf/dicom/manager/FileSystemDicomManager.java,662,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,SourceFiles.run,src/main/java/org/isf/dicom/manager/SourceFiles.java,94,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,SourceFiles.checkSize,src/main/java/org/isf/dicom/manager/SourceFiles.java,143,Read/search/lookup operation without side effects
+EO,5,Manager,SourceFiles.countFiles,src/main/java/org/isf/dicom/manager/SourceFiles.java,148,Method name matches report/aggregation/calculation keyword
+EXCLUDED,0,Manager,SourceFiles.working,src/main/java/org/isf/dicom/manager/SourceFiles.java,168,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,SourceFiles.getLoaded,src/main/java/org/isf/dicom/manager/SourceFiles.java,172,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,SourceFiles.preLoadDicom,src/main/java/org/isf/dicom/manager/SourceFiles.java,183,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,SourceFiles.getStudyDateTime,src/main/java/org/isf/dicom/manager/SourceFiles.java,236,Read/search/lookup operation without side effects
+EQ,4,Manager,SourceFiles.loadDicom,src/main/java/org/isf/dicom/manager/SourceFiles.java,252,Read/search/lookup operation without side effects
+EQ,4,Manager,SourceFiles.checkOrientation,src/main/java/org/isf/dicom/manager/SourceFiles.java,491,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,SourceFiles.generateSeriesNumber,src/main/java/org/isf/dicom/manager/SourceFiles.java,544,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,SqlDicomManager.getSeriesDetail,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,52,Read/search/lookup operation without side effects
+EI,4,Manager,SqlDicomManager.deleteSeries,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,64,Create/update/delete/validate state-changing operation
+EQ,4,Manager,SqlDicomManager.exist,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,76,Read/search/lookup operation without side effects
+EQ,4,Manager,SqlDicomManager.exist,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,89,Read/search/lookup operation without side effects
+EQ,4,Manager,SqlDicomManager.loadDetails,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,103,Read/search/lookup operation without side effects
+EQ,4,Manager,SqlDicomManager.loadDetails,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,117,Read/search/lookup operation without side effects
+EQ,4,Manager,SqlDicomManager.loadPatientFiles,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,129,Read/search/lookup operation without side effects
+EI,4,Manager,SqlDicomManager.saveFile,src/main/java/org/isf/dicom/manager/SqlDicomManager.java,140,Create/update/delete/validate state-changing operation
+EI,4,Manager,DicomTypeBrowserManager.newDicomType,src/main/java/org/isf/dicomtype/manager/DicomTypeBrowserManager.java,45,Create/update/delete/validate state-changing operation
+EI,4,Manager,DicomTypeBrowserManager.updateDicomType,src/main/java/org/isf/dicomtype/manager/DicomTypeBrowserManager.java,50,Create/update/delete/validate state-changing operation
+EI,4,Manager,DicomTypeBrowserManager.deleteDicomType,src/main/java/org/isf/dicomtype/manager/DicomTypeBrowserManager.java,55,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DicomTypeBrowserManager.getDicomType,src/main/java/org/isf/dicomtype/manager/DicomTypeBrowserManager.java,59,Read/search/lookup operation without side effects
+EQ,4,Manager,DicomTypeBrowserManager.isCodePresent,src/main/java/org/isf/dicomtype/manager/DicomTypeBrowserManager.java,91,Read/search/lookup operation without side effects
+EQ,4,Manager,DischargeTypeBrowserManager.getDischargeType,src/main/java/org/isf/disctype/manager/DischargeTypeBrowserManager.java,50,Read/search/lookup operation without side effects
+EI,4,Manager,DischargeTypeBrowserManager.newDischargeType,src/main/java/org/isf/disctype/manager/DischargeTypeBrowserManager.java,61,Create/update/delete/validate state-changing operation
+EI,4,Manager,DischargeTypeBrowserManager.updateDischargeType,src/main/java/org/isf/disctype/manager/DischargeTypeBrowserManager.java,73,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DischargeTypeBrowserManager.isCodePresent,src/main/java/org/isf/disctype/manager/DischargeTypeBrowserManager.java,85,Read/search/lookup operation without side effects
+EI,4,Manager,DischargeTypeBrowserManager.deleteDischargeType,src/main/java/org/isf/disctype/manager/DischargeTypeBrowserManager.java,95,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseOpd,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,50,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseAll,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,60,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseOpd,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,72,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseIpdOut,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,82,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseIpdOut,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,94,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseIpdIn,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,104,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseIpdIn,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,116,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDisease,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,126,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDisease,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,137,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getDiseaseByCode,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,148,Read/search/lookup operation without side effects
+EI,4,Manager,DiseaseBrowserManager.newDisease,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,159,Create/update/delete/validate state-changing operation
+EI,4,Manager,DiseaseBrowserManager.updateDisease,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,172,Create/update/delete/validate state-changing operation
+EI,4,Manager,DiseaseBrowserManager.deleteDisease,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,183,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DiseaseBrowserManager.isCodePresent,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,194,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,DiseaseBrowserManager.descriptionControl,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,207,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,DiseaseBrowserManager.getOPDDiseaseByCode,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,218,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getIpdInDiseaseByCode,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,229,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseBrowserManager.getIpdOutDiseaseByCode,src/main/java/org/isf/disease/manager/DiseaseBrowserManager.java,240,Read/search/lookup operation without side effects
+EQ,4,Manager,DiseaseTypeBrowserManager.getDiseaseType,src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java,53,Read/search/lookup operation without side effects
+EI,4,Manager,DiseaseTypeBrowserManager.newDiseaseType,src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java,64,Create/update/delete/validate state-changing operation
+EI,4,Manager,DiseaseTypeBrowserManager.updateDiseaseType,src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java,76,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DiseaseTypeBrowserManager.isCodePresent,src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java,88,Read/search/lookup operation without side effects
+EI,4,Manager,DiseaseTypeBrowserManager.deleteDiseaseType,src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java,98,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DiseaseTypeBrowserManager.getDiseaseType,src/main/java/org/isf/distype/manager/DiseaseTypeBrowserManager.java,137,Read/search/lookup operation without side effects
+EQ,4,Manager,DeliveryResultTypeBrowserManager.getDeliveryResultType,src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java,82,Read/search/lookup operation without side effects
+EI,4,Manager,DeliveryResultTypeBrowserManager.newDeliveryResultType,src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java,93,Create/update/delete/validate state-changing operation
+EI,4,Manager,DeliveryResultTypeBrowserManager.updateDeliveryResultType,src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java,105,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DeliveryResultTypeBrowserManager.isCodePresent,src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java,118,Read/search/lookup operation without side effects
+EI,4,Manager,DeliveryResultTypeBrowserManager.deleteDeliveryResultType,src/main/java/org/isf/dlvrrestype/manager/DeliveryResultTypeBrowserManager.java,128,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DeliveryTypeBrowserManager.getDeliveryType,src/main/java/org/isf/dlvrtype/manager/DeliveryTypeBrowserManager.java,53,Read/search/lookup operation without side effects
+EI,4,Manager,DeliveryTypeBrowserManager.newDeliveryType,src/main/java/org/isf/dlvrtype/manager/DeliveryTypeBrowserManager.java,64,Create/update/delete/validate state-changing operation
+EI,4,Manager,DeliveryTypeBrowserManager.updateDeliveryType,src/main/java/org/isf/dlvrtype/manager/DeliveryTypeBrowserManager.java,76,Create/update/delete/validate state-changing operation
+EQ,4,Manager,DeliveryTypeBrowserManager.isCodePresent,src/main/java/org/isf/dlvrtype/manager/DeliveryTypeBrowserManager.java,89,Read/search/lookup operation without side effects
+EI,4,Manager,DeliveryTypeBrowserManager.deleteDeliveryType,src/main/java/org/isf/dlvrtype/manager/DeliveryTypeBrowserManager.java,99,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExamBrowsingManager.getExams,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,80,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamBrowsingManager.getExams,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,91,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamBrowsingManager.getExamsByTypeDescription,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,102,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamBrowsingManager.getExamType,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,112,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamBrowsingManager.isKeyPresent,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,123,Read/search/lookup operation without side effects
+EI,4,Manager,ExamBrowsingManager.create,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,135,Create/update/delete/validate state-changing operation
+EI,4,Manager,ExamBrowsingManager.update,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,147,Create/update/delete/validate state-changing operation
+EI,4,Manager,ExamBrowsingManager.newExam,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,158,Create/update/delete/validate state-changing operation
+EI,4,Manager,ExamBrowsingManager.updateExam,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,170,Create/update/delete/validate state-changing operation
+EI,4,Manager,ExamBrowsingManager.deleteExam,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,181,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExamBrowsingManager.findByCode,src/main/java/org/isf/exa/manager/ExamBrowsingManager.java,192,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamRowBrowsingManager.getExamRow,src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java,67,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamRowBrowsingManager.getExamRow,src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java,78,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamRowBrowsingManager.getExamRow,src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java,90,Read/search/lookup operation without side effects
+EI,4,Manager,ExamRowBrowsingManager.newExamRow,src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java,101,Create/update/delete/validate state-changing operation
+EI,4,Manager,ExamRowBrowsingManager.deleteExamRow,src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java,112,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExamRowBrowsingManager.getExamRowByExamCode,src/main/java/org/isf/exa/manager/ExamRowBrowsingManager.java,123,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getDefaultPatientExamination,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,59,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getFromLastPatientExamination,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,82,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getAuscultationList,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,121,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getAuscultationTranslated,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,130,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getAuscultationKey,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,137,Read/search/lookup operation without side effects
+EI,4,Manager,ExaminationBrowserManager.saveOrUpdate,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,153,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExaminationBrowserManager.getByID,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,158,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getLastByPatID,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,162,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getLastNByPatID,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,167,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getLastNByPatIDPageable,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,171,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getByPatID,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,175,Read/search/lookup operation without side effects
+EI,4,Manager,ExaminationBrowserManager.remove,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,183,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExaminationBrowserManager.getBMIdescription,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,187,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getDiuresisDescriptionList,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,234,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getBowelDescriptionList,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,248,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getBowelDescriptionTranslated,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,257,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getBowelDescriptionKey,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,264,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getDiuresisDescriptionTranslated,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,276,Read/search/lookup operation without side effects
+EQ,4,Manager,ExaminationBrowserManager.getDiuresisDescriptionKey,src/main/java/org/isf/examination/manager/ExaminationBrowserManager.java,283,Read/search/lookup operation without side effects
+EQ,4,Manager,ExamTypeBrowserManager.getExamType,src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java,77,Read/search/lookup operation without side effects
+EI,4,Manager,ExamTypeBrowserManager.newExamType,src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java,87,Create/update/delete/validate state-changing operation
+EI,4,Manager,ExamTypeBrowserManager.updateExamType,src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java,98,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExamTypeBrowserManager.isCodePresent,src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java,109,Read/search/lookup operation without side effects
+EI,4,Manager,ExamTypeBrowserManager.deleteExamType,src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java,118,Create/update/delete/validate state-changing operation
+EQ,4,Manager,ExamTypeBrowserManager.findByCode,src/main/java/org/isf/exatype/manager/ExamTypeBrowserManager.java,128,Read/search/lookup operation without side effects
+EQ,4,Manager,HospitalBrowsingManager.getHospital,src/main/java/org/isf/hospital/manager/HospitalBrowsingManager.java,49,Read/search/lookup operation without side effects
+EQ,4,Manager,HospitalBrowsingManager.getHospitalCurrencyCod,src/main/java/org/isf/hospital/manager/HospitalBrowsingManager.java,59,Read/search/lookup operation without side effects
+EI,4,Manager,HospitalBrowsingManager.updateHospital,src/main/java/org/isf/hospital/manager/HospitalBrowsingManager.java,69,Create/update/delete/validate state-changing operation
+EQ,4,Manager,LabManager.getLaboratoryPageable,src/main/java/org/isf/lab/manager/LabManager.java,124,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,134,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,145,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,158,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,172,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratoryForPrint,src/main/java/org/isf/lab/manager/LabManager.java,186,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratoryForPrint,src/main/java/org/isf/lab/manager/LabManager.java,202,Read/search/lookup operation without side effects
+EI,4,Manager,LabManager.newLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,215,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.newLaboratory2,src/main/java/org/isf/lab/manager/LabManager.java,240,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.newExamRequest,src/main/java/org/isf/lab/manager/LabManager.java,259,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.updateExamRequest,src/main/java/org/isf/lab/manager/LabManager.java,272,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.updateLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,290,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.newLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,316,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.newLaboratory2,src/main/java/org/isf/lab/manager/LabManager.java,340,Create/update/delete/validate state-changing operation
+EI,4,Manager,LabManager.deleteLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,385,Create/update/delete/validate state-changing operation
+EQ,4,Manager,LabManager.getMaterialTranslated,src/main/java/org/isf/lab/manager/LabManager.java,411,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getMaterialKey,src/main/java/org/isf/lab/manager/LabManager.java,422,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getMaterialList,src/main/java/org/isf/lab/manager/LabManager.java,452,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratory,src/main/java/org/isf/lab/manager/LabManager.java,468,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratoryRowList,src/main/java/org/isf/lab/manager/LabManager.java,478,Read/search/lookup operation without side effects
+EQ,4,Manager,LabManager.getLaboratoryPageable,src/main/java/org/isf/lab/manager/LabManager.java,482,Read/search/lookup operation without side effects
+EQ,4,Manager,LabRowManager.getLabRowByLabId,src/main/java/org/isf/lab/manager/LabRowManager.java,48,Read/search/lookup operation without side effects
+EQ,4,Manager,MalnutritionManager.getMalnutrition,src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java,84,Read/search/lookup operation without side effects
+EQ,4,Manager,MalnutritionManager.getLastMalnutrition,src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java,95,Read/search/lookup operation without side effects
+EI,4,Manager,MalnutritionManager.newMalnutrition,src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java,106,Create/update/delete/validate state-changing operation
+EI,4,Manager,MalnutritionManager.updateMalnutrition,src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java,118,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MalnutritionManager.getMalnutrition,src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java,130,Read/search/lookup operation without side effects
+EI,4,Manager,MalnutritionManager.deleteMalnutrition,src/main/java/org/isf/malnutrition/manager/MalnutritionManager.java,140,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalInventoryManager.newMedicalInventory,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,111,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalInventoryManager.updateMedicalInventory,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,130,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,MedicalInventoryManager.referenceExists,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,142,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,MedicalInventoryManager.getMedicalInventoryByStatusAndWard,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,154,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getMedicalInventoryByStatusAndInventoryType,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,166,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getMedicalInventory,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,177,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getMedicalInventoryByParams,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,191,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getMedicalInventoryByParamsPageable,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,210,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getInventoryById,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,224,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getInventoryByReference,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,235,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalInventoryManager.validateMedicalInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,288,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalInventoryManager.validateMedicalWardInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,415,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalInventoryManager.deleteInventory,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,545,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,MedicalInventoryManager.confirmMedicalInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,570,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,MedicalInventoryManager.confirmMedicalWardInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,627,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,MedicalInventoryManager.actualizeMedicalInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,687,Utility/helper method (excluded from FP transaction count; review manually)
+EO,5,Manager,MedicalInventoryManager.getInventoryCount,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,765,Method name matches report/aggregation/calculation keyword
+EQ,4,Manager,MedicalInventoryManager.getStatusList,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,785,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getStatusByKey,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,800,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryManager.getKeyByStatus,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,813,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,MedicalInventoryManager.actualizeMedicalWardInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryManager.java,834,Utility/helper method (excluded from FP transaction count; review manually)
+EI,4,Manager,MedicalInventoryRowManager.newMedicalInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,58,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalInventoryRowManager.updateMedicalInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,70,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalInventoryRowManager.deleteMedicalInventoryRow,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,81,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MedicalInventoryRowManager.getMedicalInventoryRowByInventoryId,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,92,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalInventoryRowManager.deleteMedicalInventoryRows,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,103,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MedicalInventoryRowManager.getMedicalInventoryRowById,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,127,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalInventoryRowManager.getMedicalInventoryRowByMedicalCodeAndLotCode,src/main/java/org/isf/medicalinventory/manager/MedicalInventoryRowManager.java,164,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,59,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicalByMedicalCode,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,70,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicals,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,80,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicalsPageable,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,92,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicalsSortedByName,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,101,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicalsSortedByCode,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,110,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicals,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,121,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicals,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,132,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalBrowsingManager.getMedicals,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,145,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalBrowsingManager.newMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,156,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalBrowsingManager.newMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,168,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalBrowsingManager.updateMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,180,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalBrowsingManager.updateMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,192,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalBrowsingManager.deleteMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,203,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalBrowsingManager.validateMedicalForUpdate,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,252,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalBrowsingManager.validateMedical,src/main/java/org/isf/medicals/manager/MedicalBrowsingManager.java,265,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MovBrowserManager.getMovements,src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java,80,Read/search/lookup operation without side effects
+EQ,4,Manager,MovBrowserManager.getMovements,src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java,93,Read/search/lookup operation without side effects
+EQ,4,Manager,MovBrowserManager.getMovementsByReference,src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java,104,Read/search/lookup operation without side effects
+EQ,4,Manager,MovBrowserManager.getMovements,src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java,128,Read/search/lookup operation without side effects
+EQ,4,Manager,MovBrowserManager.getLastMovement,src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java,167,Read/search/lookup operation without side effects
+EI,4,Manager,MovBrowserManager.deleteLastMovement,src/main/java/org/isf/medicalstock/manager/MovBrowserManager.java,177,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,MovStockInsertingManager.lotExists,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,230,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,MovStockInsertingManager.getLotByMedical,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,268,Read/search/lookup operation without side effects
+EQ,4,Manager,MovStockInsertingManager.getLotByMedical,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,281,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,MovStockInsertingManager.alertCriticalQuantity,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,296,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,MovStockInsertingManager.getLastMovementDate,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,309,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,MovStockInsertingManager.refNoExists,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,319,Utility/helper method (excluded from FP transaction count; review manually)
+EI,4,Manager,MovStockInsertingManager.newMultipleChargingMovements,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,331,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MovStockInsertingManager.getLot,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,380,Read/search/lookup operation without side effects
+EI,4,Manager,MovStockInsertingManager.updateLot,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,391,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovStockInsertingManager.updateLot,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,408,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovStockInsertingManager.newMultipleDischargingMovements,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,420,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovStockInsertingManager.storeLot,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,453,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovStockInsertingManager.deleteLot,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,481,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MovStockInsertingManager.getMedicalsFromLot,src/main/java/org/isf/medicalstock/manager/MovStockInsertingManager.java,492,Read/search/lookup operation without side effects
+EQ,4,Manager,MovWardBrowserManager.getMedicalsWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,88,Read/search/lookup operation without side effects
+EQ,4,Manager,MovWardBrowserManager.getMedicalsWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,101,Read/search/lookup operation without side effects
+EO,5,Manager,MovWardBrowserManager.getMedicalsWardTotalQuantity,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,112,Method name matches report/aggregation/calculation keyword
+EQ,4,Manager,MovWardBrowserManager.getMovementWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,125,Read/search/lookup operation without side effects
+EQ,4,Manager,MovWardBrowserManager.getWardMovementsToWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,138,Read/search/lookup operation without side effects
+EQ,4,Manager,MovWardBrowserManager.getMovementToPatient,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,149,Read/search/lookup operation without side effects
+EI,4,Manager,MovWardBrowserManager.newMovementWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,160,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovWardBrowserManager.newMovementWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,171,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovWardBrowserManager.updateMovementWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,189,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MovWardBrowserManager.getCurrentQuantityInWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,201,Read/search/lookup operation without side effects
+EQ,4,Manager,MovWardBrowserManager.getCurrentQuantityInWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,213,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,MovWardBrowserManager.convertMovementWardForPrint,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,217,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,MovWardBrowserManager.convertMovementForPrint,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,226,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,MovWardBrowserManager.convertWardDrugs,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,235,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,MovWardBrowserManager.getMedicalWardByWardMedicalAndLot,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,253,Read/search/lookup operation without side effects
+EI,4,Manager,MovWardBrowserManager.deleteMedicalWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,263,Create/update/delete/validate state-changing operation
+EI,4,Manager,MovWardBrowserManager.updateMedicalWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,273,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MovWardBrowserManager.getMovementWardByWardMedicalAndLotAfterOrSameDate,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,286,Read/search/lookup operation without side effects
+EI,4,Manager,MovWardBrowserManager.deleteLastMovementWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,322,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MovWardBrowserManager.getLastMovementWard,src/main/java/org/isf/medicalstockward/manager/MovWardBrowserManager.java,375,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalDsrStockMovementTypeBrowserManager.getCategoryList,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,59,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalDsrStockMovementTypeBrowserManager.getCategoryTranslated,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,68,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalDsrStockMovementTypeBrowserManager.getCategoryKey,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,75,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalDsrStockMovementTypeBrowserManager.getMedicalDsrStockMovementType,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,135,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalDsrStockMovementTypeBrowserManager.newMedicalDsrStockMovementType,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,146,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalDsrStockMovementTypeBrowserManager.updateMedicalDsrStockMovementType,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,158,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MedicalDsrStockMovementTypeBrowserManager.isCodePresent,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,170,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalDsrStockMovementTypeBrowserManager.deleteMedicalDsrStockMovementType,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,180,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MedicalDsrStockMovementTypeBrowserManager.getMovementType,src/main/java/org/isf/medstockmovtype/manager/MedicalDsrStockMovementTypeBrowserManager.java,190,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalTypeBrowserManager.getMedicalType,src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java,82,Read/search/lookup operation without side effects
+EQ,4,Manager,MedicalTypeBrowserManager.getAllActiveMedicalType,src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java,92,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalTypeBrowserManager.newMedicalType,src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java,103,Create/update/delete/validate state-changing operation
+EI,4,Manager,MedicalTypeBrowserManager.updateMedicalType,src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java,115,Create/update/delete/validate state-changing operation
+EQ,4,Manager,MedicalTypeBrowserManager.isCodePresent,src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java,127,Read/search/lookup operation without side effects
+EI,4,Manager,MedicalTypeBrowserManager.deleteMedicalType,src/main/java/org/isf/medtype/manager/MedicalTypeBrowserManager.java,137,Create/update/delete/validate state-changing operation
+EQ,4,Manager,Context.getApplicationContext,src/main/java/org/isf/menu/manager/Context.java,40,Read/search/lookup operation without side effects
+EI,4,Manager,Context.setApplicationContext,src/main/java/org/isf/menu/manager/Context.java,44,Create/update/delete/validate state-changing operation
+EQ,4,Manager,UserBrowsingManager.getCurrentUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,55,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.getUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,68,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.getUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,79,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.getUserByName,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,90,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.getUserByName,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,102,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.isUserNamePresent,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,113,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.isGroupNamePresent,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,124,Read/search/lookup operation without side effects
+EI,4,Manager,UserBrowsingManager.newUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,135,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.updateUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,155,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.updatePassword,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,172,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.deleteUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,182,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,UserBrowsingManager.increaseFailedAttempts,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,198,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,UserBrowsingManager.resetFailedAttempts,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,208,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,UserBrowsingManager.lockUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,218,Utility/helper method (excluded from FP transaction count; review manually)
+EI,4,Manager,UserBrowsingManager.setLastLogin,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,229,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,UserBrowsingManager.unlockUser,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,238,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,UserBrowsingManager.unlockWhenTimeExpired,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,253,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,UserBrowsingManager.getUserGroup,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,274,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.findUserGroupByCode,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,284,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.findUserGroupByCode,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,295,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.getMenu,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,306,Read/search/lookup operation without side effects
+EQ,4,Manager,UserBrowsingManager.getGroupMenu,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,317,Read/search/lookup operation without side effects
+EI,4,Manager,UserBrowsingManager.setGroupMenu,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,329,Create/update/delete/validate state-changing operation
+EQ,4,Manager,UserBrowsingManager.getUsrInfo,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,340,Read/search/lookup operation without side effects
+EI,4,Manager,UserBrowsingManager.deleteGroup,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,350,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.newUserGroup,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,369,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.newUserGroup,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,386,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.updateUserGroup,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,402,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserBrowsingManager.updateUserGroup,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,429,Create/update/delete/validate state-changing operation
+EQ,4,Manager,UserBrowsingManager.isPasswordStrong,src/main/java/org/isf/menu/manager/UserBrowsingManager.java,447,Read/search/lookup operation without side effects
+EQ,4,Manager,UserGroupManager.findByIdIn,src/main/java/org/isf/menu/manager/UserGroupManager.java,39,Read/search/lookup operation without side effects
+EQ,4,Manager,UserGroupManager.findByIdIn,src/main/java/org/isf/menu/manager/UserGroupManager.java,43,Read/search/lookup operation without side effects
+EI,4,Manager,UserSettingManager.newUserSetting,src/main/java/org/isf/menu/manager/UserSettingManager.java,48,Create/update/delete/validate state-changing operation
+EI,4,Manager,UserSettingManager.updateUserSetting,src/main/java/org/isf/menu/manager/UserSettingManager.java,59,Create/update/delete/validate state-changing operation
+EQ,4,Manager,UserSettingManager.getUserSettingByUserName,src/main/java/org/isf/menu/manager/UserSettingManager.java,70,Read/search/lookup operation without side effects
+EQ,4,Manager,UserSettingManager.getUserSettingByUserNameConfigName,src/main/java/org/isf/menu/manager/UserSettingManager.java,82,Read/search/lookup operation without side effects
+EQ,4,Manager,UserSettingManager.getUserSettingById,src/main/java/org/isf/menu/manager/UserSettingManager.java,93,Read/search/lookup operation without side effects
+EI,4,Manager,UserSettingManager.deleteUserSetting,src/main/java/org/isf/menu/manager/UserSettingManager.java,103,Create/update/delete/validate state-changing operation
+EI,4,Manager,OpdBrowserManager.validateOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,79,Create/update/delete/validate state-changing operation
+EQ,4,Manager,OpdBrowserManager.getOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,164,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.getOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,184,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.getOpdList,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,196,Read/search/lookup operation without side effects
+EI,4,Manager,OpdBrowserManager.newOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,207,Create/update/delete/validate state-changing operation
+EI,4,Manager,OpdBrowserManager.updateOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,220,Create/update/delete/validate state-changing operation
+EI,4,Manager,OpdBrowserManager.deleteOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,231,Create/update/delete/validate state-changing operation
+EQ,4,Manager,OpdBrowserManager.getProgYear,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,242,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.getLastOpd,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,253,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.isExistOpdNum,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,264,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.getOpdById,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,274,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.getOpdByProgYear,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,284,Read/search/lookup operation without side effects
+EQ,4,Manager,OpdBrowserManager.getOpdPageable,src/main/java/org/isf/opd/manager/OpdBrowserManager.java,305,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getOperationOpd,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,60,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getOperationAdm,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,64,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getOperation,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,68,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getOperationByCode,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,79,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getOperationByTypeDescription,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,90,Read/search/lookup operation without side effects
+EI,4,Manager,OperationBrowserManager.newOperation,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,101,Create/update/delete/validate state-changing operation
+EI,4,Manager,OperationBrowserManager.updateOperation,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,113,Create/update/delete/validate state-changing operation
+EI,4,Manager,OperationBrowserManager.deleteOperation,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,152,Create/update/delete/validate state-changing operation
+EQ,4,Manager,OperationBrowserManager.isCodePresent,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,163,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,OperationBrowserManager.descriptionControl,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,175,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,OperationBrowserManager.getResultsList,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,184,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getResultDescriptionKey,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,198,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getResultDescriptionList,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,210,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getResultDescriptionTranslated,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,219,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationBrowserManager.getOperationPageable,src/main/java/org/isf/operation/manager/OperationBrowserManager.java,234,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationRowBrowserManager.getOperationRowByAdmission,src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java,50,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationRowBrowserManager.getOperationRowByOpd,src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java,54,Read/search/lookup operation without side effects
+EI,4,Manager,OperationRowBrowserManager.deleteOperationRow,src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java,58,Create/update/delete/validate state-changing operation
+EI,4,Manager,OperationRowBrowserManager.updateOperationRow,src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java,62,Create/update/delete/validate state-changing operation
+EI,4,Manager,OperationRowBrowserManager.newOperationRow,src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java,67,Create/update/delete/validate state-changing operation
+EQ,4,Manager,OperationRowBrowserManager.getOperationRowByPatientCode,src/main/java/org/isf/operation/manager/OperationRowBrowserManager.java,108,Read/search/lookup operation without side effects
+EQ,4,Manager,OperationTypeBrowserManager.getOperationType,src/main/java/org/isf/opetype/manager/OperationTypeBrowserManager.java,50,Read/search/lookup operation without side effects
+EI,4,Manager,OperationTypeBrowserManager.newOperationType,src/main/java/org/isf/opetype/manager/OperationTypeBrowserManager.java,61,Create/update/delete/validate state-changing operation
+EI,4,Manager,OperationTypeBrowserManager.updateOperationType,src/main/java/org/isf/opetype/manager/OperationTypeBrowserManager.java,73,Create/update/delete/validate state-changing operation
+EI,4,Manager,OperationTypeBrowserManager.deleteOperationType,src/main/java/org/isf/opetype/manager/OperationTypeBrowserManager.java,85,Create/update/delete/validate state-changing operation
+EQ,4,Manager,OperationTypeBrowserManager.isCodePresent,src/main/java/org/isf/opetype/manager/OperationTypeBrowserManager.java,96,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientConsensusBrowserManager.getPatientConsensusByUserId,src/main/java/org/isf/patconsensus/manager/PatientConsensusBrowserManager.java,51,Read/search/lookup operation without side effects
+EI,4,Manager,PatientConsensusBrowserManager.updatePatientConsensus,src/main/java/org/isf/patconsensus/manager/PatientConsensusBrowserManager.java,62,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PatientConsensusBrowserManager.existsByPatientCode,src/main/java/org/isf/patconsensus/manager/PatientConsensusBrowserManager.java,85,Read/search/lookup operation without side effects
+EI,4,Manager,PatientBrowserManager.savePatient,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,72,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PatientBrowserManager.getPatient,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,83,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatient,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,93,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatientsPageable,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,97,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatients,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,108,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatientById,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,119,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatientAll,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,130,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getNextPatientCode,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,140,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getMaritalList,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,153,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getMaritalTranslated,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,160,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getMaritalKey,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,170,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getProfessionList,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,198,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getProfessionTranslated,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,205,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getProfessionKey,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,215,Read/search/lookup operation without side effects
+EI,4,Manager,PatientBrowserManager.deletePatient,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,263,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PatientBrowserManager.isNamePresent,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,276,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatientsByOneOfFieldsLike,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,293,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.retrievePatientProfilePhoto,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,297,Read/search/lookup operation without side effects
+EI,4,Manager,PatientBrowserManager.mergePatient,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,308,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PatientBrowserManager.getCities,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,422,Read/search/lookup operation without side effects
+EQ,4,Manager,PatientBrowserManager.getPatientByCodes,src/main/java/org/isf/patient/manager/PatientBrowserManager.java,433,Read/search/lookup operation without side effects
+EQ,4,Manager,PatVacManager.getPatientVaccine,src/main/java/org/isf/patvac/manager/PatVacManager.java,54,Read/search/lookup operation without side effects
+EQ,4,Manager,PatVacManager.getPatientVaccine,src/main/java/org/isf/patvac/manager/PatVacManager.java,71,Read/search/lookup operation without side effects
+EI,4,Manager,PatVacManager.newPatientVaccine,src/main/java/org/isf/patvac/manager/PatVacManager.java,83,Create/update/delete/validate state-changing operation
+EI,4,Manager,PatVacManager.updatePatientVaccine,src/main/java/org/isf/patvac/manager/PatVacManager.java,95,Create/update/delete/validate state-changing operation
+EI,4,Manager,PatVacManager.deletePatientVaccine,src/main/java/org/isf/patvac/manager/PatVacManager.java,106,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PatVacManager.getProgYear,src/main/java/org/isf/patvac/manager/PatVacManager.java,117,Read/search/lookup operation without side effects
+EQ,4,Manager,PatVacManager.getPatientVaccine,src/main/java/org/isf/patvac/manager/PatVacManager.java,121,Read/search/lookup operation without side effects
+EQ,4,Manager,GroupPermissionManager.findByIdIn,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,50,Read/search/lookup operation without side effects
+EI,4,Manager,GroupPermissionManager.deleteUserGroupPermissions,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,54,Create/update/delete/validate state-changing operation
+EQ,4,Manager,GroupPermissionManager.findUserGroupPermissions,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,58,Read/search/lookup operation without side effects
+EQ,4,Manager,GroupPermissionManager.findById,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,62,Read/search/lookup operation without side effects
+EI,4,Manager,GroupPermissionManager.create,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,66,Create/update/delete/validate state-changing operation
+EI,4,Manager,GroupPermissionManager.update,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,80,Create/update/delete/validate state-changing operation
+EI,4,Manager,GroupPermissionManager.delete,src/main/java/org/isf/permissions/manager/GroupPermissionManager.java,102,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PermissionManager.retrievePermissionsByGroupCode,src/main/java/org/isf/permissions/manager/PermissionManager.java,40,Read/search/lookup operation without side effects
+EQ,4,Manager,PermissionManager.retrievePermissionsByUsername,src/main/java/org/isf/permissions/manager/PermissionManager.java,44,Read/search/lookup operation without side effects
+EQ,4,Manager,PermissionManager.retrievePermissionById,src/main/java/org/isf/permissions/manager/PermissionManager.java,48,Read/search/lookup operation without side effects
+EQ,4,Manager,PermissionManager.retrievePermissionByName,src/main/java/org/isf/permissions/manager/PermissionManager.java,52,Read/search/lookup operation without side effects
+EQ,4,Manager,PermissionManager.retrieveAllPermissions,src/main/java/org/isf/permissions/manager/PermissionManager.java,56,Read/search/lookup operation without side effects
+EQ,4,Manager,PermissionManager.exists,src/main/java/org/isf/permissions/manager/PermissionManager.java,60,Read/search/lookup operation without side effects
+EI,4,Manager,PermissionManager.save,src/main/java/org/isf/permissions/manager/PermissionManager.java,64,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PregnantTreatmentTypeBrowserManager.getPregnantTreatmentType,src/main/java/org/isf/pregtreattype/manager/PregnantTreatmentTypeBrowserManager.java,51,Read/search/lookup operation without side effects
+EI,4,Manager,PregnantTreatmentTypeBrowserManager.newPregnantTreatmentType,src/main/java/org/isf/pregtreattype/manager/PregnantTreatmentTypeBrowserManager.java,62,Create/update/delete/validate state-changing operation
+EI,4,Manager,PregnantTreatmentTypeBrowserManager.updatePregnantTreatmentType,src/main/java/org/isf/pregtreattype/manager/PregnantTreatmentTypeBrowserManager.java,74,Create/update/delete/validate state-changing operation
+EI,4,Manager,PregnantTreatmentTypeBrowserManager.deletePregnantTreatmentType,src/main/java/org/isf/pregtreattype/manager/PregnantTreatmentTypeBrowserManager.java,85,Create/update/delete/validate state-changing operation
+EQ,4,Manager,PregnantTreatmentTypeBrowserManager.isCodePresent,src/main/java/org/isf/pregtreattype/manager/PregnantTreatmentTypeBrowserManager.java,96,Read/search/lookup operation without side effects
+EQ,4,Manager,PriceListManager.getLists,src/main/java/org/isf/priceslist/manager/PriceListManager.java,54,Read/search/lookup operation without side effects
+EQ,4,Manager,PriceListManager.getPrices,src/main/java/org/isf/priceslist/manager/PriceListManager.java,64,Read/search/lookup operation without side effects
+EI,4,Manager,PriceListManager.updatePrices,src/main/java/org/isf/priceslist/manager/PriceListManager.java,75,Create/update/delete/validate state-changing operation
+EI,4,Manager,PriceListManager.newList,src/main/java/org/isf/priceslist/manager/PriceListManager.java,86,Create/update/delete/validate state-changing operation
+EI,4,Manager,PriceListManager.updateList,src/main/java/org/isf/priceslist/manager/PriceListManager.java,98,Create/update/delete/validate state-changing operation
+EI,4,Manager,PriceListManager.deleteList,src/main/java/org/isf/priceslist/manager/PriceListManager.java,109,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,PriceListManager.copyList,src/main/java/org/isf/priceslist/manager/PriceListManager.java,120,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,PriceListManager.copyList,src/main/java/org/isf/priceslist/manager/PriceListManager.java,133,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,PriceListManager.convertPrice,src/main/java/org/isf/priceslist/manager/PriceListManager.java,137,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,PricesOthersManager.getOthers,src/main/java/org/isf/pricesothers/manager/PricesOthersManager.java,51,Read/search/lookup operation without side effects
+EI,4,Manager,PricesOthersManager.newOther,src/main/java/org/isf/pricesothers/manager/PricesOthersManager.java,62,Create/update/delete/validate state-changing operation
+EI,4,Manager,PricesOthersManager.deleteOther,src/main/java/org/isf/pricesothers/manager/PricesOthersManager.java,73,Create/update/delete/validate state-changing operation
+EI,4,Manager,PricesOthersManager.updateOther,src/main/java/org/isf/pricesothers/manager/PricesOthersManager.java,84,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,PrintManager.print,src/main/java/org/isf/serviceprinting/manager/PrintManager.java,68,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,SessionAuditManager.getSessionAudit,src/main/java/org/isf/sessionaudit/manager/SessionAuditManager.java,50,Read/search/lookup operation without side effects
+EI,4,Manager,SessionAuditManager.newSessionAudit,src/main/java/org/isf/sessionaudit/manager/SessionAuditManager.java,61,Create/update/delete/validate state-changing operation
+EI,4,Manager,SessionAuditManager.updateSessionAudit,src/main/java/org/isf/sessionaudit/manager/SessionAuditManager.java,72,Create/update/delete/validate state-changing operation
+EQ,4,Manager,SmsManager.getAll,src/main/java/org/isf/sms/manager/SmsManager.java,72,Read/search/lookup operation without side effects
+EI,4,Manager,SmsManager.saveOrUpdate,src/main/java/org/isf/sms/manager/SmsManager.java,84,Create/update/delete/validate state-changing operation
+EI,4,Manager,SmsManager.delete,src/main/java/org/isf/sms/manager/SmsManager.java,118,Create/update/delete/validate state-changing operation
+EO,5,Manager,JasperReportsManager.getExamsListPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,112,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getDiseasesListPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,132,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getOperationsListPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,151,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportAdmissionPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,170,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportBillZPL,src/main/java/org/isf/stat/manager/JasperReportsManager.java,193,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportBillTxt,src/main/java/org/isf/stat/manager/JasperReportsManager.java,214,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportBillPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,233,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportBillGroupedPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,252,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportBillGroupedTxt,src/main/java/org/isf/stat/manager/JasperReportsManager.java,273,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportOpdPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,295,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPatientExaminationPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,318,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPatientPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,340,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportWardVisitPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,359,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPatientVersion2Pdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,383,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalOrderPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,424,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.GenericReportPharmaceuticalAMCPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,448,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalAMCExcel,src/main/java/org/isf/stat/manager/JasperReportsManager.java,469,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalStockExcel,src/main/java/org/isf/stat/manager/JasperReportsManager.java,517,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalStockPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,558,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalStockCardPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,598,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalStockCardExcel,src/main/java/org/isf/stat/manager/JasperReportsManager.java,633,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportPharmaceuticalStockWardPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,678,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportUserInDatePdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,707,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportUserInDateTxt,src/main/java/org/isf/stat/manager/JasperReportsManager.java,725,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportDischargePdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,745,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportFromDateToDatePdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,768,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportFromDateToDatePdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,787,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportFromDateToDateExcel,src/main/java/org/isf/stat/manager/JasperReportsManager.java,806,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportFromDateToDateExcel,src/main/java/org/isf/stat/manager/JasperReportsManager.java,835,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportMYPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,865,Reporting/aggregation/export method in reporting class
+EO,5,Manager,JasperReportsManager.getGenericReportMYExcel,src/main/java/org/isf/stat/manager/JasperReportsManager.java,880,Reporting/aggregation/export method in reporting class
+EXCLUDED,0,Manager,JasperReportsManager.compileDefaultFilename,src/main/java/org/isf/stat/manager/JasperReportsManager.java,1099,Utility/helper method (excluded from FP transaction count; review manually)
+EO,5,Manager,JasperReportsManager.getInventoryReportPdf,src/main/java/org/isf/stat/manager/JasperReportsManager.java,1121,Reporting/aggregation/export method in reporting class
+EI,4,Manager,SupplierBrowserManager.saveOrUpdate,src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java,42,Create/update/delete/validate state-changing operation
+EI,4,Manager,SupplierBrowserManager.delete,src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java,46,Create/update/delete/validate state-changing operation
+EQ,4,Manager,SupplierBrowserManager.getByID,src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java,50,Read/search/lookup operation without side effects
+EQ,4,Manager,SupplierBrowserManager.getAll,src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java,54,Read/search/lookup operation without side effects
+EQ,4,Manager,SupplierBrowserManager.getList,src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java,58,Read/search/lookup operation without side effects
+EQ,4,Manager,SupplierBrowserManager.getHashMap,src/main/java/org/isf/supplier/manager/SupplierBrowserManager.java,69,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,TelemetryManager.enable,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,44,Utility/helper method (excluded from FP transaction count; review manually)
+EI,4,Manager,TelemetryManager.save,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,53,Create/update/delete/validate state-changing operation
+EXCLUDED,0,Manager,TelemetryManager.disable,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,57,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,TelemetryManager.retrieveOrBuildNewTelemetry,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,65,Read/search/lookup operation without side effects
+EQ,4,Manager,TelemetryManager.retrieveSettings,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,83,Read/search/lookup operation without side effects
+EI,4,Manager,TelemetryManager.updateStatusSuccess,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,91,Create/update/delete/validate state-changing operation
+EI,4,Manager,TelemetryManager.updateStatusFail,src/main/java/org/isf/telemetry/manager/TelemetryManager.java,104,Create/update/delete/validate state-changing operation
+EI,4,Manager,TherapyManager.createTherapy,src/main/java/org/isf/therapy/manager/TherapyManager.java,76,Create/update/delete/validate state-changing operation
+EQ,4,Manager,TherapyManager.getTherapies,src/main/java/org/isf/therapy/manager/TherapyManager.java,131,Read/search/lookup operation without side effects
+EQ,4,Manager,TherapyManager.getTherapyRows,src/main/java/org/isf/therapy/manager/TherapyManager.java,150,Read/search/lookup operation without side effects
+EI,4,Manager,TherapyManager.newTherapy,src/main/java/org/isf/therapy/manager/TherapyManager.java,161,Create/update/delete/validate state-changing operation
+EI,4,Manager,TherapyManager.newTherapies,src/main/java/org/isf/therapy/manager/TherapyManager.java,172,Create/update/delete/validate state-changing operation
+EI,4,Manager,TherapyManager.deleteAllTherapies,src/main/java/org/isf/therapy/manager/TherapyManager.java,237,Create/update/delete/validate state-changing operation
+EQ,4,Manager,TherapyManager.getMedicalsOutOfStock,src/main/java/org/isf/therapy/manager/TherapyManager.java,251,Read/search/lookup operation without side effects
+EI,4,Manager,TherapyManager.newTherapy,src/main/java/org/isf/therapy/manager/TherapyManager.java,310,Create/update/delete/validate state-changing operation
+EQ,4,Manager,TherapyManager.getTherapyRow,src/main/java/org/isf/therapy/manager/TherapyManager.java,335,Read/search/lookup operation without side effects
+EQ,4,Manager,VaccineBrowserManager.getVaccine,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,78,Read/search/lookup operation without side effects
+EQ,4,Manager,VaccineBrowserManager.getVaccine,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,88,Read/search/lookup operation without side effects
+EI,4,Manager,VaccineBrowserManager.newVaccine,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,98,Create/update/delete/validate state-changing operation
+EI,4,Manager,VaccineBrowserManager.updateVaccine,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,109,Create/update/delete/validate state-changing operation
+EI,4,Manager,VaccineBrowserManager.deleteVaccine,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,119,Create/update/delete/validate state-changing operation
+EQ,4,Manager,VaccineBrowserManager.isCodePresent,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,129,Read/search/lookup operation without side effects
+EQ,4,Manager,VaccineBrowserManager.findVaccine,src/main/java/org/isf/vaccine/manager/VaccineBrowserManager.java,139,Read/search/lookup operation without side effects
+EQ,4,Manager,VaccineTypeBrowserManager.getVaccineType,src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java,79,Read/search/lookup operation without side effects
+EI,4,Manager,VaccineTypeBrowserManager.newVaccineType,src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java,90,Create/update/delete/validate state-changing operation
+EI,4,Manager,VaccineTypeBrowserManager.updateVaccineType,src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java,102,Create/update/delete/validate state-changing operation
+EI,4,Manager,VaccineTypeBrowserManager.deleteVaccineType,src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java,113,Create/update/delete/validate state-changing operation
+EQ,4,Manager,VaccineTypeBrowserManager.isCodePresent,src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java,124,Read/search/lookup operation without side effects
+EQ,4,Manager,VaccineTypeBrowserManager.findVaccineType,src/main/java/org/isf/vactype/manager/VaccineTypeBrowserManager.java,134,Read/search/lookup operation without side effects
+EI,4,Manager,VisitManager.validateVisit,src/main/java/org/isf/visits/manager/VisitManager.java,73,Create/update/delete/validate state-changing operation
+EQ,4,Manager,VisitManager.getVisits,src/main/java/org/isf/visits/manager/VisitManager.java,166,Read/search/lookup operation without side effects
+EQ,4,Manager,VisitManager.getVisitsOPD,src/main/java/org/isf/visits/manager/VisitManager.java,177,Read/search/lookup operation without side effects
+EQ,4,Manager,VisitManager.getVisitsWard,src/main/java/org/isf/visits/manager/VisitManager.java,187,Read/search/lookup operation without side effects
+EQ,4,Manager,VisitManager.getVisitsWard,src/main/java/org/isf/visits/manager/VisitManager.java,198,Read/search/lookup operation without side effects
+EI,4,Manager,VisitManager.newVisit,src/main/java/org/isf/visits/manager/VisitManager.java,209,Create/update/delete/validate state-changing operation
+EI,4,Manager,VisitManager.updateVisit,src/main/java/org/isf/visits/manager/VisitManager.java,221,Create/update/delete/validate state-changing operation
+EI,4,Manager,VisitManager.deleteVisit,src/main/java/org/isf/visits/manager/VisitManager.java,232,Create/update/delete/validate state-changing operation
+EI,4,Manager,VisitManager.newVisits,src/main/java/org/isf/visits/manager/VisitManager.java,245,Create/update/delete/validate state-changing operation
+EI,4,Manager,VisitManager.newVisits,src/main/java/org/isf/visits/manager/VisitManager.java,261,Create/update/delete/validate state-changing operation
+EI,4,Manager,VisitManager.deleteAllVisits,src/main/java/org/isf/visits/manager/VisitManager.java,306,Create/update/delete/validate state-changing operation
+EQ,4,Manager,VisitManager.findVisit,src/main/java/org/isf/visits/manager/VisitManager.java,344,Read/search/lookup operation without side effects
+EQ,4,Manager,WardBrowserManager.getWards,src/main/java/org/isf/ward/manager/WardBrowserManager.java,108,Read/search/lookup operation without side effects
+EQ,4,Manager,WardBrowserManager.getWardMap,src/main/java/org/isf/ward/manager/WardBrowserManager.java,118,Read/search/lookup operation without side effects
+EQ,4,Manager,WardBrowserManager.getIpdWards,src/main/java/org/isf/ward/manager/WardBrowserManager.java,132,Read/search/lookup operation without side effects
+EQ,4,Manager,WardBrowserManager.getOpdWards,src/main/java/org/isf/ward/manager/WardBrowserManager.java,141,Read/search/lookup operation without side effects
+EQ,4,Manager,WardBrowserManager.getWardsNoMaternity,src/main/java/org/isf/ward/manager/WardBrowserManager.java,152,Read/search/lookup operation without side effects
+EI,4,Manager,WardBrowserManager.newWard,src/main/java/org/isf/ward/manager/WardBrowserManager.java,163,Create/update/delete/validate state-changing operation
+EI,4,Manager,WardBrowserManager.updateWard,src/main/java/org/isf/ward/manager/WardBrowserManager.java,175,Create/update/delete/validate state-changing operation
+EI,4,Manager,WardBrowserManager.deleteWard,src/main/java/org/isf/ward/manager/WardBrowserManager.java,186,Create/update/delete/validate state-changing operation
+EQ,4,Manager,WardBrowserManager.isCodePresent,src/main/java/org/isf/ward/manager/WardBrowserManager.java,213,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,WardBrowserManager.maternityControl,src/main/java/org/isf/ward/manager/WardBrowserManager.java,270,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,WardBrowserManager.opdControl,src/main/java/org/isf/ward/manager/WardBrowserManager.java,288,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,WardBrowserManager.getCurrentOccupation,src/main/java/org/isf/ward/manager/WardBrowserManager.java,306,Read/search/lookup operation without side effects
+EQ,4,Manager,WardBrowserManager.findWard,src/main/java/org/isf/ward/manager/WardBrowserManager.java,316,Read/search/lookup operation without side effects
+EQ,4,Manager,Interaction.getContactOnline,src/main/java/org/isf/xmpp/manager/Interaction.java,58,Read/search/lookup operation without side effects
+EXCLUDED,0,Manager,Interaction.sendMessage,src/main/java/org/isf/xmpp/manager/Interaction.java,72,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,Interaction.userFromAddress,src/main/java/org/isf/xmpp/manager/Interaction.java,86,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Manager,Interaction.sendFile,src/main/java/org/isf/xmpp/manager/Interaction.java,92,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Manager,Interaction.getChatManager,src/main/java/org/isf/xmpp/manager/Interaction.java,116,Read/search/lookup operation without side effects
+EQ,4,Manager,Interaction.getConnection,src/main/java/org/isf/xmpp/manager/Interaction.java,120,Read/search/lookup operation without side effects
+EQ,4,Manager,Interaction.getRoster,src/main/java/org/isf/xmpp/manager/Interaction.java,124,Read/search/lookup operation without side effects
+EQ,4,Manager,Interaction.getServer,src/main/java/org/isf/xmpp/manager/Interaction.java,128,Read/search/lookup operation without side effects
+EXCLUDED,0,Service (standalone),GSMGatewayService.terminate,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,64,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),GSMGatewayService.initialize,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,75,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),GSMGatewayService.sendSMS,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,120,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),GSMGatewayService.sendSMS,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,125,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),GSMGatewayService.serialEvent,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,190,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Service (standalone),GSMGatewayService.getName,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,210,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),GSMGatewayService.getRootKey,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,215,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),GSMGatewayService.getListeningEvents,src/main/java/org/isf/sms/providers/gsm/GSMGatewayService.java,220,Read/search/lookup operation without side effects
+EXCLUDED,0,Service (standalone),SkebbyGatewayService.sendSMS,src/main/java/org/isf/sms/providers/skebby/SkebbyGatewayService.java,69,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Service (standalone),SkebbyGatewayService.getName,src/main/java/org/isf/sms/providers/skebby/SkebbyGatewayService.java,131,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),SkebbyGatewayService.getRootKey,src/main/java/org/isf/sms/providers/skebby/SkebbyGatewayService.java,136,Read/search/lookup operation without side effects
+EXCLUDED,0,Service (standalone),SkebbyGatewayService.initialize,src/main/java/org/isf/sms/providers/skebby/SkebbyGatewayService.java,141,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),SkebbyGatewayService.terminate,src/main/java/org/isf/sms/providers/skebby/SkebbyGatewayService.java,146,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),TextbeltGatewayService.sendSMS,src/main/java/org/isf/sms/providers/textbelt/TextbeltGatewayService.java,59,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Service (standalone),TextbeltGatewayService.getName,src/main/java/org/isf/sms/providers/textbelt/TextbeltGatewayService.java,86,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),TextbeltGatewayService.getRootKey,src/main/java/org/isf/sms/providers/textbelt/TextbeltGatewayService.java,91,Read/search/lookup operation without side effects
+EXCLUDED,0,Service (standalone),TextbeltGatewayService.initialize,src/main/java/org/isf/sms/providers/textbelt/TextbeltGatewayService.java,96,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),TextbeltGatewayService.terminate,src/main/java/org/isf/sms/providers/textbelt/TextbeltGatewayService.java,101,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),DataCollectorProviderService.collectData,src/main/java/org/isf/telemetry/envdatacollector/DataCollectorProviderService.java,55,Utility/helper method (excluded from FP transaction count; review manually)
+EXCLUDED,0,Service (standalone),DataCollectorProviderService.collectData,src/main/java/org/isf/telemetry/envdatacollector/DataCollectorProviderService.java,69,Utility/helper method (excluded from FP transaction count; review manually)
+EQ,4,Service (standalone),GeoIpLookupService.retrieveIpInfo,src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/geoiplookup/GeoIpLookupService.java,43,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),GeoIpLookupService.getServiceName,src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/geoiplookup/GeoIpLookupService.java,54,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),IpApiService.retrieveIpInfo,src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/ipapi/IpApiService.java,43,Read/search/lookup operation without side effects
+EQ,4,Service (standalone),IpApiService.getServiceName,src/main/java/org/isf/telemetry/envdatacollector/collectors/remote/ipapi/IpApiService.java,53,Read/search/lookup operation without side effects
